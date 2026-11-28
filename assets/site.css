@@ -81,6 +81,7 @@
   --ps-bg: #0A0912; --ps-deep: #06050B; --ps-card: #13111F; --ps-ink: #ECE6F5; --ps-muted: #9A93AD; --ps-gold: #E8C27A; --ps-violet: #8A6CFF; --ps-line: #25213A;
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
+  --tn-bg: #2A2038; --tn-deep: #15111F; --tn-ink: #F1E6CF; --tn-muted: #B7AECB; --tn-acc: #D9B25F; --tn-line: #3A2C4F;
   --dk-bg: #F5EEE1; --dk-deep: #E6D9BF; --dk-ink: #2E2721; --dk-muted: #7D7163; --dk-acc: #2D4363; --dk-line: #DCD2C0;
   --dv-bg: #EFE3C6; --dv-deep: #DCCBA4; --dv-ink: #2C2722; --dv-muted: #6B5A48; --dv-acc: #A8432F; --dv-line: #BFAE8C;
   --ey-bg: #1A2138; --ey-deep: #0B0F1C; --ey-ink: #EDE4D3; --ey-muted: #B9C0D4; --ey-acc: #EDB86C; --ey-line: #39415C;
@@ -1871,3 +1872,15 @@ pre.code .c { opacity: 0.55; }
 .cv-dk img { box-shadow: 0 18px 44px rgb(46 39 33 / 0.3); }
 .app--deskling .ap-visual img { box-shadow: 0 24px 60px rgb(46 39 33 / 0.35); border: 1px solid var(--dk-line); }
 .g-deskling { --shot-bg: #E9DEC8; --shot-ratio: 540 / 1200; }
+
+.app--tincture { --fl: var(--tn-line); --fm: var(--tn-muted); background: radial-gradient(46% 32% at 50% 8%, rgb(217 178 95 / 0.16) 0%, transparent 70%), linear-gradient(180deg, var(--tn-bg) 0%, var(--tn-deep) 100%); color: var(--tn-ink); }
+.app--tincture .app-tag { color: var(--tn-acc); }
+.app--tincture .app-lede em, .app--tincture h1 em { font-style: italic; color: #F1DDA6; }
+.app--tincture .btn-primary { background: linear-gradient(180deg, #F1DDA6, #D9B25F 55%, #A9853F); color: #2E1D0C; }
+.app--tincture .btn-ghost { color: var(--tn-ink); border-color: var(--tn-ink); }
+.app--tincture .app-desc, .app--tincture .feats span, .app--tincture small { color: var(--tn-muted); }
+.pill.tn { --dot: #D9B25F; }
+.cv-tn { background: radial-gradient(55% 40% at 50% 25%, rgb(217 178 95 / 0.22) 0%, transparent 70%), linear-gradient(180deg, #2A2038, #15111F); }
+.cv-tn img { box-shadow: 0 18px 44px rgb(0 0 0 / 0.45); }
+.app--tincture .ap-visual img { box-shadow: 0 24px 60px rgb(0 0 0 / 0.5); border: 1px solid var(--tn-line); }
+.g-tincture { --shot-bg: #241B30; --shot-ratio: 540 / 1170; }
