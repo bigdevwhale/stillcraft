@@ -10927,7 +10927,7 @@ APPS = [
         "visual": "hg-home.png", "visual_ru": "hg-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/hourglass",
         "download": "https://github.com/bigdevwhale/hourglass/releases/latest/download/Hourglass.apk",
-        "version": "v1.0.0",
+        "version": "v1.0.1",
         "tagline": ("How long statistics give you, and how many years your choices can win back.",
                     "Сколько вам отмерено по статистике и сколько лет можно выиграть своими решениями."),
         "badge": ("Life game", "Игра о жизни"),
@@ -10971,7 +10971,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.0.1", "v1.0.1")),
             (("File", "Файл"), ("Hourglass.apk", "Hourglass.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("None. No ads, no account, no analytics, no internet.",
