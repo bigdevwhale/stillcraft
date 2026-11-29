@@ -6793,7 +6793,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v2.0.0", "v2.0.0")),
+            (("Version", "Версия"), ("v2.12.0", "v2.12.0")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Reelkin.apk, 12 MB", "Reelkin.apk, 12 МБ")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. No Google services needed.", "Android 9.0 (API 28) или новее. Сервисы Google не нужны.")),
