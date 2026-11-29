@@ -7817,7 +7817,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · the first version", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.4.0", "v1.4.0")),
             (("File", "Файл"), ("PosteRestante.apk, 3.6 MB", "PosteRestante.apk, 3,6 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Location (which house you stand at), physical activity (the phone's step counter), notifications for the round and telegrams, internet for the map and the weather. Health Connect only if you choose it. No account, no ads, no analytics.",
