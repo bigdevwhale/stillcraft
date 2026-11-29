@@ -8120,7 +8120,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · the first version", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
             (("File", "Файл"), ("Rustle.apk, 3.4 MB", "Rustle.apk, 3,4 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Notifications for outings, optional. Internet and approximate location only for the weather in the window, if you turn it on. No account, no ads, no analytics.",
