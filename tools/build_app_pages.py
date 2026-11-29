@@ -4382,7 +4382,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.1.2", "v1.1.2")),
+            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Stringer.apk", "Stringer.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer with a camera app. No Google services needed.", "Android 9.0 (API 28) или новее с приложением камеры. Сервисы Google не нужны.")),
