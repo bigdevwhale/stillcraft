@@ -151,6 +151,8 @@ PLAIN = {
                 "Маленький подарок каждый день от себя прошлого: заправь автомат с капсулами мелочами, опытом и записками, забудь — и крути ручку раз в день."),
     "pennyling": ("A money tracker where the month to payday is a winter: a daily ration, goals in jars, subscriptions, debts and 24 pets.",
                   "Учёт денег, где месяц до зарплаты – это зима: паёк на день, цели в банках, подписки, долги и 24 питомца."),
+    "stashling": ("Keeps the links, notes and pictures you share; little creatures sort them, and you find them in your own words.",
+                "Сюда удобно складывать ссылки, заметки и картинки: их разберут по местам маленькие существа, а найти можно своими словами."),
     "hourglass": ("Works out how long statistics give you, then lets you live that life again, choosing as you go.",
                 "Посчитает, сколько вам отмерено по статистике, и даст прожить эту жизнь заново, принимая решения."),
     "tincture": ("A calm paint-by-number with stained-glass pictures: paint every area of a page and it comes alive.",
@@ -247,7 +249,7 @@ CATS = [
      ["dayquest", "waypoint", "podium", "hearthspell", "ember", "temper", "fogwalk", "lipovka", "stringer", "errand", "windup", "biohacker", "rootlings", "dyer", "aloft", "farwalker", "greenstreet", "softlanding", "curator", "overwinter", "ranger", "apothecary", "fieldscan", "postround", "opposite", "threshold", "pumpling", "wildling", "roamling", "caregotchi", "caravan", "leyline", "secondsight", "delve", "deskling"]),
     ("learn", ("Learning and reading", "Учёба и чтение"),
      ("Remember what you learn, read more, and keep trying new things.", "Запоминать выученное, читать больше и пробовать новое."),
-     ["scriptor", "stele", "familiar", "sill", "tsukumo", "undermat", "yourmove", "keyling", "kitchenwitch", "inkling", "knackling"]),
+     ["scriptor", "stele", "familiar", "sill", "tsukumo", "undermat", "yourmove", "keyling", "kitchenwitch", "inkling", "knackling", "stashling"]),
     ("family", ("Family and friends", "Семья и близкие"),
      ("Time with your children and each other, bedtime stories, family photos, keeping in touch.", "Время с детьми и друг с другом, сказки на ночь, семейные фото, связь с близкими."),
      ["lantern", "campfire", "marbles", "tessera", "nighttrain", "party", "archipelago", "fridge", "matryoshka", "charms", "specimen", "ties", "notch", "silverbox"]),
@@ -258,10 +260,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 110 free apps", "Stillcraft · 110 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 111 free apps", "Stillcraft · 111 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 109 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 109 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 110 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 110 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -272,7 +274,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("110 apps, <em>grouped by what they help with.</em>", "110 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("111 apps, <em>grouped by what they help with.</em>", "111 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -332,6 +334,7 @@ WORDS = {
     "archipelago": "archipelago islands island bridges bridge sea chart map friends friendship make friends new people meet people meeting strangers social anxiety shy introvert courage small talk conversation invite invitation loneliness lonely community club hobby group keep in touch follow up second time reminder hall 50 hours 200 hours close friend acquaintance lighthouse party gathering introduce mutual friends years anniversary journal мостки архипелаг острова мосты карта друзья дружба знакомства новые люди познакомиться незнакомцы стеснительность интроверт смелость разговор пригласить одиночество клуб общение второй раз поддерживать связь маяк вечеринка годовщина журнал",
     "shapito": "shapito big top circus comfort zone step out courage brave fear fears anxiety social anxiety shy shyness exposure exposure therapy challenge challenges daily challenge dare self improvement growth confidence public speaking phone calls saying no boundaries conflict asking for help vulnerability feelings unknown change decisions new places alone mistakes perfectionism imperfection beginner sharing work praise money charging being seen body image sport discomfort drum roll applause lion tamer ringmaster clown juggler magician strongman tightrope trapeze pixel art game шапито цирк зона комфорта выйти из зоны комфорта смелость страх страхи тревога социальная тревожность стеснительность застенчивость экспозиция вызов челлендж саморазвитие рост уверенность публичные выступления звонки сказать нет границы конфликты просить помощи уязвимость чувства неизвестность перемены решения новые места одному ошибки перфекционизм новичок показать творчество похвала деньги быть замеченным тело спорт дискомфорт барабанная дробь аплодисменты укротитель конферансье клоун жонглёр фокусник силач канатоходец гимнаст пиксель игра",
     "pennyling": "pennyling money tracker budget budgeting personal finance expense tracker spending tracker expenses daily budget allowance payday salary pay period bills rent subscriptions subscription tracker savings goals saving jar debt debts snowball avalanche emergency fund net worth cash card accounts bank notifications statistics forecast calendar cost in hours inflation wishlist impulse buying virtual pet pets hamster squirrel tamagotchi gamification pixel art деньги учёт денег учет расходов бюджет личные финансы трекер расходов траты расходы доходы паёк на день зарплата аванс счета коммуналка аренда подписки сбережения копилка цели накопления долги кредит кредитка снежный ком лавина подушка безопасности капитал наличные карта уведомления банка статистика прогноз календарь инфляция список желаний импульсивные покупки питомец питомцы хомяк белка тамагочи геймификация пиксель",
+    "stashling": "stashling stashlings кладовички закладки bookmarks read later отложенное ссылки links сохранить save pocket raindrop заметки notes поиск search статьи articles рецепты recipes видео video",
     "hourglass": "hourglass песочные часы life expectancy продолжительность жизни сколько проживу how long will i live longevity долголетие статистика statistics habits привычки health здоровье smoking курение game игра simulator симулятор жизни",
     "tincture": "tincture живые страницы раскраска coloring colouring book paint by number раскраска по номерам color by number антистресс antistress zen дзен relax расслабиться cozy уютная stained glass витраж magic магия art game игра",
     "deskling": "deskling контора work работа tasks дела todo список дел to-do gtd eisenhower эйзенхауэр kanban канбан доска time tracking учёт времени timer таймер stopwatch секундомер freelance фриланс clients клиенты projects проекты planner планировщик ежедневник calendar календарь reminders напоминания secretary секретарь pets питомцы productivity продуктивность",
