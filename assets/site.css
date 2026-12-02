@@ -81,6 +81,7 @@
   --ps-bg: #0A0912; --ps-deep: #06050B; --ps-card: #13111F; --ps-ink: #ECE6F5; --ps-muted: #9A93AD; --ps-gold: #E8C27A; --ps-violet: #8A6CFF; --ps-line: #25213A;
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
+  --nn-bg: #221E4A; --nn-deep: #161433; --nn-ink: #F0EAF4; --nn-muted: #BDB4D2; --nn-acc: #D9C8F0; --nn-line: #463F78;
   --sk-bg: #F4EBD7; --sk-deep: #E4D6B6; --sk-ink: #3A2E22; --sk-muted: #6E5B44; --sk-acc: #5E7148; --sk-line: #CDB98F;
   --hg-bg: #2A1F18; --hg-deep: #120B08; --hg-ink: #F0E6D2; --hg-muted: #B7A68C; --hg-acc: #DDB97A; --hg-line: #4A3B2E;
   --tn-bg: #2A2038; --tn-deep: #15111F; --tn-ink: #F1E6CF; --tn-muted: #B7AECB; --tn-acc: #D9B25F; --tn-line: #3A2C4F;
@@ -1910,3 +1911,15 @@ pre.code .c { opacity: 0.55; }
 .cv-sk img { box-shadow: 0 18px 44px rgb(58 46 34 / 0.28); }
 .app--stashling .ap-visual img { box-shadow: 0 24px 60px rgb(58 46 34 / 0.3); border: 1px solid var(--sk-line); }
 .g-stashling { --shot-bg: #E9DCBE; --shot-ratio: 540 / 1170; }
+
+.app--nightnest { --fl: var(--nn-line); --fm: var(--nn-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(217 200 240 / 0.16) 0%, transparent 70%), linear-gradient(180deg, var(--nn-bg) 0%, var(--nn-deep) 100%); color: var(--nn-ink); }
+.app--nightnest .app-tag { color: var(--nn-acc); }
+.app--nightnest .app-lede em, .app--nightnest h1 em { font-style: italic; color: #F1D296; }
+.app--nightnest .btn-primary { background: linear-gradient(90deg, #F7EBDD, #D9C8F0, #B9A6EA); color: #161433; }
+.app--nightnest .btn-ghost { color: var(--nn-ink); border-color: var(--nn-ink); }
+.app--nightnest .app-desc, .app--nightnest .feats span, .app--nightnest small { color: var(--nn-muted); }
+.pill.nn { --dot: #8E7BC4; }
+.cv-nn { background: radial-gradient(55% 40% at 50% 25%, rgb(217 200 240 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #221E4A, #161433); }
+.cv-nn img { box-shadow: 0 18px 44px rgb(10 8 30 / 0.5); }
+.app--nightnest .ap-visual img { box-shadow: 0 24px 60px rgb(10 8 30 / 0.55); border: 1px solid var(--nn-line); }
+.g-nightnest { --shot-bg: #221E4A; --shot-ratio: 540 / 1170; }
