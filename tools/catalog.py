@@ -33,6 +33,8 @@ PLAIN = {
                  "Уютный пиксельный трекер медитации: замри — и выйдут пугливые звери."),
     "heartwood": ("Befriend a real tree: every visit is a ring, and the friendship grows only when you go and stand beside it.",
                   "Подружиться с настоящим деревом: каждая встреча — кольцо, и дружба растёт, только когда вы приходите к нему."),
+    "marginalia": ("A step counter in the style of medieval manuscripts: your steps lead a runaway out of hell, through Purgatory into Paradise.",
+                "Шагомер в духе средневековых рукописей: ваши шаги выводят беглеца из ада через Чистилище в рай."),
     "nightnest": ("A sleep pet: lay an egg in the evening, note in the morning how you slept, and someone hatches – the night decides who.",
                 "Питомец для сна: вечером кладёте яйцо, утром отмечаете, как спалось, и кто-то вылупляется – кто именно, решает ночь."),
     "longwave": ("Fall asleep faster: sleep sounds, and spoken programmes that quiet the mind, with a timer.",
@@ -248,7 +250,7 @@ CATS = [
      ["focusshield", "obol", "unhook", "vigil", "cellar", "papertrail", "sidea", "rewind", "mimic", "reelkin", "songling", "rustle", "pennyling", "questling", "lingvale"]),
     ("habits", ("Habits, goals and the body", "Привычки, цели и тело"),
      ("Routines, chores, goals, fasting, cold water and walks, in a way you'll keep up.", "Привычки, дела, цели, голодание, закаливание и прогулки — так, чтобы не бросить."),
-     ["dayquest", "waypoint", "podium", "hearthspell", "ember", "temper", "fogwalk", "lipovka", "stringer", "errand", "windup", "biohacker", "rootlings", "dyer", "aloft", "farwalker", "greenstreet", "softlanding", "curator", "overwinter", "ranger", "apothecary", "fieldscan", "postround", "opposite", "threshold", "pumpling", "wildling", "roamling", "caregotchi", "caravan", "leyline", "secondsight", "delve", "deskling"]),
+     ["dayquest", "waypoint", "podium", "hearthspell", "ember", "temper", "fogwalk", "lipovka", "stringer", "errand", "windup", "biohacker", "rootlings", "dyer", "aloft", "farwalker", "greenstreet", "softlanding", "curator", "overwinter", "ranger", "apothecary", "fieldscan", "postround", "opposite", "threshold", "pumpling", "wildling", "roamling", "caregotchi", "caravan", "leyline", "secondsight", "delve", "deskling", "marginalia"]),
     ("learn", ("Learning and reading", "Учёба и чтение"),
      ("Remember what you learn, read more, and keep trying new things.", "Запоминать выученное, читать больше и пробовать новое."),
      ["scriptor", "stele", "familiar", "sill", "tsukumo", "undermat", "yourmove", "keyling", "kitchenwitch", "inkling", "knackling", "stashling"]),
@@ -262,10 +264,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 112 free apps", "Stillcraft · 112 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 113 free apps", "Stillcraft · 113 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 111 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 111 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 112 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 112 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -276,7 +278,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("112 apps, <em>grouped by what they help with.</em>", "112 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("113 apps, <em>grouped by what they help with.</em>", "113 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -296,6 +298,7 @@ WORDS = {
     "spintop": "lucid dream dreams dreaming sleep dream journal diary reality check mild wbtb inception totem spinning top nightmare осознанный сон сны сновидения дневник снов проверка реальности сон волчок начало кошмар",
     "hushwood": "meditation meditate mindfulness sitting stillness breathing breathwork box breathing 4-7-8 yoga timer tracker pixel art cozy cosy forest animals nature sounds rain birds tingsha guardian медитация осознанность тишина дыхание йога таймер трекер пиксель лес звери природа звуки птицы хранитель",
     "heartwood": "heartwood tree trees befriend friend friendship nature outdoors walk walks park forest oak birch linden maple hug tree hugging rings tree rings cross-section age girth species key field guide herbarium leaves pressed leaf bark rubbing frottage timelapse hollow note to future self grove mycelium seasons map qr forester notebook сердцевина дерево деревья подружиться друг дружба природа на улице прогулка прогулки парк лес дуб берёза липа клён обнять объятие кольца годовые кольца спил возраст обхват порода определитель гербарий листья лист кора фроттаж таймлапс дупло записка себе в будущее роща грибница времена года карта лесник блокнот",
+    "marginalia": "marginalia хождение по мукам steps шаги шагомер pedometer step counter walking ходьба прогулки hell ад purgatory чистилище paradise рай dante данте medieval средневековье страдающее средневековье manuscript рукопись миниатюры drolleries дролери ветка branch health connect",
     "nightnest": "nightnest night nest ночное гнездо гнездо sleep сон pet питомец eggs яйца hatch вылупляется creatures существа sleep tracker трекер сна bedtime отбой режим routine dream journal дневник снов сны dreams lucid осознанные сновидения nap дрёма tamagotchi тамагочи",
     "longwave": "sleep insomnia fall asleep bedtime night white noise brown noise rain sounds sea waves train nature sounds sleep timer radio valve tube vintage shipping forecast body scan cognitive shuffle 4-7-8 breathing counting relaxation qsl сон бессонница уснуть заснуть засыпание ночь белый шум коричневый шум дождь море волны поезд звуки природы таймер сна радио приёмник ламповый морская сводка сканирование тела дыхание счёт расслабление",
     "sill": "new things try something new novelty curiosity hobby hobbies new experiences comfort zone bucket list learn new skills explore food cuisine music art crafts pottery language people courage plants garden windowsill seeds pots watering bloom herbarium gift friend новое попробовать что-то новое новизна любопытство хобби увлечения новый опыт зона комфорта список желаний научиться навыки кухня еда музыка искусство ремёсла язык люди смелость растения сад подоконник семена горшки полив цветение гербарий подарок друг",

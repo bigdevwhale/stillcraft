@@ -81,6 +81,7 @@
   --ps-bg: #0A0912; --ps-deep: #06050B; --ps-card: #13111F; --ps-ink: #ECE6F5; --ps-muted: #9A93AD; --ps-gold: #E8C27A; --ps-violet: #8A6CFF; --ps-line: #25213A;
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
+  --mg-bg: #EFE0BF; --mg-deep: #DCC594; --mg-ink: #2B2118; --mg-muted: #6A563F; --mg-acc: #A8321E; --mg-line: #C2A673;
   --nn-bg: #221E4A; --nn-deep: #161433; --nn-ink: #F0EAF4; --nn-muted: #BDB4D2; --nn-acc: #D9C8F0; --nn-line: #463F78;
   --sk-bg: #F4EBD7; --sk-deep: #E4D6B6; --sk-ink: #3A2E22; --sk-muted: #6E5B44; --sk-acc: #5E7148; --sk-line: #CDB98F;
   --hg-bg: #2A1F18; --hg-deep: #120B08; --hg-ink: #F0E6D2; --hg-muted: #B7A68C; --hg-acc: #DDB97A; --hg-line: #4A3B2E;
@@ -1923,3 +1924,15 @@ pre.code .c { opacity: 0.55; }
 .cv-nn img { box-shadow: 0 18px 44px rgb(10 8 30 / 0.5); }
 .app--nightnest .ap-visual img { box-shadow: 0 24px 60px rgb(10 8 30 / 0.55); border: 1px solid var(--nn-line); }
 .g-nightnest { --shot-bg: #221E4A; --shot-ratio: 540 / 1170; }
+
+.app--marginalia { --fl: var(--mg-line); --fm: var(--mg-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(168 50 30 / 0.12) 0%, transparent 70%), linear-gradient(180deg, var(--mg-bg) 0%, var(--mg-deep) 100%); color: var(--mg-ink); }
+.app--marginalia .app-tag { color: var(--mg-acc); }
+.app--marginalia .app-lede em, .app--marginalia h1 em { font-style: italic; color: #2E4A8C; }
+.app--marginalia .btn-primary { background: #A8321E; color: #F6EBD3; }
+.app--marginalia .btn-ghost { color: var(--mg-ink); border-color: var(--mg-ink); }
+.app--marginalia .app-desc, .app--marginalia .feats span, .app--marginalia small { color: var(--mg-muted); }
+.pill.mg { --dot: #A8321E; }
+.cv-mg { background: radial-gradient(55% 40% at 50% 25%, rgb(168 50 30 / 0.14) 0%, transparent 70%), linear-gradient(180deg, #EFE0BF, #DCC594); }
+.cv-mg img { box-shadow: 0 18px 44px rgb(43 33 24 / 0.3); }
+.app--marginalia .ap-visual img { box-shadow: 0 24px 60px rgb(43 33 24 / 0.32); border: 1px solid var(--mg-line); }
+.g-marginalia { --shot-bg: #E6D3AA; --shot-ratio: 540 / 1170; }
