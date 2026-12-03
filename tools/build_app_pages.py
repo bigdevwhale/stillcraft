@@ -11271,7 +11271,7 @@ APPS = [
         "title": ("Take a book off the shelf <em>and set off.</em>",
                   "Возьмите книгу с полки <em>и отправляйтесь в путь.</em>"),
         "desc": ("Pick a route, and your everyday steps become its kilometres. You walk to work and round the park, and meanwhile David Copperfield gets closer to Dover, Stevenson and his donkey cross the Cévennes, Phileas Fogg goes round the world. Every stage opens a page: a picture, a passage from the book and a few lines about what the place is like today.",
-                 "Выберите маршрут и пройдите его вместе с героем книги – обычными шагами, за которыми следит телефон. Пока вы идёте на работу или гуляете в парке, Дэвид Копперфилд добирается до Дувра, Стивенсон с ослицей бредёт через Севенны, а Филеас Фогг едет вокруг света. На каждом этапе открывается страница: картинка, отрывок из книги и пара строк о том, что сейчас на этом месте."),
+                 "Выберите маршрут и идите вместе с героем книги. Шаги считает телефон, ничего нажимать не нужно. Пока вы идёте на работу или гуляете в парке, Дэвид Копперфилд добирается до Дувра, Стивенсон с ослицей бредёт через Севенны, а Филеас Фогг едет вокруг света. На каждом этапе открывается страница: картинка, отрывок из книги и пара строк о том, что сейчас на этом месте."),
         "cta": ("Download APK", "Скачать APK"),
         "plat": ("Android 9.0+ · Free · English &amp; Русский",
                  "Android 9.0+ · Бесплатно · English и Русский"),
