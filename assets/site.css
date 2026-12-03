@@ -81,6 +81,7 @@
   --ps-bg: #0A0912; --ps-deep: #06050B; --ps-card: #13111F; --ps-ink: #ECE6F5; --ps-muted: #9A93AD; --ps-gold: #E8C27A; --ps-violet: #8A6CFF; --ps-line: #25213A;
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
+  --pw-bg: #1E2128; --pw-deep: #14161B; --pw-ink: #EDE5D4; --pw-muted: #B4AB9A; --pw-acc: #E0AE62; --pw-line: #363B46;
   --mg-bg: #EFE0BF; --mg-deep: #DCC594; --mg-ink: #2B2118; --mg-muted: #6A563F; --mg-acc: #A8321E; --mg-line: #C2A673;
   --nn-bg: #221E4A; --nn-deep: #161433; --nn-ink: #F0EAF4; --nn-muted: #BDB4D2; --nn-acc: #D9C8F0; --nn-line: #463F78;
   --sk-bg: #F4EBD7; --sk-deep: #E4D6B6; --sk-ink: #3A2E22; --sk-muted: #6E5B44; --sk-acc: #5E7148; --sk-line: #CDB98F;
@@ -1936,3 +1937,15 @@ pre.code .c { opacity: 0.55; }
 .cv-mg img { box-shadow: 0 18px 44px rgb(43 33 24 / 0.3); }
 .app--marginalia .ap-visual img { box-shadow: 0 24px 60px rgb(43 33 24 / 0.32); border: 1px solid var(--mg-line); }
 .g-marginalia { --shot-bg: #E6D3AA; --shot-ratio: 540 / 1170; }
+
+.app--pagewalker { --fl: var(--pw-line); --fm: var(--pw-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(224 174 98 / 0.14) 0%, transparent 70%), linear-gradient(180deg, var(--pw-bg) 0%, var(--pw-deep) 100%); color: var(--pw-ink); }
+.app--pagewalker .app-tag { color: var(--pw-acc); }
+.app--pagewalker .app-lede em, .app--pagewalker h1 em { font-style: italic; color: #E0AE62; }
+.app--pagewalker .btn-primary { background: #E0AE62; color: #14161B; }
+.app--pagewalker .btn-ghost { color: var(--pw-ink); border-color: var(--pw-ink); }
+.app--pagewalker .app-desc, .app--pagewalker .feats span, .app--pagewalker small { color: var(--pw-muted); }
+.pill.pw { --dot: #E0AE62; }
+.cv-pw { background: radial-gradient(55% 40% at 50% 25%, rgb(224 174 98 / 0.18) 0%, transparent 70%), linear-gradient(180deg, #1E2128, #14161B); }
+.cv-pw img { box-shadow: 0 18px 44px rgb(0 0 0 / 0.5); }
+.app--pagewalker .ap-visual img { box-shadow: 0 24px 60px rgb(0 0 0 / 0.55); border: 1px solid var(--pw-line); }
+.g-pagewalker { --shot-bg: #1E2128; --shot-ratio: 540 / 1170; }
