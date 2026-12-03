@@ -11296,7 +11296,7 @@ APPS = [
               "Соберите маршрут прямо в приложении, со своими фотографиями, и поделитесь им файлом .pagewalk.")),
         ],
         "shots": [
-            ("pw-path.png", "pw-path.ru.png", ("On the way", "В пути"), ("David Copperfield on the road to Dover, stage six of nine.", "Дэвид Копперфилд на дороге в Дувр, шестой этап из девяти.")),
+            ("pw-path.png", "pw-path.ru.png", ("On the way", "В пути"), ("Dorothy and her friends at the Kalidahs' ditch, stage six of ten.", "Дороти с друзьями у рва калидахов, шестой этап из десяти.")),
             ("pw-stage.png", "pw-stage.ru.png", ("A stage", "Этап"), ("A passage from the book and what the place is like now.", "Отрывок из книги и то, как это место выглядит сейчас.")),
             ("pw-shelf.png", "pw-shelf.ru.png", ("The shelf", "Полка"), ("Novels, tales, chronicles and guides; search and length by your pace.", "Романы, сказки, хроники и путеводители, поиск и длина в вашем темпе.")),
             ("pw-book.png", "pw-book.ru.png", ("A book", "Книга"), ("Stevenson's Cévennes: 220 km, about a month at your pace.", "Севенны Стивенсона: 220 км, около месяца в вашем темпе.")),
