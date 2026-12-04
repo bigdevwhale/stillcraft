@@ -10060,7 +10060,7 @@ APPS = [
         "visual": "wl-home.png", "visual_ru": "wl-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/wildlings",
         "download": "https://github.com/bigdevwhale/wildlings/releases/latest/download/Wildling.apk",
-        "version": "v1.0.0",
+        "version": "v1.7.0",
         "tagline": ("Tame your habits: bad ones are wild beasts, good ones shy creatures.",
                     "Приручите свои привычки: вредные – дикие звери, полезные – пугливые зверьки."),
         "badge": ("Habits", "Привычки"),
@@ -10110,7 +10110,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
+            (("Version", "Версия"), ("v1.7.0 · home-screen widget", "v1.7.0 · виджет на главном экране")),
             (("File", "Файл"), ("Wildling.apk", "Wildling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Only notifications, for the evening question. The app doesn't go online at all. No account, no ads, no analytics.", "Только уведомления – для вечернего вопроса. В интернет приложение не выходит совсем. Без аккаунта, рекламы и аналитики.")),
