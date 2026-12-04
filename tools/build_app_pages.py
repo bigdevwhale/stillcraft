@@ -10287,7 +10287,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.2.0 · caffeine, blood pressure", "v1.2.0 · кофеин, давление")),
+            (("Version", "Версия"), ("v1.6.0", "v1.6.0")),
             (("File", "Файл"), ("Caregotchi.apk", "Caregotchi.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Notifications (the pet's reminders), exact alarms (medicine on the minute), internet (only the weather and air pressure). No account, no ads, no analytics.", "Уведомления (напоминания питомца), точные будильники (лекарства минута в минуту), интернет (только погода и давление). Без аккаунта, рекламы и аналитики.")),
