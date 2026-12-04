@@ -6832,7 +6832,7 @@ APPS = [
         "visual": "al-isle.png", "visual_ru": "al-isle.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/aloft",
         "download": "https://github.com/bigdevwhale/aloft/releases/latest/download/Aloft.apk",
-        "version": "v1.0.0",
+        "version": "v1.1.0",
         "tagline": ("A training log where five elemental spirits keep your floating island in the sky.",
                     "Дневник тренировок, в котором пять духов стихий держат в небе твой летучий остров."),
         "badge": ("A training log with a floating island · New", "Дневник тренировок с летучим островом · Новинка"),
