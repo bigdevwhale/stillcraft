@@ -1627,7 +1627,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.4.0", "v1.4.0")),
+            (("Version", "Версия"), ("v1.5.3 · half-yearly and yearly spells", "v1.5.3 · заклинания раз в полгода и раз в год")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Hearthspell.apk", "Hearthspell.apk")),
             (("Requires", "Нужно"), ("Android 8.0 (API 26) or newer. No Google services needed.", "Android 8.0 (API 26) или новее. Сервисы Google не нужны.")),
