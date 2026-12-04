@@ -10022,7 +10022,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.12.0 · all fifteen houses, every house on the map", "v1.12.0 · все 15 домов, режим «Все дома»")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Lingvale.apk", "Lingvale.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer, and at least one of Puffling, Pumpling, Pennyling, Reelkin, Inkling, Questling, Songling, Keyling or Familiar in its November 2026 version or newer.", "Android 9 (API 28) или новее и хотя бы одно из приложений Puffling, Pumpling, Pennyling, Reelkin, Inkling, Questling, Songling, Keyling или Familiar в версии от ноября 2026 года или новее.")),
