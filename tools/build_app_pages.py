@@ -7031,7 +7031,7 @@ APPS = [
         "visual": "sf-flight.png", "visual_ru": "sf-flight.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/softlanding",
         "download": "https://github.com/bigdevwhale/softlanding/releases/latest/download/SoftLanding.apk",
-        "version": "v1.0.1",
+        "version": "v1.3.0",
         "tagline": ("A calorie counter where every day is a balloon flight: land in your norm and you reach the next village and its recipe.",
                     "Счётчик калорий, где каждый день — полёт на воздушном шаре: попал в свою норму — долетел до следующей деревни, а там дают рецепт."),
         "badge": ("Calories without the chore · New", "Калории без рутины · Новинка"),
@@ -7093,7 +7093,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.1", "v1.0.1")),
+            (("Version", "Версия"), ("v1.3.0 · tasty foods and macros on average", "v1.3.0 · вкусное и средние БЖУ")),
             (("File", "Файл"), ("SoftLanding.apk, 5.5 MB", "SoftLanding.apk, 5,5 МБ")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. Scanning and label reading use Google Play services; everything else works without them.", "Android 9.0 (API 28) или новее. Сканеру и чтению этикеток нужны сервисы Google Play, всё остальное работает и без них.")),
             (("Permissions", "Разрешения"), ("Internet, only for Open Food Facts (it can be switched off); notifications, for one evening note. No camera permission: the scanner is Google's own screen and labels are shot with the phone's camera. No account, no ads, no analytics.",
