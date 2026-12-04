@@ -9761,7 +9761,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.4.0 · how far along each creature is", "v1.4.0 · сколько осталось до каждого существа")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Inkling.apk", "Inkling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
