@@ -10725,7 +10725,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.1.0 · creatures adapt, elites, «Gloom» levels", "v1.1.0 · адаптация существ, элиты, «Мрак»")),
+            (("Version", "Версия"), ("v1.3.0 · purse in the top bar, clearer numbers", "v1.3.0 · монеты наверху, понятные показатели")),
             (("File", "Файл"), ("Delve.apk", "Delve.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer, GPS.", "Android 9 (API 28) или новее, GPS.")),
             (("Permissions", "Разрешения"), ("Location (the dungeon follows your streets) and a walk service with a quiet notification. The street map comes from OpenStreetMap; your position stays on the phone. No ads, no account, no analytics.",
