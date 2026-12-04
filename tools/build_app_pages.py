@@ -11141,7 +11141,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.4.0 · dream book, own tags, editing dreams", "v1.4.0 · сонник, свои метки, правка снов")),
             (("File", "Файл"), ("Nightnest.apk", "Nightnest.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("No internet. Notifications for the evening reminder; usage access only if you turn on the sleep guess. No ads, no account, no analytics.",
