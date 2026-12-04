@@ -10461,7 +10461,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
             (("File", "Файл"), ("Caravan.apk", "Caravan.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Location while the app is open or a ride is on, notifications, Bluetooth (only to recognise your car, if you choose it). No ads, no account, no analytics.",
