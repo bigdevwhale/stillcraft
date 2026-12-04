@@ -8326,7 +8326,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · the first version", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.0.6 · jewellery and jewellery boxes", "v1.0.6 · украшения и шкатулки")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Hob.apk, 4.2 MB", "Hob.apk, 4,2 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
