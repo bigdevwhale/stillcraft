@@ -11305,7 +11305,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.1.0 · widget, light theme, the hero waits", "v1.1.0 · виджет, светлая тема, герой ждёт")),
             (("File", "Файл"), ("Pagewalker.apk", "Pagewalker.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Physical activity to count steps, notifications for counting in the background and for new stages, Health Connect only if you connect a watch. The internet only to check for new routes. No ads, no account, no analytics.",
