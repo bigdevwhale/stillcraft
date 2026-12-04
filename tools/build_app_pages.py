@@ -9001,7 +9001,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v0.9.0 (beta)", "v0.9.0 (бета)")),
+            (("Version", "Версия"), ("v0.16.0 (beta) · seeds into plant food, hens lay in winter", "v0.16.0 (бета) · семена в подкормку, куры несутся и зимой")),
             (("File", "Файл"), ("GreenStreet.apk, 3.4 MB", "GreenStreet.apk, 3,4 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer, with GPS.", "Android 9 (API 28) или новее, с GPS.")),
             (("Permissions", "Разрешения"), ("Location (beds are tended as you pass), notifications for the walk, internet once for the map of your district and for the weather. No account, no ads, no analytics.",
