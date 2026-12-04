@@ -10814,7 +10814,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.5.0 · night guard, several people and contexts", "v1.5.0 · ночной сторож, несколько людей и контекстов")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Deskling.apk", "Deskling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
