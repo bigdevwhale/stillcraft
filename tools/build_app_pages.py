@@ -8611,7 +8611,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.1 · first release", "v1.0.1 · первая версия")),
+            (("Version", "Версия"), ("v1.9.0 · the lamp, writing past the bell, your own start of the day", "v1.9.0 · лампа без срока, время после спринта, своё начало дня")),
             (("File", "Файл"), ("Keyling.apk", "Keyling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("None. No internet, no account, no ads, no analytics.", "Никаких. Без интернета, аккаунта, рекламы и аналитики.")),
