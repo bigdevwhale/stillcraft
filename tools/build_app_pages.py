@@ -11223,7 +11223,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.1", "v1.0.1")),
+            (("Version", "Версия"), ("v1.1.0 · home-screen widget", "v1.1.0 · виджет на рабочий стол")),
             (("File", "Файл"), ("Marginalia.apk", "Marginalia.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("No internet. Physical activity to count steps, notifications for counting in the background and for new pages, Health Connect only if you connect a watch. No ads, no account, no analytics.",
