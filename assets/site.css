@@ -81,6 +81,7 @@
   --ps-bg: #0A0912; --ps-deep: #06050B; --ps-card: #13111F; --ps-ink: #ECE6F5; --ps-muted: #9A93AD; --ps-gold: #E8C27A; --ps-violet: #8A6CFF; --ps-line: #25213A;
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
+  --ec-bg: #F3EFE6; --ec-deep: #DCEDE7; --ec-ink: #1F3638; --ec-muted: #546B6A; --ec-acc: #2E8A7E; --ec-line: #C6DDD5;
   --gi-bg: #F6EEDB; --gi-deep: #EADBB8; --gi-ink: #3B2C20; --gi-muted: #6F5A45; --gi-acc: #B4533A; --gi-line: #D9C59C;
   --pw-bg: #1E2128; --pw-deep: #14161B; --pw-ink: #EDE5D4; --pw-muted: #B4AB9A; --pw-acc: #E0AE62; --pw-line: #363B46;
   --mg-bg: #EFE0BF; --mg-deep: #DCC594; --mg-ink: #2B2118; --mg-muted: #6A563F; --mg-acc: #A8321E; --mg-line: #C2A673;
@@ -1962,3 +1963,15 @@ pre.code .c { opacity: 0.55; }
 .cv-gi img { box-shadow: 0 18px 44px rgb(59 44 32 / 0.25); }
 .app--giant .ap-visual img { box-shadow: 0 24px 60px rgb(59 44 32 / 0.3); border: 1px solid var(--gi-line); }
 .g-giant { --shot-bg: #F6EEDB; --shot-ratio: 540 / 1170; }
+
+.app--echoling { --fl: var(--ec-line); --fm: var(--ec-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(244 200 78 / 0.22) 0%, transparent 70%), linear-gradient(180deg, var(--ec-bg) 0%, var(--ec-deep) 100%); color: var(--ec-ink); }
+.app--echoling .app-tag { color: var(--ec-acc); }
+.app--echoling .app-lede em, .app--echoling h1 em { font-style: italic; color: #2E8A7E; }
+.app--echoling .btn-primary { background: #2E8A7E; color: #F3EFE6; }
+.app--echoling .btn-ghost { color: var(--ec-ink); border-color: var(--ec-ink); }
+.app--echoling .app-desc, .app--echoling .feats span, .app--echoling small { color: var(--ec-muted); }
+.pill.ec { --dot: #2E8A7E; }
+.cv-ec { background: radial-gradient(55% 40% at 50% 25%, rgb(244 200 78 / 0.25) 0%, transparent 70%), linear-gradient(180deg, #F3EFE6, #DCEDE7); }
+.cv-ec img { box-shadow: 0 18px 44px rgb(31 54 56 / 0.25); }
+.app--echoling .ap-visual img { box-shadow: 0 24px 60px rgb(31 54 56 / 0.3); border: 1px solid var(--ec-line); }
+.g-echoling { --shot-bg: #F3EFE6; --shot-ratio: 540 / 1170; }
