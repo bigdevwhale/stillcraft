@@ -159,6 +159,8 @@ PLAIN = {
                 "Маленький подарок каждый день от себя прошлого: заправь автомат с капсулами мелочами, опытом и записками, забудь — и крути ручку раз в день."),
     "pennyling": ("A money tracker where the month to payday is a winter: a daily ration, goals in jars, subscriptions, debts and 24 pets.",
                   "Учёт денег, где месяц до зарплаты – это зима: паёк на день, цели в банках, подписки, долги и 24 питомца."),
+    "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
+                "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
     "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
                 "Иностранный язык с нуля до C1: уроки, грамматика, повторение по расписанию и питомцы, которые растут вместе с тобой."),
     "stashling": ("A home for the links, notes and pictures you share from any app, found later in your own words.",
@@ -265,15 +267,15 @@ CATS = [
      ["lantern", "campfire", "marbles", "tessera", "nighttrain", "party", "archipelago", "fridge", "matryoshka", "charms", "giant", "specimen", "ties", "notch", "silverbox"]),
     ("self", ("You and your life", "Вы и ваша жизнь"),
      ("Your time, your wins, who you want to be, letters to the future, moments worth keeping.", "Ваше время, ваши победы, каким вы хотите быть, письма в будущее и моменты, которые стоит сохранить."),
-     ["anyway", "calavera", "dearme", "glow", "prism", "shapito", "lodger", "capsule", "lot", "honours", "underbed", "unwritten", "silverlining", "insidejob", "hoard", "theusual", "carriage", "gossamer", "nooklings", "cabinet", "hob", "hourglass"]),
+     ["anyway", "calavera", "dearme", "glow", "prism", "shapito", "lodger", "capsule", "lot", "honours", "underbed", "unwritten", "silverlining", "insidejob", "hoard", "theusual", "carriage", "gossamer", "nooklings", "cabinet", "hob", "hourglass", "bloomling"]),
 ]
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 116 free apps", "Stillcraft · 116 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 117 free apps", "Stillcraft · 117 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 115 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 115 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 116 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 116 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -284,7 +286,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("116 apps, <em>grouped by what they help with.</em>", "116 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("117 apps, <em>grouped by what they help with.</em>", "117 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -348,6 +350,7 @@ WORDS = {
     "archipelago": "archipelago islands island bridges bridge sea chart map friends friendship make friends new people meet people meeting strangers social anxiety shy introvert courage small talk conversation invite invitation loneliness lonely community club hobby group keep in touch follow up second time reminder hall 50 hours 200 hours close friend acquaintance lighthouse party gathering introduce mutual friends years anniversary journal мостки архипелаг острова мосты карта друзья дружба знакомства новые люди познакомиться незнакомцы стеснительность интроверт смелость разговор пригласить одиночество клуб общение второй раз поддерживать связь маяк вечеринка годовщина журнал",
     "shapito": "shapito big top circus comfort zone step out courage brave fear fears anxiety social anxiety shy shyness exposure exposure therapy challenge challenges daily challenge dare self improvement growth confidence public speaking phone calls saying no boundaries conflict asking for help vulnerability feelings unknown change decisions new places alone mistakes perfectionism imperfection beginner sharing work praise money charging being seen body image sport discomfort drum roll applause lion tamer ringmaster clown juggler magician strongman tightrope trapeze pixel art game шапито цирк зона комфорта выйти из зоны комфорта смелость страх страхи тревога социальная тревожность стеснительность застенчивость экспозиция вызов челлендж саморазвитие рост уверенность публичные выступления звонки сказать нет границы конфликты просить помощи уязвимость чувства неизвестность перемены решения новые места одному ошибки перфекционизм новичок показать творчество похвала деньги быть замеченным тело спорт дискомфорт барабанная дробь аплодисменты укротитель конферансье клоун жонглёр фокусник силач канатоходец гимнаст пиксель игра",
     "pennyling": "pennyling money tracker budget budgeting personal finance expense tracker spending tracker expenses daily budget allowance payday salary pay period bills rent subscriptions subscription tracker savings goals saving jar debt debts snowball avalanche emergency fund net worth cash card accounts bank notifications statistics forecast calendar cost in hours inflation wishlist impulse buying virtual pet pets hamster squirrel tamagotchi gamification pixel art деньги учёт денег учет расходов бюджет личные финансы трекер расходов траты расходы доходы паёк на день зарплата аванс счета коммуналка аренда подписки сбережения копилка цели накопления долги кредит кредитка снежный ком лавина подушка безопасности капитал наличные карта уведомления банка статистика прогноз календарь инфляция список желаний импульсивные покупки питомец питомцы хомяк белка тамагочи геймификация пиксель",
+    "bloomling": "bloomling палисадник mood tracker трекер настроения mood diary дневник настроения journal дневник diary emotions эмоции чувства feelings mental health ментальное здоровье self-care забота о себе flowers цветы garden сад pets питомцы virtual pet cozy уютное daylio finch",
     "echoling": "echoling словечки language languages язык языки изучение языков learn languages duolingo дуолинго english английский spanish испанский french французский german немецкий italian итальянский portuguese португальский turkish турецкий japanese японский korean корейский chinese китайский russian русский grammar грамматика words слова vocabulary лексика flashcards карточки anki анки fsrs spaced repetition интервальное повторение listening аудирование speaking произношение reading чтение kanji иероглифы hangul хангыль a1 c1 pets питомцы",
     "stashling": "stashling stashlings кладовички закладки bookmarks read later отложенное ссылки links сохранить save pocket raindrop заметки notes поиск search статьи articles рецепты recipes видео video",
     "hourglass": "hourglass песочные часы life expectancy продолжительность жизни сколько проживу how long will i live longevity долголетие статистика statistics habits привычки health здоровье smoking курение game игра simulator симулятор жизни",
