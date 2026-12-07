@@ -81,6 +81,7 @@
   --ps-bg: #0A0912; --ps-deep: #06050B; --ps-card: #13111F; --ps-ink: #ECE6F5; --ps-muted: #9A93AD; --ps-gold: #E8C27A; --ps-violet: #8A6CFF; --ps-line: #25213A;
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
+  --lf-bg: #EFE4CC; --lf-deep: #D9C7A2; --lf-ink: #2E2418; --lf-muted: #6B5A44; --lf-acc: #2F5A55; --lf-line: #C9B48C;
   --bl-bg: #F7F1E3; --bl-deep: #E3ECD9; --bl-ink: #3B3427; --bl-muted: #6E6656; --bl-acc: #5E7F4F; --bl-line: #D8D2BC;
   --ec-bg: #F3EFE6; --ec-deep: #DCEDE7; --ec-ink: #1F3638; --ec-muted: #546B6A; --ec-acc: #2E8A7E; --ec-line: #C6DDD5;
   --gi-bg: #F6EEDB; --gi-deep: #EADBB8; --gi-ink: #3B2C20; --gi-muted: #6F5A45; --gi-acc: #B4533A; --gi-line: #D9C59C;
@@ -1988,3 +1989,15 @@ pre.code .c { opacity: 0.55; }
 .cv-bl img { box-shadow: 0 18px 44px rgb(59 52 39 / 0.25); }
 .app--bloomling .ap-visual img { box-shadow: 0 24px 60px rgb(59 52 39 / 0.3); border: 1px solid var(--bl-line); }
 .g-bloomling { --shot-bg: #F7F1E3; --shot-ratio: 540 / 1170; }
+
+.app--lostfound { --fl: var(--lf-line); --fm: var(--lf-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(255 214 140 / 0.28) 0%, transparent 70%), linear-gradient(180deg, var(--lf-bg) 0%, var(--lf-deep) 100%); color: var(--lf-ink); }
+.app--lostfound .app-tag { color: var(--lf-acc); }
+.app--lostfound .app-lede em, .app--lostfound h1 em { font-style: italic; color: #9A3B28; }
+.app--lostfound .btn-primary { background: #2F5A55; color: #F3EAD6; }
+.app--lostfound .btn-ghost { color: var(--lf-ink); border-color: var(--lf-ink); }
+.app--lostfound .app-desc, .app--lostfound .feats span, .app--lostfound small { color: var(--lf-muted); }
+.pill.lf { --dot: #2F5A55; }
+.cv-lf { background: radial-gradient(55% 40% at 50% 25%, rgb(255 214 140 / 0.3) 0%, transparent 70%), linear-gradient(180deg, #EFE4CC, #D9C7A2); }
+.cv-lf img { box-shadow: 0 18px 44px rgb(46 36 24 / 0.3); }
+.app--lostfound .ap-visual img { box-shadow: 0 24px 60px rgb(46 36 24 / 0.35); border: 1px solid var(--lf-line); }
+.g-lostfound { --shot-bg: #EFE4CC; --shot-ratio: 540 / 1170; }
