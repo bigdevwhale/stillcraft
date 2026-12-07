@@ -160,7 +160,7 @@ PLAIN = {
     "pennyling": ("A money tracker where the month to payday is a winter: a daily ration, goals in jars, subscriptions, debts and 24 pets.",
                   "Учёт денег, где месяц до зарплаты – это зима: паёк на день, цели в банках, подписки, долги и 24 питомца."),
     "lostfound": ("A calm hidden-object game: read the client's letter and find the lost things in 63 painted places.",
-                "Спокойная игра на поиск предметов: читаешь письмо и ищешь потерянные вещи в 63 нарисованных местах."),
+                "Игра на поиск предметов: читаешь письмо и ищешь потерянные вещи в 63 нарисованных местах."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
                 "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
     "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
