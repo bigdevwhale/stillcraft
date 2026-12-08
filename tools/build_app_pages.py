@@ -7751,7 +7751,7 @@ APPS = [
         "visual": "po-map.png", "visual_ru": "po-map.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/postround",
         "download": "https://github.com/bigdevwhale/postround/releases/latest/download/PosteRestante.apk",
-        "version": "v1.0.0",
+        "version": "v1.5.0",
         "tagline": ("Be the postman of your own neighbourhood: real house numbers, made-up residents, mail handed over only at the door, and letters you carry between houses.", "Станьте почтальоном своего района: номера домов настоящие, жильцы выдуманные, письмо вручается только у двери, а переписку соседей вы носите сами."),
         "badge": ("Walks with a bag of letters", "Прогулки с сумкой писем"),
         "status": ("ok", "New", "Новинка"),
@@ -7817,7 +7817,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.4.0", "v1.4.0")),
+            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
             (("File", "Файл"), ("PosteRestante.apk, 3.6 MB", "PosteRestante.apk, 3,6 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Location (which house you stand at), physical activity (the phone's step counter), notifications for the round and telegrams, internet for the map and the weather. Health Connect only if you choose it. No account, no ads, no analytics.",
