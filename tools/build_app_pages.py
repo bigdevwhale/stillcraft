@@ -1552,7 +1552,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/hearthspell",
         "download": "https://github.com/bigdevwhale/hearthspell/releases/latest/download/Hearthspell.apk",
         "play": "https://play.google.com/store/apps/details?id=app.hearthspell",
-        "version": "v1.4.0",
+        "version": "v1.5.4",
         "tagline": ("Chores as spells in a wizard's tower: keep the floors bright, wake the helpers.", "Домашние дела как заклинания в башне волшебника: держи этажи в чистоте и буди помощников."),
         "badge": ("Cozy chores in a wizard's tower · New", "Уютные дела в башне волшебника · Новинка"),
         "status": ("ok", "New", "Новинка"),
@@ -1627,7 +1627,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.5.3 · half-yearly and yearly spells", "v1.5.3 · заклинания раз в полгода и раз в год")),
+            (("Version", "Версия"), ("v1.5.4 · stairs between rooms", "v1.5.4 · лестница между комнатами")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Hearthspell.apk", "Hearthspell.apk")),
             (("Requires", "Нужно"), ("Android 8.0 (API 26) or newer. No Google services needed.", "Android 8.0 (API 26) или новее. Сервисы Google не нужны.")),
