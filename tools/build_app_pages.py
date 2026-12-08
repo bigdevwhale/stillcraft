@@ -7857,7 +7857,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/opposite",
         "download": "https://github.com/bigdevwhale/opposite/releases/latest/download/TheHouseOpposite.apk",
         "play": "https://play.google.com/store/apps/details?id=app.opposite",
-        "version": "v1.1.0",
+        "version": "v1.2.2",
         "tagline": ("An advent calendar across the yard: a window lights each evening after the real sunset, once you've done the day's small deed, and someone in the house is leaving presents.", "Адвент-календарь в окнах дома напротив: сделайте маленькое дело дня, и после заката загорится новое окно. А кто-то из соседей тайком оставляет подарки под дверями."),
         "badge": ("A December advent calendar", "Декабрьский адвент-календарь"),
         "status": ("ok", "New", "Новинка"),
@@ -7919,7 +7919,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.1.0 · watercolour art, any start date", "v1.1.0 · акварель, любая дата старта")),
+            (("Version", "Версия"), ("v1.2.2", "v1.2.2")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("TheHouseOpposite.apk, 8.8 MB", "TheHouseOpposite.apk, 8,8 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
