@@ -1669,7 +1669,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/familiar",
         "download": "https://github.com/bigdevwhale/familiar/releases/latest/download/Familiar.apk",
         "play": "https://play.google.com/store/apps/details?id=app.familiar",
-        "version": "v1.1.1",
+        "version": "v1.23.0",
         "tagline": ("A pixel-art familiar that feeds on the pages you read.", "Пиксельный фамильяр, который питается прочитанными страницами."),
         "badge": ("A reading pet in pixel art · New", "Питомец для чтения в пиксель-арте · Новинка"),
         "status": ("ok", "New", "Новинка"),
@@ -1728,7 +1728,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.1.1", "v1.1.1")),
+            (("Version", "Версия"), ("v1.23.0", "v1.23.0")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Familiar.apk", "Familiar.apk")),
             (("Requires", "Нужно"), ("Android 8.0 (API 26) or newer. No Google services needed.", "Android 8.0 (API 26) или новее. Сервисы Google не нужны.")),
