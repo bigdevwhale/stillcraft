@@ -6725,7 +6725,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/reelkin",
         "download": "https://github.com/bigdevwhale/reelkin/releases/latest/download/Reelkin.apk",
         "play": "https://play.google.com/store/apps/details?id=app.reelkin",
-        "version": "v2.0.0",
+        "version": "v2.14.0",
         "tagline": ("Films and series raise a small pet in a projectionist's booth, and every film seats a spectator in your hall.", "Дневник фильмов и сериалов с питомцем, который живёт в будке киномеханика и растёт с каждым просмотром."),
         "badge": ("A film diary with a pet · 2.0", "Дневник кино с питомцем · 2.0"),
         "status": ("ok", "New", "Новинка"),
@@ -6793,7 +6793,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v2.12.0", "v2.12.0")),
+            (("Version", "Версия"), ("v2.14.0", "v2.14.0")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Reelkin.apk, 12 MB", "Reelkin.apk, 12 МБ")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. No Google services needed.", "Android 9.0 (API 28) или новее. Сервисы Google не нужны.")),
