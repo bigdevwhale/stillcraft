@@ -8561,7 +8561,7 @@ APPS = [
         "visual": "kl-desk.png", "visual_ru": "kl-desk.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/keyling",
         "download": "https://github.com/bigdevwhale/keyling/releases/latest/download/Keyling.apk",
-        "version": "v1.0.1",
+        "version": "v1.10.0",
         "tagline": ("Little creatures under your keys eat the words you write.",
                     "Маленькие существа под клавишами едят слова, которые вы пишете."),
         "badge": ("Writing", "Письмо"),
@@ -8611,7 +8611,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.9.0 · the lamp, writing past the bell, your own start of the day", "v1.9.0 · лампа без срока, время после спринта, своё начало дня")),
+            (("Version", "Версия"), ("v1.10.0 · book total for an earlier day, delete a book", "v1.10.0 · итог книги за прошлый день, удаление книги")),
             (("File", "Файл"), ("Keyling.apk", "Keyling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("None. No internet, no account, no ads, no analytics.", "Никаких. Без интернета, аккаунта, рекламы и аналитики.")),
