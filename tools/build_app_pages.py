@@ -9886,7 +9886,7 @@ APPS = [
         "visual": "ql-home.png", "visual_ru": "ql-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/questling",
         "download": "https://github.com/bigdevwhale/questling/releases/latest/download/Questling.apk",
-        "version": "v1.0.0",
+        "version": "v1.3.4",
         "tagline": ("A diary of the games you play, with creatures and trophies.",
                     "Дневник видеоигр и настолок с питомцами и трофеями."),
         "badge": ("Games", "Игры"),
@@ -9936,7 +9936,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.3.4 · catalogue search fixed, a «Dropped» status", "v1.3.4 · поиск в каталоге без сбоев, статус «Брошена»")),
             (("File", "Файл"), ("Questling.apk", "Questling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Internet for the game catalogue and the weather in the window; notifications for the session clock and the break reminder. Access to photos and to usage data is off until you turn it on: the first finds a session's screenshots, the second finds games played on the phone. No account, no ads, no analytics.", "Интернет нужен для каталога игр и погоды за окном, уведомления – для таймера сессии и напоминания о перерыве. Доступ к фото и к статистике использования выключен, пока вы сами его не включите: первый нужен, чтобы находить скриншоты сессии, второй – чтобы находить игры на телефоне. Без аккаунта, рекламы и аналитики.")),
