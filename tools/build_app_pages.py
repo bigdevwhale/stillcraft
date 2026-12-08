@@ -11179,7 +11179,7 @@ APPS = [
         "visual": "mg-path.png", "visual_ru": "mg-path.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/marginalia",
         "download": "https://github.com/bigdevwhale/marginalia/releases/latest/download/Marginalia.apk",
-        "version": "v1.0.1",
+        "version": "v1.2.0",
         "tagline": ("A step counter that walks a runaway out of hell.",
                     "Шагомер, который выводит беглеца из ада."),
         "badge": ("Walking", "Ходьба"),
@@ -11223,7 +11223,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.1.0 · home-screen widget", "v1.1.0 · виджет на рабочий стол")),
+            (("Version", "Версия"), ("v1.2.0 · daily lesson by hand", "v1.2.0 · урок на день вручную")),
             (("File", "Файл"), ("Marginalia.apk", "Marginalia.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("No internet. Physical activity to count steps, notifications for counting in the background and for new pages, Health Connect only if you connect a watch. No ads, no account, no analytics.",
