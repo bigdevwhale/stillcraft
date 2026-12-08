@@ -10411,7 +10411,7 @@ APPS = [
         "visual": "cn-gate.png", "visual_ru": "cn-gate.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/caravan",
         "download": "https://github.com/bigdevwhale/caravan/releases/latest/download/Caravan.apk",
-        "version": "v1.0.0",
+        "version": "v1.5.1",
         "tagline": ("A trading game for people who ride around the city a lot.",
                     "Торговая игра для тех, кто много ездит по городу."),
         "badge": ("City rides", "Поездки"),
@@ -10461,7 +10461,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
+            (("Version", "Версия"), ("v1.5.1", "v1.5.1")),
             (("File", "Файл"), ("Caravan.apk", "Caravan.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Location while the app is open or a ride is on, notifications, Bluetooth (only to recognise your car, if you choose it). No ads, no account, no analytics.",
