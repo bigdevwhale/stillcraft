@@ -11590,7 +11590,7 @@ APPS = [
         "visual": "lf-search.png", "visual_ru": "lf-search.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/lostfound",
         "download": "https://github.com/bigdevwhale/lostfound/releases/latest/download/LostFound.apk",
-        "version": "v1.0.0",
+        "version": "v1.0.1",
         "tagline": ("A hidden-object game: people lose things, and you and Badger the basset hound find them.",
                     "Игра на поиск предметов: люди теряют вещи, а вы с псом Барсуком их находите."),
         "badge": ("63 places", "63 места"),
@@ -11634,7 +11634,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.0.1", "v1.0.1")),
             (("File", "Файл"), ("LostFound.apk", "LostFound.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Vibration only. No internet, no ads, no purchases, no account, no analytics.",
