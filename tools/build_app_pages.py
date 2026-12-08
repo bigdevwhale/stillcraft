@@ -8469,7 +8469,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/songling",
         "download": "https://github.com/bigdevwhale/songling/releases/latest/download/Songling.apk",
         "play": "https://play.google.com/store/apps/details?id=app.songling",
-        "version": "v1.7.1",
+        "version": "v1.19.0",
         "tagline": ("A pet that listens to music with you, from any player, and grows with every minute.",
                     "Питомец, который слушает с вами музыку из любого плеера и растёт от каждой минуты."),
         "badge": ("Music", "Музыка"),
@@ -8523,7 +8523,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.1.0 · player widget, apps to hear", "v1.1.0 · виджет плеера, выбор приложений")),
+            (("Version", "Версия"), ("v1.19.0 · movable den things, swipe between pets", "v1.19.0 · вещи в логове двигаются, свайп между питомцами")),
             (("File", "Файл"), ("Songling.apk, 4.4 MB", "Songling.apk, 4,4 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Notification access, only to see what plays. Internet for covers, genres, countries and the weather in the window. No account, no ads, no analytics.",
