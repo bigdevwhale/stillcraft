@@ -11097,7 +11097,7 @@ APPS = [
         "visual": "nn-nest.png", "visual_ru": "nn-nest.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/nightnest",
         "download": "https://github.com/bigdevwhale/nightnest/releases/latest/download/Nightnest.apk",
-        "version": "v1.0.0",
+        "version": "v1.5.0",
         "tagline": ("A sleep pet: every night someone new hatches in the nest.",
                     "Питомец для сна: каждую ночь в гнезде вылупляется кто-то новый."),
         "badge": ("Sleep", "Сон"),
@@ -11141,7 +11141,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.4.0 · dream book, own tags, editing dreams", "v1.4.0 · сонник, свои метки, правка снов")),
+            (("Version", "Версия"), ("v1.5.0 · pick who sits in sight", "v1.5.0 · кто сидит на виду")),
             (("File", "Файл"), ("Nightnest.apk", "Nightnest.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("No internet. Notifications for the evening reminder; usage access only if you turn on the sleep guess. No ads, no account, no analytics.",
