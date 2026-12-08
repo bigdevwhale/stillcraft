@@ -9446,7 +9446,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/pumpling",
         "download": "https://github.com/bigdevwhale/pumpling/releases/latest/download/Pumpling.apk",
         "play": "https://play.google.com/store/apps/details?id=app.pumpling",
-        "version": "v1.15.0",
+        "version": "v1.16.0",
         "tagline": ("A workout log with pets that train alongside you.",
                     "Дневник тренировок с питомцами, которые тренируются вместе с вами."),
         "badge": ("Fitness", "Тренировки"),
@@ -9496,7 +9496,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.15.0 · goal by kind, muscles in the workout, screen stays on", "v1.15.0 · цель по видам тренировок, мышцы на тренировке, экран не гаснет")),
+            (("Version", "Версия"), ("v1.16.0 · solid purple pets, a coloured week card, one-sided sets", "v1.16.0 · питомцы без дыр, цветная карточка недели, подходы на каждую сторону")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Pumpling.apk", "Pumpling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
