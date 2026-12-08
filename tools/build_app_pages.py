@@ -11261,7 +11261,7 @@ APPS = [
         "visual": "pw-path.png", "visual_ru": "pw-path.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/pagewalker",
         "download": "https://github.com/bigdevwhale/pagewalker/releases/latest/download/Pagewalker.apk",
-        "version": "v1.1.0",
+        "version": "v1.5.0",
         "tagline": ("A step counter that walks you along roads from books.",
                     "Шагомер, с которым вы идёте по дорогам из книг."),
         "badge": ("Walking", "Ходьба"),
@@ -11305,7 +11305,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.1.0 · widget, light theme, the hero waits", "v1.1.0 · виджет, светлая тема, герой ждёт")),
+            (("Version", "Версия"), ("v1.5.0 · what is left, stages inserted", "v1.5.0 · сколько осталось, вставка этапов")),
             (("File", "Файл"), ("Pagewalker.apk", "Pagewalker.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Physical activity to count steps, notifications for counting in the background and for new stages, Health Connect only if you connect a watch. The internet only to check for new routes. No ads, no account, no analytics.",
