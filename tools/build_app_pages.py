@@ -4305,7 +4305,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/stringer",
         "download": "https://github.com/bigdevwhale/stringer/releases/latest/download/Stringer.apk",
         "play": "https://play.google.com/store/apps/details?id=app.stringer",
-        "version": "v1.1.2",
+        "version": "v1.6.0",
         "tagline": ("Every walk is an assignment from the district paper. The editor wires one ordinary thing to shoot, with a twist; you bring back a frame, it's printed as a halftone, and on Sunday the week comes out as an issue.",
                     "Каждый выход на улицу — задание районной газеты. Редактор телеграфирует одну обычную вещь, которую надо снять, с изюминкой; вы приносите кадр, он печатается газетным растром, а по воскресеньям неделя выходит номером."),
         "badge": ("Walks with an assignment · New", "Прогулки с заданием · Новинка"),
@@ -4382,7 +4382,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.5.0", "v1.5.0")),
+            (("Version", "Версия"), ("v1.6.0 · paper designs, gentler screen, birds", "v1.6.0 · оформления газеты, мягкий растр, птицы")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Stringer.apk", "Stringer.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer with a camera app. No Google services needed.", "Android 9.0 (API 28) или новее с приложением камеры. Сервисы Google не нужны.")),
