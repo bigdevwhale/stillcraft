@@ -162,7 +162,7 @@ PLAIN = {
     "lostfound": ("A calm hidden-object game: read the client's letter and find the lost things in 63 painted places.",
                 "Игра на поиск предметов: читаешь письмо и ищешь потерянные вещи в 63 нарисованных местах."),
     "nightfair": ("A puzzle game of seven tents at a travelling night fair: match three, a shooting gallery, packing, mirrors, wires and threads.",
-                  "Головоломки в семи шатрах бродячей ночной ярмарки: три в ряд, тир, упаковка, зеркала, провода и нитки."),
+                  "Головоломки в семи шатрах бродячей ночной ярмарки: три в ряд, тир, ящики в фургоне, зеркала, провода и нити."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
                 "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
     "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
