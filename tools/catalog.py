@@ -161,6 +161,8 @@ PLAIN = {
                   "Учёт денег, где месяц до зарплаты – это зима: паёк на день, цели в банках, подписки, долги и 24 питомца."),
     "lostfound": ("A calm hidden-object game: read the client's letter and find the lost things in 63 painted places.",
                 "Игра на поиск предметов: читаешь письмо и ищешь потерянные вещи в 63 нарисованных местах."),
+    "nightfair": ("A puzzle game of seven tents at a travelling night fair: match three, a shooting gallery, packing, mirrors, wires and threads.",
+                  "Головоломки в семи шатрах бродячей ночной ярмарки: три в ряд, тир, упаковка, зеркала, провода и нитки."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
                 "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
     "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
@@ -254,7 +256,7 @@ PLAIN = {
 CATS = [
     ("calm", ("Calm and worry", "Спокойствие и тревога"),
      ("Breathing, meditation, and a way through thoughts that won't let go.", "Дыхание, медитации и способ справиться с мыслями, которые не отпускают."),
-     ["swisszen", "serene", "counterweight", "keeper", "kite", "spintop", "hushwood", "heartwood", "pilgrim", "horae", "longwave", "nightnest", "puffling", "tincture", "lostfound"]),
+     ["swisszen", "serene", "counterweight", "keeper", "kite", "spintop", "hushwood", "heartwood", "pilgrim", "horae", "longwave", "nightnest", "puffling", "tincture", "lostfound", "nightfair"]),
     ("focus", ("Focus and the phone", "Фокус и телефон"),
      ("Fewer feeds, fewer distractions, fewer impulse buys, and help giving something up.", "Меньше лент, отвлечений и импульсивных покупок и помощь, чтобы от чего-то отказаться."),
      ["focusshield", "obol", "unhook", "vigil", "cellar", "papertrail", "sidea", "rewind", "mimic", "reelkin", "songling", "rustle", "pennyling", "questling", "lingvale"]),
@@ -274,10 +276,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 118 free apps", "Stillcraft · 118 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 119 free apps", "Stillcraft · 119 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 117 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 117 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 118 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 118 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -288,7 +290,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("118 apps, <em>grouped by what they help with.</em>", "118 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("119 apps, <em>grouped by what they help with.</em>", "119 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -353,6 +355,7 @@ WORDS = {
     "shapito": "shapito big top circus comfort zone step out courage brave fear fears anxiety social anxiety shy shyness exposure exposure therapy challenge challenges daily challenge dare self improvement growth confidence public speaking phone calls saying no boundaries conflict asking for help vulnerability feelings unknown change decisions new places alone mistakes perfectionism imperfection beginner sharing work praise money charging being seen body image sport discomfort drum roll applause lion tamer ringmaster clown juggler magician strongman tightrope trapeze pixel art game шапито цирк зона комфорта выйти из зоны комфорта смелость страх страхи тревога социальная тревожность стеснительность застенчивость экспозиция вызов челлендж саморазвитие рост уверенность публичные выступления звонки сказать нет границы конфликты просить помощи уязвимость чувства неизвестность перемены решения новые места одному ошибки перфекционизм новичок показать творчество похвала деньги быть замеченным тело спорт дискомфорт барабанная дробь аплодисменты укротитель конферансье клоун жонглёр фокусник силач канатоходец гимнаст пиксель игра",
     "pennyling": "pennyling money tracker budget budgeting personal finance expense tracker spending tracker expenses daily budget allowance payday salary pay period bills rent subscriptions subscription tracker savings goals saving jar debt debts snowball avalanche emergency fund net worth cash card accounts bank notifications statistics forecast calendar cost in hours inflation wishlist impulse buying virtual pet pets hamster squirrel tamagotchi gamification pixel art деньги учёт денег учет расходов бюджет личные финансы трекер расходов траты расходы доходы паёк на день зарплата аванс счета коммуналка аренда подписки сбережения копилка цели накопления долги кредит кредитка снежный ком лавина подушка безопасности капитал наличные карта уведомления банка статистика прогноз календарь инфляция список желаний импульсивные покупки питомец питомцы хомяк белка тамагочи геймификация пиксель",
     "lostfound": "lostfound lost and found бюро находок hidden object поиск предметов найди предмет seek and find игра game puzzle головоломка casual казуальная cozy уютная relax отдых детектив detective dog собака basset бассет search it",
+    "nightfair": "nightfair night fair ночная ярмарка fair ярмарка carnival funfair circus цирк шатёр шатры tent tents puzzle puzzles головоломка головоломки game игра match 3 match three три в ряд bubble shooter шарики тир shooting gallery 2048 merge слияние packing упаковка block puzzle блоки mirrors зеркала laser beam луч pipes wires провода трубы flow connect dots нитки линии flags флаги garlands гирлянды levels уровни pets питомцы full moon полнолуние offline без интернета casual казуальная",
     "bloomling": "bloomling палисадник mood tracker трекер настроения mood diary дневник настроения journal дневник diary emotions эмоции чувства feelings mental health ментальное здоровье self-care забота о себе flowers цветы garden сад pets питомцы virtual pet cozy уютное daylio finch",
     "echoling": "echoling словечки language languages язык языки изучение языков learn languages duolingo дуолинго english английский spanish испанский french французский german немецкий italian итальянский portuguese португальский turkish турецкий japanese японский korean корейский chinese китайский russian русский grammar грамматика words слова vocabulary лексика flashcards карточки anki анки fsrs spaced repetition интервальное повторение listening аудирование speaking произношение reading чтение kanji иероглифы hangul хангыль a1 c1 pets питомцы",
     "stashling": "stashling stashlings кладовички закладки bookmarks read later отложенное ссылки links сохранить save pocket raindrop заметки notes поиск search статьи articles рецепты recipes видео video",

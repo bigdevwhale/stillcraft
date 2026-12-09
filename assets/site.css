@@ -82,6 +82,7 @@
   --sg-bg: #F3EADB; --sg-deep: #E9DDC8; --sg-card: #FFF8EE; --sg-ink: #3B2A22; --sg-muted: #7E6A59; --sg-terra: #C8553D; --sg-line: #E2D4BF;
   --kl-bg: #EEF0F6; --kl-deep: #DCE1EE; --kl-card: #FFFFFF; --kl-ink: #1E2238; --kl-muted: #5F6680; --kl-acc: #3557C9; --kl-line: #CDD4E6;
   --lf-bg: #EFE4CC; --lf-deep: #D9C7A2; --lf-ink: #2E2418; --lf-muted: #6B5A44; --lf-acc: #2F5A55; --lf-line: #C9B48C;
+  --nf-bg: #1B2431; --nf-deep: #10161F; --nf-ink: #F4EAD6; --nf-muted: #C2B59C; --nf-acc: #E9A971; --nf-line: #3A4352;
   --bl-bg: #F7F1E3; --bl-deep: #E3ECD9; --bl-ink: #3B3427; --bl-muted: #6E6656; --bl-acc: #5E7F4F; --bl-line: #D8D2BC;
   --ec-bg: #F3EFE6; --ec-deep: #DCEDE7; --ec-ink: #1F3638; --ec-muted: #546B6A; --ec-acc: #2E8A7E; --ec-line: #C6DDD5;
   --gi-bg: #F6EEDB; --gi-deep: #EADBB8; --gi-ink: #3B2C20; --gi-muted: #6F5A45; --gi-acc: #B4533A; --gi-line: #D9C59C;
@@ -2001,3 +2002,15 @@ pre.code .c { opacity: 0.55; }
 .cv-lf img { box-shadow: 0 18px 44px rgb(46 36 24 / 0.3); }
 .app--lostfound .ap-visual img { box-shadow: 0 24px 60px rgb(46 36 24 / 0.35); border: 1px solid var(--lf-line); }
 .g-lostfound { --shot-bg: #EFE4CC; --shot-ratio: 540 / 1170; }
+
+.app--nightfair { --fl: var(--nf-line); --fm: var(--nf-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(233 169 113 / 0.2) 0%, transparent 70%), linear-gradient(180deg, var(--nf-bg) 0%, var(--nf-deep) 100%); color: var(--nf-ink); }
+.app--nightfair .app-tag { color: var(--nf-acc); }
+.app--nightfair .app-lede em, .app--nightfair h1 em { font-style: italic; color: #EBC99E; }
+.app--nightfair .btn-primary { background: #C0372A; color: #F4EAD6; }
+.app--nightfair .btn-ghost { color: var(--nf-ink); border-color: var(--nf-ink); }
+.app--nightfair .app-desc, .app--nightfair .feats span, .app--nightfair small { color: var(--nf-muted); }
+.pill.nf { --dot: #C0372A; }
+.cv-nf { background: radial-gradient(55% 40% at 50% 25%, rgb(233 169 113 / 0.22) 0%, transparent 70%), linear-gradient(180deg, #1B2431, #10161F); }
+.cv-nf img { box-shadow: 0 18px 44px rgb(6 10 16 / 0.5); }
+.app--nightfair .ap-visual img { box-shadow: 0 24px 60px rgb(6 10 16 / 0.55); border: 1px solid var(--nf-line); }
+.g-nightfair { --shot-bg: #1B2431; --shot-ratio: 540 / 1170; }

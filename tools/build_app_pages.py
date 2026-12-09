@@ -11663,6 +11663,89 @@ APPS = [
               "Нет. Все 63 места уже внутри приложения, и в сеть оно не ходит.")),
         ],
     },
+    {
+        "slug": "nightfair",
+        "name": "Night Fair",
+        "name_ru": "Ночная ярмарка", "name_ru_acc": "Ночную ярмарку", "name_ru_gen": "Ночной ярмарки",
+        "panel": "app--nightfair",
+        "gallery": "g-nightfair",
+        "icon": "nightfair-logo.png",
+        "visual": "nf-fair.png", "visual_ru": "nf-fair.ru.png", "visual_wide": False,
+        "repo": "https://github.com/bigdevwhale/nightfair",
+        "download": "https://github.com/bigdevwhale/nightfair/releases/latest/download/NightFair.apk",
+        "version": "v1.0.0",
+        "tagline": ("Seven puzzle tents of a travelling fair that opens only at night.",
+                    "Семь шатров с головоломками на бродячей ярмарке, которая открывается только ночью."),
+        "badge": ("7 tents", "7 шатров"),
+        "status": ("ok", "New", "Новинка"),
+        "file_badge": ("APK ready", "APK готов"),
+        "plat_badge": "Android 9.0+",
+        "title": ("The fair has come to town. <em>The tents open after dark.</em>",
+                  "В город приехала ярмарка. <em>Шатры откроются, когда стемнеет.</em>"),
+        "desc": ("Night Fair is seven puzzle games in one. A travelling fair rolls from town to town after dark, and every tent runs its own programme: match three at the caramel stall, paper lanterns at the shooting gallery, balloons to merge, wagons to pack, a hall of mirrors, garlands and flags. Each tent has hundreds of numbers and new rules keep arriving for months. Stars from every tent move the whole fair down the road to the next town.",
+                 "«Ночная ярмарка» – это семь головоломок в одной игре. С наступлением темноты бродячая ярмарка переезжает из города в город, и в каждом шатре своя программа: три в ряд в карамельной лавке, тир с бумажными фонариками, воздушные шары, фургоны, которые надо плотно загрузить, кривые зеркала, гирлянды и флаги. В каждом шатре сотни номеров, а новые правила появляются месяцами. Звёзды из всех шатров везут ярмарку дальше по дороге, в следующий город."),
+        "cta": ("Download APK", "Скачать APK"),
+        "plat": ("Android 9.0+ · Free · English &amp; Русский",
+                 "Android 9.0+ · Бесплатно · English и Русский"),
+        "features": [
+            (("Seven tents", "Семь шатров"),
+             ("Caramel stall (match three), shooting gallery, balloon stand, wagons, hall of mirrors, garlands and flags. Each tent is a game of its own.",
+              "Карамельная лавка (три в ряд), тир, воздушные шары, фургоны, кривые зеркала, гирлянды и флаги. Каждый шатёр – отдельная игра.")),
+            (("Months of numbers", "Номеров хватит на месяцы"),
+             ("Numbers never run out, a hard one is always followed by a breather, and every few dozen numbers a tent brings in a new rule.",
+              "Номера не кончаются, после трудного всегда идёт передышка, а каждые несколько десятков номеров в шатре появляется новое правило.")),
+            (("The road", "Дорога"),
+             ("Twelve towns, from Sleepy Ford to the Fair Capital. Stars move the fair on, and new tents open in new towns.",
+              "Двенадцать городов, от Сонного Брода до Ярмарочной Столицы. За звёзды ярмарка едет дальше, а в новых городах открываются новые шатры.")),
+            (("Pets", "Питомцы"),
+             ("Prizes from the shelf come alive. Tap your pet mid-game and it makes a move for you. Each move costs a spark; pat or feed the pet to get sparks back.",
+              "Призы с полки оживают. Нажмите на питомца во время игры – и он сделает ход за вас. Каждый ход стоит огонёк, а огоньки возвращаются, если питомца погладить или покормить.")),
+            (("Guests", "Гости"),
+             ("Every evening three guests leave notes with small requests and pay in tickets. A note you skip simply disappears.",
+              "Каждый вечер трое гостей оставляют записки с небольшими просьбами и платят за них билетиками. Невыполненные записки просто исчезают.")),
+            (("The Great Night", "Большая ночь"),
+             ("On the real full moon every tent shows one special number, and the moon rabbit comes to those who play them all.",
+              "В настоящее полнолуние в каждом шатре идёт особый номер, а к тем, кто сыграет их все, приходит лунный кролик.")),
+        ],
+        "shots": [
+            ("nf-fair.png", "nf-fair.ru.png", ("The fair", "Ярмарка"), ("Tents on the square, one swipe apart.", "Шатры на площади листаются в сторону.")),
+            ("nf-caramel.png", "nf-caramel.ru.png", ("Caramel stall", "Карамельная лавка"), ("Match three, glaze and orders.", "Три в ряд, глазурь и заказы.")),
+            ("nf-garlands.png", "nf-garlands.ru.png", ("Garlands", "Гирлянды"), ("Turn the wires until every bulb lights up.", "Поворачивайте провода, пока не загорятся все лампочки.")),
+            ("nf-flags.png", "nf-flags.ru.png", ("Flags", "Флаги"), ("Join spools of one colour without crossing threads.", "Соедините катушки одного цвета так, чтобы нити не пересекались.")),
+            ("nf-pet.png", "nf-pet.ru.png", ("A pet", "Питомец"), ("The candyfloss dragon melts caramel with its breath.", "От дыхания сахарного дракончика тает карамель.")),
+            ("nf-road.png", "nf-road.ru.png", ("The road", "Дорога"), ("Twelve towns to the Fair Capital.", "Двенадцать городов до Ярмарочной Столицы.")),
+        ],
+        "extra": None,
+        "facts": [
+            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("File", "Файл"), ("NightFair.apk", "NightFair.apk")),
+            (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
+            (("Permissions", "Разрешения"), ("Vibration only. No internet, no ads, no purchases, no account, no analytics.",
+                                             "Только вибрация. Без интернета, рекламы, покупок, аккаунта и аналитики.")),
+            (("License", "Лицензия"), ("MIT · pictures painted by a neural network", "MIT · картинки нарисовала нейросеть")),
+        ],
+        "steps": [
+            ("Download the APK on the phone.", "Скачайте APK на телефон."),
+            ("Open it and allow installs from this source when Android asks.", "Откройте файл и разрешите установку из этого источника, когда Android спросит."),
+            ("Pick a tent on the square and play its first number.", "Выберите шатёр на площади и сыграйте первый номер."),
+        ],
+        "note": ("Stars, pets and tickets stay on the phone.",
+                 "Звёзды, питомцы и билетики хранятся только на телефоне."),
+        "build_req": ("JDK 17+ (Android Studio's bundled JBR works) and the Android SDK. Kotlin, Jetpack Compose.",
+                      "JDK 17+ (подойдёт JBR из Android Studio) и Android SDK. Kotlin, Jetpack Compose."),
+        "build": "git clone https://github.com/bigdevwhale/nightfair.git\ncd nightfair\n./gradlew assembleDebug\n./gradlew assembleDebug -Popenall   <c># every tent and town open</c>",
+        "faq": [
+            (("Are there lives or energy?", "Есть ли жизни или энергия?"),
+             ("No. No energy, no lives, no ads. Undo is free, and so is playing a lost number again.",
+              "Нет. Ни энергии, ни жизней, ни рекламы. Ход можно отменить бесплатно, проигранный номер – переиграть тоже.")),
+            (("Do the numbers run out?", "Номера когда-нибудь кончатся?"),
+             ("No. Every tent builds its numbers itself and there is no last one. After the Fair Capital the road goes round again.",
+              "Нет. Каждый шатёр собирает номера сам, и последнего номера нет. А после Ярмарочной Столицы дорога идёт на второй круг.")),
+            (("Does it need the internet?", "Нужен ли интернет?"),
+             ("No. Everything is inside the app, and it never goes online.",
+              "Нет. Всё уже внутри приложения, и в сеть оно не ходит.")),
+        ],
+    },
 ]
 
 COMMON = {
@@ -11712,12 +11795,12 @@ class Page:
 
 def card(app, p):
     status_cls, s_en, s_ru = app["status"]
-    vis_cls = "cv-" + {"anyway": "aw", "swisszen": "sz", "focusshield": "fs", "ties": "ti", "unhook": "un", "dayquest": "dq", "serene": "se", "ember": "em", "fogwalk": "fw", "dearme": "dm", "glow": "gl", "waypoint": "wp", "obol": "ob", "prism": "pr", "temper": "tp", "hearthspell": "hs", "familiar": "fa", "hoard": "ho", "silverbox": "sb", "notch": "nt", "calavera": "ca", "vigil": "vi", "scriptor": "sc", "marbles": "ma", "stele": "st", "podium": "pd", "keeper": "kp", "lantern": "ln", "campfire": "cf", "theusual": "tu", "nighttrain": "tr", "tessera": "ts", "kite": "kt", "sidea": "sa", "rewind": "rw", "party": "pt", "spintop": "sp", "hushwood": "hw", "longwave": "lw", "sill": "sl", "fridge": "fr", "lipovka": "lp", "heartwood": "hd", "cellar": "cr", "stringer": "sr", "carriage": "ct", "errand": "er", "tsukumo": "tk", "windup": "wu", "archipelago": "ar", "shapito": "sh", "biohacker": "bh", "lodger": "ld", "honours": "hn", "counterweight": "cw", "underbed": "ub", "rootlings": "rl", "unwritten": "uw", "silverlining": "kd", "dyer": "dy", "insidejob": "ij", "mimic": "mm", "aloft": "al", "farwalker": "kv", "undermat": "um", "nooklings": "nk", "softlanding": "sf", "curator": "cu", "matryoshka": "mt", "gossamer": "gs", "greenstreet": "gt", "reelkin": "rk", "charms": "ch", "ranger": "rg", "apothecary": "ac", "fieldscan": "fs", "postround": "po", "opposite": "op", "yourmove": "ym", "rustle": "rs", "cabinet": "cb", "hob": "hb", "threshold": "ps", "songling": "sg", "keyling": "kl", "kitchenwitch": "kw", "pumpling": "pu", "puffling": "pf", "pennyling": "pn", "inkling": "ik", "specimen": "sx", "questling": "ql", "lingvale": "lv", "wildling": "wl", "roamling": "rm", "caregotchi": "cg", "knackling": "kn", "caravan": "cn", "leyline": "ly", "secondsight": "ey", "delve": "dv", "deskling": "dk", "tincture": "tn", "hourglass": "hg", "stashling": "sk", "nightnest": "nn", "marginalia": "mg", "pagewalker": "pw", "giant": "gi", "echoling": "ec", "bloomling": "bl", "lostfound": "lf", "overwinter": "ow", "capsule": "cp", "papertrail": "vy", "pilgrim": "pg", "horae": "hr", "lot": "lt"}[app["slug"]]
+    vis_cls = "cv-" + {"anyway": "aw", "swisszen": "sz", "focusshield": "fs", "ties": "ti", "unhook": "un", "dayquest": "dq", "serene": "se", "ember": "em", "fogwalk": "fw", "dearme": "dm", "glow": "gl", "waypoint": "wp", "obol": "ob", "prism": "pr", "temper": "tp", "hearthspell": "hs", "familiar": "fa", "hoard": "ho", "silverbox": "sb", "notch": "nt", "calavera": "ca", "vigil": "vi", "scriptor": "sc", "marbles": "ma", "stele": "st", "podium": "pd", "keeper": "kp", "lantern": "ln", "campfire": "cf", "theusual": "tu", "nighttrain": "tr", "tessera": "ts", "kite": "kt", "sidea": "sa", "rewind": "rw", "party": "pt", "spintop": "sp", "hushwood": "hw", "longwave": "lw", "sill": "sl", "fridge": "fr", "lipovka": "lp", "heartwood": "hd", "cellar": "cr", "stringer": "sr", "carriage": "ct", "errand": "er", "tsukumo": "tk", "windup": "wu", "archipelago": "ar", "shapito": "sh", "biohacker": "bh", "lodger": "ld", "honours": "hn", "counterweight": "cw", "underbed": "ub", "rootlings": "rl", "unwritten": "uw", "silverlining": "kd", "dyer": "dy", "insidejob": "ij", "mimic": "mm", "aloft": "al", "farwalker": "kv", "undermat": "um", "nooklings": "nk", "softlanding": "sf", "curator": "cu", "matryoshka": "mt", "gossamer": "gs", "greenstreet": "gt", "reelkin": "rk", "charms": "ch", "ranger": "rg", "apothecary": "ac", "fieldscan": "fs", "postround": "po", "opposite": "op", "yourmove": "ym", "rustle": "rs", "cabinet": "cb", "hob": "hb", "threshold": "ps", "songling": "sg", "keyling": "kl", "kitchenwitch": "kw", "pumpling": "pu", "puffling": "pf", "pennyling": "pn", "inkling": "ik", "specimen": "sx", "questling": "ql", "lingvale": "lv", "wildling": "wl", "roamling": "rm", "caregotchi": "cg", "knackling": "kn", "caravan": "cn", "leyline": "ly", "secondsight": "ey", "delve": "dv", "deskling": "dk", "tincture": "tn", "hourglass": "hg", "stashling": "sk", "nightnest": "nn", "marginalia": "mg", "pagewalker": "pw", "giant": "gi", "echoling": "ec", "bloomling": "bl", "lostfound": "lf", "nightfair": "nf", "overwinter": "ow", "capsule": "cp", "papertrail": "vy", "pilgrim": "pg", "horae": "hr", "lot": "lt"}[app["slug"]]
     shot = {"anyway": ("en-now.png", "ru-now.png"), "swisszen": ("sz-home.png", "sz-home.ru.png"), "focusshield": ("fs-break.gif", None),
             "ties": ("ti-home.png", "ti-home.ru.png"), "unhook": ("un-home.png", "un-home.ru.png"), "dayquest": ("dq-tasks.png", "dq-tasks.ru.png"),
             "serene": ("se-today.png", "se-today.ru.png"), "ember": ("em-fast.png", "em-fast.ru.png"),
             "fogwalk": ("fw-map.png", "fw-map.ru.png"), "dearme": ("dm-letters.png", "dm-letters.ru.png"),
-            "glow": ("gl-praise.png", "gl-praise.ru.png"), "waypoint": ("wp-mandala.png", "wp-mandala.ru.png"), "obol": ("ob-gate.png", "ob-gate.ru.png"), "prism": ("pr-home.png", "pr-home.ru.png"), "temper": ("tp-out.png", "tp-out.ru.png"), "hearthspell": ("hs-tower.png", "hs-tower.ru.png"), "familiar": ("fa-den.png", "fa-den.ru.png"), "hoard": ("ho-cave.png", "ho-cave.ru.png"), "silverbox": ("sb-camera.png", "sb-camera.ru.png"), "notch": ("nt-frame.png", "nt-frame.ru.png"), "calavera": ("ca-casa.png", "ca-casa.ru.png"), "vigil": ("vi-vows.png", "vi-vows.ru.png"), "scriptor": ("sc-desk.png", "sc-desk.ru.png"), "marbles": ("ma-jar.png", "ma-jar.ru.png"), "stele": ("st-vessel.png", "st-vessel.ru.png"), "podium": ("pd-stadium.png", "pd-stadium.ru.png"), "keeper": ("kp-bay.png", "kp-bay.ru.png"), "lantern": ("ln-glass.png", "ln-glass.ru.png"), "campfire": ("cf-branch.png", "cf-branch.ru.png"), "theusual": ("tu-board.png", "tu-board.ru.png"), "nighttrain": ("tr-question.png", "tr-question.ru.png"), "tessera": ("ts-panel.png", "ts-panel.ru.png"), "kite": ("kt-reel.png", "kt-reel.ru.png"), "sidea": ("sa-room.png", "sa-room.ru.png"), "rewind": ("rw-store.png", "rw-store.ru.png"), "party": ("pt-tavern.png", "pt-tavern.ru.png"), "spintop": ("sp-home.png", "sp-home.ru.png"), "hushwood": ("hw-lake.png", "hw-lake.ru.png"), "longwave": ("lw-radio.png", "lw-radio.ru.png"), "sill": ("sl-sill.png", "sl-sill.ru.png"), "fridge": ("fr-door.png", "fr-door.ru.png"), "lipovka": ("lp-post.png", "lp-post.ru.png"), "heartwood": ("hd-tree.png", "hd-tree.ru.png"), "cellar": ("cr-cellar.png", "cr-cellar.ru.png"), "stringer": ("sr-issue.png", "sr-issue.ru.png"), "carriage": ("ct-desk.png", "ct-desk.ru.png"), "errand": ("er-office.png", "er-office.ru.png"), "tsukumo": ("tk-house.png", "tk-house.ru.png"), "windup": ("wu-shelf.png", "wu-shelf.ru.png"), "archipelago": ("ar-chart.png", "ar-chart.ru.png"), "shapito": ("sh-ring.png", "sh-ring.ru.png"), "biohacker": ("bh-blueprint.png", "bh-blueprint.ru.png"), "lodger": ("ld-room.png", "ld-room.ru.png"), "honours": ("hn-wall.png", "hn-wall.ru.png"), "counterweight": ("cw-weighing.png", "cw-weighing.ru.png"), "underbed": ("ub-bed.png", "ub-bed.ru.png"), "rootlings": ("rl-sill.png", "rl-sill.ru.png"), "unwritten": ("uw-shop.png", "uw-shop.ru.png"), "silverlining": ("kd-table.png", "kd-table.ru.png"), "dyer": ("dy-square.png", "dy-square.ru.png"), "insidejob": ("ij-plan.png", "ij-plan.ru.png"), "mimic": ("mm-room.png", "mm-room.ru.png"), "aloft": ("al-isle.png", "al-isle.ru.png"), "farwalker": ("kv-atlas.png", "kv-atlas.ru.png"), "undermat": ("um-flat.png", "um-flat.ru.png"), "nooklings": ("nk-room.png", "nk-room.ru.png"), "softlanding": ("sf-flight.png", "sf-flight.ru.png"), "curator": ("cu-card.png", "cu-card.ru.png"), "matryoshka": ("mt-opened.png", "mt-opened.ru.png"), "gossamer": ("gs-web.png", "gs-web.ru.png"), "greenstreet": ("gt-street.png", "gt-street.ru.png"), "reelkin": ("rk-booth.png", "rk-booth.ru.png"), "charms": ("ch-charm.png", "ch-charm.ru.png"), "ranger": ("rg-outpost.png", "rg-outpost.ru.png"), "apothecary": ("ac-shop.png", "ac-shop.ru.png"), "fieldscan": ("fs-scan.png", "fs-scan.ru.png"), "postround": ("po-map.png", "po-map.ru.png"), "opposite": ("op-house.png", "op-house.ru.png"), "yourmove": ("ym-desk.png", "ym-desk.ru.png"), "rustle": ("rs-home.png", "rs-home.ru.png"), "cabinet": ("cb-museum.png", "cb-museum.ru.png"), "hob": ("hb-home.png", "hb-home.ru.png"), "threshold": ("ps-home.png", "ps-home.ru.png"), "songling": ("sg-den.png", "sg-den.ru.png"), "keyling": ("kl-desk.png", "kl-desk.ru.png"), "kitchenwitch": ("kw-kitchen.png", "kw-kitchen.ru.png"), "pumpling": ("pu-gym.png", "pu-gym.ru.png"), "puffling": ("pf-home.png", "pf-home.ru.png"), "pennyling": ("pn-home.png", "pn-home.ru.png"), "inkling": ("ik-home.png", "ik-home.ru.png"), "specimen": ("sx-station.png", "sx-station.ru.png"), "questling": ("ql-home.png", "ql-home.ru.png"), "lingvale": ("lv-village.png", "lv-village.ru.png"), "wildling": ("wl-home.png", "wl-home.ru.png"), "roamling": ("rm-home.png", "rm-home.ru.png"), "caregotchi": ("cg-home.png", "cg-home.ru.png"), "knackling": ("kn-home.png", "kn-home.ru.png"), "caravan": ("cn-gate.png", "cn-gate.ru.png"), "leyline": ("ly-tower.png", "ly-tower.ru.png"), "secondsight": ("ey-hall.png", "ey-hall.ru.png"), "delve": ("dv-map.png", "dv-map.ru.png"), "deskling": ("dk-today.png", "dk-today.ru.png"), "tincture": ("tn-shelf.png", "tn-shelf.ru.png"), "hourglass": ("hg-home.png", "hg-home.ru.png"), "stashling": ("sk-glade.png", "sk-glade.ru.png"), "nightnest": ("nn-nest.png", "nn-nest.ru.png"), "marginalia": ("mg-path.png", "mg-path.ru.png"), "pagewalker": ("pw-path.png", "pw-path.ru.png"), "giant": ("gi-note.png", "gi-note.ru.png"), "echoling": ("ec-lesson.png", "ec-lesson.ru.png"), "bloomling": ("bl-garden.png", "bl-garden.ru.png"), "lostfound": ("lf-search.png", "lf-search.ru.png"), "overwinter": ("ow-station.png", "ow-station.ru.png"), "capsule": ("cp-machine.png", "cp-machine.ru.png"), "papertrail": ("vy-office.png", "vy-office.ru.png"), "pilgrim": ("pg-page.png", "pg-page.ru.png"), "horae": ("hr-page.png", "hr-page.ru.png"), "lot": ("lt-draw.png", "lt-draw.ru.png")}[app["slug"]]
+            "glow": ("gl-praise.png", "gl-praise.ru.png"), "waypoint": ("wp-mandala.png", "wp-mandala.ru.png"), "obol": ("ob-gate.png", "ob-gate.ru.png"), "prism": ("pr-home.png", "pr-home.ru.png"), "temper": ("tp-out.png", "tp-out.ru.png"), "hearthspell": ("hs-tower.png", "hs-tower.ru.png"), "familiar": ("fa-den.png", "fa-den.ru.png"), "hoard": ("ho-cave.png", "ho-cave.ru.png"), "silverbox": ("sb-camera.png", "sb-camera.ru.png"), "notch": ("nt-frame.png", "nt-frame.ru.png"), "calavera": ("ca-casa.png", "ca-casa.ru.png"), "vigil": ("vi-vows.png", "vi-vows.ru.png"), "scriptor": ("sc-desk.png", "sc-desk.ru.png"), "marbles": ("ma-jar.png", "ma-jar.ru.png"), "stele": ("st-vessel.png", "st-vessel.ru.png"), "podium": ("pd-stadium.png", "pd-stadium.ru.png"), "keeper": ("kp-bay.png", "kp-bay.ru.png"), "lantern": ("ln-glass.png", "ln-glass.ru.png"), "campfire": ("cf-branch.png", "cf-branch.ru.png"), "theusual": ("tu-board.png", "tu-board.ru.png"), "nighttrain": ("tr-question.png", "tr-question.ru.png"), "tessera": ("ts-panel.png", "ts-panel.ru.png"), "kite": ("kt-reel.png", "kt-reel.ru.png"), "sidea": ("sa-room.png", "sa-room.ru.png"), "rewind": ("rw-store.png", "rw-store.ru.png"), "party": ("pt-tavern.png", "pt-tavern.ru.png"), "spintop": ("sp-home.png", "sp-home.ru.png"), "hushwood": ("hw-lake.png", "hw-lake.ru.png"), "longwave": ("lw-radio.png", "lw-radio.ru.png"), "sill": ("sl-sill.png", "sl-sill.ru.png"), "fridge": ("fr-door.png", "fr-door.ru.png"), "lipovka": ("lp-post.png", "lp-post.ru.png"), "heartwood": ("hd-tree.png", "hd-tree.ru.png"), "cellar": ("cr-cellar.png", "cr-cellar.ru.png"), "stringer": ("sr-issue.png", "sr-issue.ru.png"), "carriage": ("ct-desk.png", "ct-desk.ru.png"), "errand": ("er-office.png", "er-office.ru.png"), "tsukumo": ("tk-house.png", "tk-house.ru.png"), "windup": ("wu-shelf.png", "wu-shelf.ru.png"), "archipelago": ("ar-chart.png", "ar-chart.ru.png"), "shapito": ("sh-ring.png", "sh-ring.ru.png"), "biohacker": ("bh-blueprint.png", "bh-blueprint.ru.png"), "lodger": ("ld-room.png", "ld-room.ru.png"), "honours": ("hn-wall.png", "hn-wall.ru.png"), "counterweight": ("cw-weighing.png", "cw-weighing.ru.png"), "underbed": ("ub-bed.png", "ub-bed.ru.png"), "rootlings": ("rl-sill.png", "rl-sill.ru.png"), "unwritten": ("uw-shop.png", "uw-shop.ru.png"), "silverlining": ("kd-table.png", "kd-table.ru.png"), "dyer": ("dy-square.png", "dy-square.ru.png"), "insidejob": ("ij-plan.png", "ij-plan.ru.png"), "mimic": ("mm-room.png", "mm-room.ru.png"), "aloft": ("al-isle.png", "al-isle.ru.png"), "farwalker": ("kv-atlas.png", "kv-atlas.ru.png"), "undermat": ("um-flat.png", "um-flat.ru.png"), "nooklings": ("nk-room.png", "nk-room.ru.png"), "softlanding": ("sf-flight.png", "sf-flight.ru.png"), "curator": ("cu-card.png", "cu-card.ru.png"), "matryoshka": ("mt-opened.png", "mt-opened.ru.png"), "gossamer": ("gs-web.png", "gs-web.ru.png"), "greenstreet": ("gt-street.png", "gt-street.ru.png"), "reelkin": ("rk-booth.png", "rk-booth.ru.png"), "charms": ("ch-charm.png", "ch-charm.ru.png"), "ranger": ("rg-outpost.png", "rg-outpost.ru.png"), "apothecary": ("ac-shop.png", "ac-shop.ru.png"), "fieldscan": ("fs-scan.png", "fs-scan.ru.png"), "postround": ("po-map.png", "po-map.ru.png"), "opposite": ("op-house.png", "op-house.ru.png"), "yourmove": ("ym-desk.png", "ym-desk.ru.png"), "rustle": ("rs-home.png", "rs-home.ru.png"), "cabinet": ("cb-museum.png", "cb-museum.ru.png"), "hob": ("hb-home.png", "hb-home.ru.png"), "threshold": ("ps-home.png", "ps-home.ru.png"), "songling": ("sg-den.png", "sg-den.ru.png"), "keyling": ("kl-desk.png", "kl-desk.ru.png"), "kitchenwitch": ("kw-kitchen.png", "kw-kitchen.ru.png"), "pumpling": ("pu-gym.png", "pu-gym.ru.png"), "puffling": ("pf-home.png", "pf-home.ru.png"), "pennyling": ("pn-home.png", "pn-home.ru.png"), "inkling": ("ik-home.png", "ik-home.ru.png"), "specimen": ("sx-station.png", "sx-station.ru.png"), "questling": ("ql-home.png", "ql-home.ru.png"), "lingvale": ("lv-village.png", "lv-village.ru.png"), "wildling": ("wl-home.png", "wl-home.ru.png"), "roamling": ("rm-home.png", "rm-home.ru.png"), "caregotchi": ("cg-home.png", "cg-home.ru.png"), "knackling": ("kn-home.png", "kn-home.ru.png"), "caravan": ("cn-gate.png", "cn-gate.ru.png"), "leyline": ("ly-tower.png", "ly-tower.ru.png"), "secondsight": ("ey-hall.png", "ey-hall.ru.png"), "delve": ("dv-map.png", "dv-map.ru.png"), "deskling": ("dk-today.png", "dk-today.ru.png"), "tincture": ("tn-shelf.png", "tn-shelf.ru.png"), "hourglass": ("hg-home.png", "hg-home.ru.png"), "stashling": ("sk-glade.png", "sk-glade.ru.png"), "nightnest": ("nn-nest.png", "nn-nest.ru.png"), "marginalia": ("mg-path.png", "mg-path.ru.png"), "pagewalker": ("pw-path.png", "pw-path.ru.png"), "giant": ("gi-note.png", "gi-note.ru.png"), "echoling": ("ec-lesson.png", "ec-lesson.ru.png"), "bloomling": ("bl-garden.png", "bl-garden.ru.png"), "lostfound": ("lf-search.png", "lf-search.ru.png"), "nightfair": ("nf-fair.png", "nf-fair.ru.png"), "overwinter": ("ow-station.png", "ow-station.ru.png"), "capsule": ("cp-machine.png", "cp-machine.ru.png"), "papertrail": ("vy-office.png", "vy-office.ru.png"), "pilgrim": ("pg-page.png", "pg-page.ru.png"), "horae": ("hr-page.png", "hr-page.ru.png"), "lot": ("lt-draw.png", "lt-draw.ru.png")}[app["slug"]]
     ru_attr = ' data-src-ru="%s%s"' % (A, shot[1]) if shot[1] else ""
     return """        <a class="card" href="../{slug}/">
           <div class="card-visual {vis}">
@@ -11817,6 +11900,9 @@ def build(app):
         dl_cls = "btn-ghost"
     # an optional Russian name goes into the Russian headings, in quotes («Бюро находок»)
     rname = "«%s»" % app["name_ru"] if app.get("name_ru") else name
+    # a name that declines («Ночная ярмарка») can give its accusative and genitive forms
+    rname_acc = "«%s»" % app["name_ru_acc"] if app.get("name_ru_acc") else rname
+    rname_gen = "«%s»" % app["name_ru_gen"] if app.get("name_ru_gen") else rname
     out = TEMPLATE.format(
         name=name, slug=app["slug"], A=A, desc_meta=esc(app["tagline"][0]),
         panel=app["panel"], icon=app["icon"],
@@ -11832,10 +11918,10 @@ def build(app):
         inside_title=p.t(("Everything %s does." % name, "Всё, что умеет %s." % rname), "pg.insideTitle", "h2"),
         features=features,
         captured=p.t(COMMON["pg.captured"], "pg.captured", "span", "eyebrow"),
-        captured_title=p.t(("Captured in %s." % name, ("Снято в %s." % rname) if rname == name else ("Экраны %s." % rname)), "pg.capTitle", "h2"),
+        captured_title=p.t(("Captured in %s." % name, ("Снято в %s." % rname) if rname == name else ("Экраны %s." % rname_gen)), "pg.capTitle", "h2"),
         gallery=app["gallery"], shots=shots, extra=extra,
         get=p.t(COMMON["pg.get"], "pg.get", "span", "eyebrow"),
-        get_title=p.t(("Get %s." % name, "Скачай %s." % rname), "pg.getTitle", "h2"),
+        get_title=p.t(("Get %s." % name, "Скачай %s." % rname_acc), "pg.getTitle", "h2"),
         install=p.t(COMMON["pg.install"], "pg.install", "h3"),
         facts=facts, steps=steps, note=note,
         allrel=p.t(COMMON["pg.allrel"], "pg.allrel", "span"),
@@ -11848,7 +11934,7 @@ def build(app):
         fam=p.t(COMMON["pg.family"], "pg.family", "span", "eyebrow"),
         fam_title=p.t(COMMON["pg.familyTitle"], "pg.familyTitle", "h2"),
         family=family,
-        help_title=p.t(("Help shape %s." % name, "Помоги сделать %s лучше." % rname), "pg.helpTitle", "h2"),
+        help_title=p.t(("Help shape %s." % name, "Помоги сделать %s лучше." % rname_acc), "pg.helpTitle", "h2"),
         help_desc=p.t(COMMON["pg.helpDesc"], "pg.helpDesc", "p"),
         issue=p.t(COMMON["pg.issue"], "pg.issue", "span"),
         ru_json=json.dumps(p.ru, ensure_ascii=False, indent=0),
