@@ -166,7 +166,7 @@ PLAIN = {
     "lastember": ("A story match-three: carry the last live coals on a tortoise's back to towns where the hearths went out.",
                   "Сказочная игра «три в ряд»: фонарщица на огромной черепахе везёт огонь в города, где погасли печи."),
     "gemmine": ("Minesweeper with a story: dig for gems, never guess, and face twelve guardians on the way to the missing shift.",
-                "Сапёр с историей: добывать самоцветы без угадывания и пройти двенадцать хранителей на пути к пропавшей смене."),
+                "Сапёр с сюжетом: ищите самоцветы, побеждайте хранителей шахты и спасайте пропавших шахтёров. Гадать не придётся."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
                 "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
     "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
