@@ -2028,3 +2028,17 @@ pre.code .c { opacity: 0.55; }
 .cv-le img { box-shadow: 0 18px 44px rgb(4 10 12 / 0.5); }
 .app--lastember .ap-visual img { box-shadow: 0 24px 60px rgb(4 10 12 / 0.55); border: 1px solid var(--le-line); }
 .g-lastember { --shot-bg: #13262E; --shot-ratio: 540 / 1061; }
+
+/* Gemstone Mine */
+:root { --gm-bg: #2A1B33; --gm-deep: #180F1F; --gm-ink: #FFF2C9; --gm-muted: #DEBDC7; --gm-acc: #FFBD48; --gm-line: #4D3A57; }
+.app--gemmine { --fl: var(--gm-line); --fm: var(--gm-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(127 240 204 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--gm-bg) 0%, var(--gm-deep) 100%); color: var(--gm-ink); }
+.app--gemmine .app-tag { color: var(--gm-acc); }
+.app--gemmine .app-lede em, .app--gemmine h1 em { font-style: italic; color: #7FF0CC; }
+.app--gemmine .btn-primary { background: #FFBD48; color: #201327; }
+.app--gemmine .btn-ghost { color: var(--gm-ink); border-color: var(--gm-ink); }
+.app--gemmine .app-desc, .app--gemmine .feats span, .app--gemmine small { color: var(--gm-muted); }
+.pill.gm { --dot: #7FF0CC; }
+.cv-gm { background: radial-gradient(55% 40% at 50% 25%, rgb(127 240 204 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #2A1B33, #180F1F); }
+.cv-gm img { box-shadow: 0 18px 44px rgb(10 4 14 / 0.5); }
+.app--gemmine .ap-visual img { box-shadow: 0 24px 60px rgb(10 4 14 / 0.55); border: 1px solid var(--gm-line); }
+.g-gemmine { --shot-bg: #2A1B33; --shot-ratio: 540 / 1028; }
