@@ -2014,3 +2014,17 @@ pre.code .c { opacity: 0.55; }
 .cv-nf img { box-shadow: 0 18px 44px rgb(6 10 16 / 0.5); }
 .app--nightfair .ap-visual img { box-shadow: 0 24px 60px rgb(6 10 16 / 0.55); border: 1px solid var(--nf-line); }
 .g-nightfair { --shot-bg: #1B2431; --shot-ratio: 540 / 1170; }
+
+/* The Last Ember Shop */
+:root { --le-bg: #13262E; --le-deep: #0B171C; --le-ink: #F3E6CC; --le-muted: #C4B392; --le-acc: #E8A64A; --le-line: #34505A; }
+.app--lastember { --fl: var(--le-line); --fm: var(--le-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(232 166 74 / 0.22) 0%, transparent 70%), linear-gradient(180deg, var(--le-bg) 0%, var(--le-deep) 100%); color: var(--le-ink); }
+.app--lastember .app-tag { color: var(--le-acc); }
+.app--lastember .app-lede em, .app--lastember h1 em { font-style: italic; color: #F0C47E; }
+.app--lastember .btn-primary { background: #C8622A; color: #FBF1DC; }
+.app--lastember .btn-ghost { color: var(--le-ink); border-color: var(--le-ink); }
+.app--lastember .app-desc, .app--lastember .feats span, .app--lastember small { color: var(--le-muted); }
+.pill.le { --dot: #C8622A; }
+.cv-le { background: radial-gradient(55% 40% at 50% 25%, rgb(232 166 74 / 0.24) 0%, transparent 70%), linear-gradient(180deg, #13262E, #0B171C); }
+.cv-le img { box-shadow: 0 18px 44px rgb(4 10 12 / 0.5); }
+.app--lastember .ap-visual img { box-shadow: 0 24px 60px rgb(4 10 12 / 0.55); border: 1px solid var(--le-line); }
+.g-lastember { --shot-bg: #13262E; --shot-ratio: 540 / 1061; }
