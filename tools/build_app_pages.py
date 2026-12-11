@@ -9974,7 +9974,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/lingvale",
         "download": "https://github.com/bigdevwhale/lingvale/releases/latest/download/Lingvale.apk",
         "play": "https://play.google.com/store/apps/details?id=app.lingvale",
-        "version": "v1.15.1",
+        "version": "v1.16.0",
         "tagline": ("A village where the pets of all our apps live together.",
                     "Деревня, где вместе живут питомцы из наших приложений."),
         "badge": ("Village", "Деревня"),
@@ -10022,7 +10022,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.15.1 · Bloomling in the Garden cottage, residents round the campfire", "v1.15.1 · Палисадник в деревне, жители вокруг костра")),
+            (("Version", "Версия"), ("v1.16.0 · houses of your own naming, a chronicle widget, residents' requests on the board", "v1.16.0 · свои названия домов, виджет «Хроника дня», просьбы жителей на доске")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Lingvale.apk", "Lingvale.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer, and at least one of Puffling, Pumpling, Pennyling, Reelkin, Inkling, Questling, Songling, Keyling or Familiar in its November 2026 version or newer.", "Android 9 (API 28) или новее и хотя бы одно из приложений Puffling, Pumpling, Pennyling, Reelkin, Inkling, Questling, Songling, Keyling или Familiar в версии от ноября 2026 года или новее.")),
