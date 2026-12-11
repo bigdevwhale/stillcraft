@@ -5092,7 +5092,7 @@ APPS = [
         "visual": "bh-blueprint.png", "visual_ru": "bh-blueprint.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/biohacker",
         "download": "https://github.com/bigdevwhale/biohacker/releases/latest/download/Biohacker.apk",
-        "version": "v1.0.0",
+        "version": "v1.1.0",
         "tagline": ("Over a thousand evidence-graded protocols for a longer, calmer, happier life. Your body is a blueprint with eight systems; every protocol is a mod you try on yourself for 14 days, and the lab shows whether it moved anything before it enters your firmware.",
                     "Больше тысячи протоколов с оценкой доказательности — для долгой, спокойной и счастливой жизни. Тело — чертёж из восьми систем, каждый протокол — мод, который ты 14 дней испытываешь на себе, и лаборатория показывает, сдвинул ли он что-нибудь, прежде чем вшить его в прошивку."),
         "badge": ("Self-experiments as firmware · New", "Самоэксперименты как прошивка · Новинка"),
@@ -5157,7 +5157,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.1.0 · today's trials widget", "v1.1.0 · виджет испытаний на сегодня")),
             (("File", "Файл"), ("Biohacker.apk", "Biohacker.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. No Google services needed.", "Android 9.0 (API 28) или новее. Сервисы Google не нужны.")),
             (("Permissions", "Разрешения"), ("Notifications only, for one daily reminder. No internet, no contacts, no account, no ads, no analytics.",
