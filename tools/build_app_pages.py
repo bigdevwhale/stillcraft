@@ -11844,7 +11844,7 @@ APPS = [
         "visual": "gm-field.png", "visual_ru": "gm-field.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/gem-mine",
         "download": "https://github.com/bigdevwhale/gem-mine/releases/latest/download/GemMine.apk",
-        "version": "v0.7.0",
+        "version": "v0.7.1",
         "tagline": ("Minesweeper with a story: Lada goes down the mine after the shift that never came back.",
                     "Сапёр с сюжетом: Лада ищет в шахте пропавшую смену."),
         "badge": ("240 fields", "240 полей"),
@@ -11888,7 +11888,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v0.7.0", "v0.7.0")),
+            (("Version", "Версия"), ("v0.7.1", "v0.7.1")),
             (("File", "Файл"), ("GemMine.apk", "GemMine.apk")),
             (("Requires", "Нужно"), ("Android 7 (API 24) or newer.", "Android 7 (API 24) или новее.")),
             (("Permissions", "Разрешения"), ("Vibration only. No internet, no ads, no purchases, no account, no analytics.",
