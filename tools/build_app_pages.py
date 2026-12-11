@@ -4540,7 +4540,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/errand",
         "download": "https://github.com/bigdevwhale/errand/releases/latest/download/Errand.apk",
         "play": "https://play.google.com/store/apps/details?id=app.errand",
-        "version": "v1.0.0",
+        "version": "v1.4.0",
         "tagline": ("Every shopping trip is a run. You keep a courier office of one: the household orders on the waybill, each shop learns its own shelf order, and every delivered waybill pays in brass tokens for a sign, a bicycle, a van one day.",
                     "Каждый поход в магазин — рейс. Вы держите курьерскую контору из одного человека: домашние заказывают в накладную, каждый магазин запоминает свой порядок полок, а каждая сданная накладная платит латунными жетонами — на вывеску, велосипед, однажды и фургон."),
         "badge": ("A courier sim for groceries · New", "Симулятор курьера для покупок · Новинка"),
@@ -4621,7 +4621,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.4.0 · The run as a game, often-got chips", "v1.4.0 · рейс как игра, «Часто берёте»")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Errand.apk", "Errand.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. No Google services needed.", "Android 9.0 (API 28) или новее. Сервисы Google не нужны.")),
