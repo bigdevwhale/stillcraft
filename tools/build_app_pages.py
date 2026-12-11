@@ -10764,7 +10764,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/deskling",
         "download": "https://github.com/bigdevwhale/deskling/releases/latest/download/Deskling.apk",
         "play": "https://play.google.com/store/apps/details?id=app.deskling",
-        "version": "v1.5.1",
+        "version": "v1.6.0",
         "tagline": ("Work tasks and time tracking, with little office clerks.",
                     "Рабочие дела и учёт времени вместе со зверьками-сотрудниками."),
         "badge": ("Work tasks", "Рабочие дела"),
@@ -10814,7 +10814,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.5.1 · Save after an edit, the whole day on the widget", "v1.5.1 · «Сохранить» после правки, весь день на виджете")),
+            (("Version", "Версия"), ("v1.6.0 · Notes that aren't tasks, off the clock", "v1.6.0 · записки, дела вне рабочего времени")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Deskling.apk", "Deskling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
