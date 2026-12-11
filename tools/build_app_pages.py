@@ -8939,7 +8939,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/greenstreet",
         "download": "https://github.com/bigdevwhale/greenstreet/releases/latest/download/GreenStreet.apk",
         "play": "https://play.google.com/store/apps/details?id=app.greenstreet",
-        "version": "v0.18.0",
+        "version": "v0.19.0",
         "tagline": ("A cozy farming game on the real map of your district: beds by the roads you walk and neighbours with stories.", "Уютная ферма на карте вашего района: грядки вдоль привычных дорог и соседи, у каждого из которых своя история."),
         "badge": ("Cozy game · Beta", "Уютная игра · Бета"),
         "status": ("ok", "Beta", "Бета"),
@@ -9001,7 +9001,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v0.18.0 (beta) · country neighbours spread over the village", "v0.18.0 (бета) · соседи по всей деревне")),
+            (("Version", "Версия"), ("v0.19.0 (beta) · neighbours nearer home, move the yard", "v0.19.0 (бета) · соседи ближе к дому, переезд двора")),
             (("File", "Файл"), ("GreenStreet.apk, 3.4 MB", "GreenStreet.apk, 3,4 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer, with GPS.", "Android 9 (API 28) или новее, с GPS.")),
             (("Permissions", "Разрешения"), ("Location (beds are tended as you pass), notifications for the walk, internet once for the map of your district and for the weather. No account, no ads, no analytics.",
