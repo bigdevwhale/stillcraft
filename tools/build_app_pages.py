@@ -11944,7 +11944,7 @@ APPS = [
         "features": [
             (("Two sides", "Две стороны"),
              ("The Mask is steady, the Face hits harder but often wants something in return. Once a turn you can flip a card in hand for free.",
-              "Маска действует надёжно, Лицо бьёт сильнее, но часто с условием. Раз в ход карту в руке можно перевернуть бесплатно.")),
+              "Маска слабее, зато без подвохов, а Лицо сильнее, но часто с условием. Раз в ход карту в руке можно перевернуть бесплатно.")),
             (("Flair and Composure", "Кураж и Выдержка"),
              ("Switch sides and every number on your cards grows until the end of the turn. Play three cards of one side in a row and the third costs less.",
               "Меняете стороны – все числа на картах растут до конца хода. Сыграете три карты одной стороны подряд – третья обойдётся дешевле.")),
