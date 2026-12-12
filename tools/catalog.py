@@ -167,6 +167,8 @@ PLAIN = {
                   "Сказочная игра «три в ряд»: фонарщица на огромной черепахе везёт огонь в города, где погасли печи."),
     "gemmine": ("Minesweeper with a story: dig for gems, never guess, and face twelve guardians on the way to the missing shift.",
                 "Сапёр с сюжетом: ищите самоцветы, побеждайте хранителей шахты и спасайте пропавших шахтёров. Гадать не придётся."),
+    "guise": ("A card roguelike at a masquerade: every card has a Mask and a Face, and three nights of the ball stand between you and your own face.",
+              "Карточный рогалик на маскараде: у каждой карты две стороны, а чтобы вернуть своё лицо, нужно пройти три ночи бала."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
                 "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
     "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
@@ -260,7 +262,7 @@ PLAIN = {
 CATS = [
     ("calm", ("Calm and worry", "Спокойствие и тревога"),
      ("Breathing, meditation, and a way through thoughts that won't let go.", "Дыхание, медитации и способ справиться с мыслями, которые не отпускают."),
-     ["swisszen", "serene", "counterweight", "keeper", "kite", "spintop", "hushwood", "heartwood", "pilgrim", "horae", "longwave", "nightnest", "puffling", "tincture", "lostfound", "nightfair", "lastember", "gemmine"]),
+     ["swisszen", "serene", "counterweight", "keeper", "kite", "spintop", "hushwood", "heartwood", "pilgrim", "horae", "longwave", "nightnest", "puffling", "tincture", "lostfound", "nightfair", "lastember", "gemmine", "guise"]),
     ("focus", ("Focus and the phone", "Фокус и телефон"),
      ("Fewer feeds, fewer distractions, fewer impulse buys, and help giving something up.", "Меньше лент, отвлечений и импульсивных покупок и помощь, чтобы от чего-то отказаться."),
      ["focusshield", "obol", "unhook", "vigil", "cellar", "papertrail", "sidea", "rewind", "mimic", "reelkin", "songling", "rustle", "pennyling", "questling", "lingvale"]),
@@ -280,10 +282,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 121 free apps", "Stillcraft · 121 бесплатное приложение"),
+    "c.hero.eyebrow": ("Stillcraft · 122 free apps", "Stillcraft · 122 бесплатных приложения"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 120 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 120 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 121 apps for Android and one for Windows: free, open source, no ads and no accounts, in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 121 приложение для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -294,7 +296,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("121 apps, <em>grouped by what they help with.</em>", "121 приложение, <em>по задачам.</em>"),
+    "c.ap.title": ("122 apps, <em>grouped by what they help with.</em>", "122 приложения, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -362,6 +364,7 @@ WORDS = {
     "nightfair": "nightfair night fair ночная ярмарка fair ярмарка carnival funfair circus цирк шатёр шатры tent tents puzzle puzzles головоломка головоломки game игра match 3 match three три в ряд bubble shooter шарики тир shooting gallery 2048 merge слияние packing упаковка block puzzle блоки mirrors зеркала laser beam луч pipes wires провода трубы flow connect dots нитки линии flags флаги garlands гирлянды levels уровни pets питомцы full moon полнолуние offline без интернета casual казуальная",
     "lastember": "lastember last ember shop лавка последнего огня ember огонь угли coals fire hearth очаг печь lantern фонарь фонарщица tortoise черепаха match 3 match three три в ряд roguelite roguelike рогалик story сюжет сказка fairy tale relics реликвии boss босс guards стражи road дорога turn based пошаговая rpg game игра offline без интернета",
     "gemmine": "gemmine gem mine gemstone mine самоцветная шахта самоцветы gems шахта mine minesweeper сапёр сапер mines мины logic логика no guessing без угадывания puzzle головоломка головоломки game игра story сюжет comics комикс guardians хранители boss босс lada лада miners шахтёры",
+    "guise": "guise личина maskarad маскарад masquerade carnival карнавал venice венеция cards карты card game карточная игра deckbuilder декбилдер колода deck roguelike roguelite рогалик slay the spire masks маски houses дома boss босс story сюжет тайна game игра offline без интернета",
     "bloomling": "bloomling палисадник mood tracker трекер настроения mood diary дневник настроения journal дневник diary emotions эмоции чувства feelings mental health ментальное здоровье self-care забота о себе flowers цветы garden сад pets питомцы virtual pet cozy уютное daylio finch",
     "echoling": "echoling словечки language languages язык языки изучение языков learn languages duolingo дуолинго english английский spanish испанский french французский german немецкий italian итальянский portuguese португальский turkish турецкий japanese японский korean корейский chinese китайский russian русский grammar грамматика words слова vocabulary лексика flashcards карточки anki анки fsrs spaced repetition интервальное повторение listening аудирование speaking произношение reading чтение kanji иероглифы hangul хангыль a1 c1 pets питомцы",
     "stashling": "stashling stashlings кладовички закладки bookmarks read later отложенное ссылки links сохранить save pocket raindrop заметки notes поиск search статьи articles рецепты recipes видео video",

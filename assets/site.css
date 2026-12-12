@@ -2042,3 +2042,17 @@ pre.code .c { opacity: 0.55; }
 .cv-gm img { box-shadow: 0 18px 44px rgb(10 4 14 / 0.5); }
 .app--gemmine .ap-visual img { box-shadow: 0 24px 60px rgb(10 4 14 / 0.55); border: 1px solid var(--gm-line); }
 .g-gemmine { --shot-bg: #2A1B33; --shot-ratio: 540 / 1028; }
+
+/* Guise */
+:root { --gu-bg: #2B1519; --gu-deep: #140A0C; --gu-ink: #F6E6C4; --gu-muted: #D9BFA6; --gu-acc: #E3B65A; --gu-line: #5A2E33; }
+.app--guise { --fl: var(--gu-line); --fm: var(--gu-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(95 179 168 / 0.16) 0%, transparent 70%), linear-gradient(180deg, var(--gu-bg) 0%, var(--gu-deep) 100%); color: var(--gu-ink); }
+.app--guise .app-tag { color: var(--gu-acc); }
+.app--guise .app-lede em, .app--guise h1 em { font-style: italic; color: #E8C77A; }
+.app--guise .btn-primary { background: #E3B65A; color: #24100F; }
+.app--guise .btn-ghost { color: var(--gu-ink); border-color: var(--gu-ink); }
+.app--guise .app-desc, .app--guise .feats span, .app--guise small { color: var(--gu-muted); }
+.pill.gu { --dot: #E3B65A; }
+.cv-gu { background: radial-gradient(55% 40% at 50% 25%, rgb(227 182 90 / 0.18) 0%, transparent 70%), linear-gradient(180deg, #2B1519, #140A0C); }
+.cv-gu img { box-shadow: 0 18px 44px rgb(12 4 6 / 0.5); }
+.app--guise .ap-visual img { box-shadow: 0 24px 60px rgb(12 4 6 / 0.55); border: 1px solid var(--gu-line); }
+.g-guise { --shot-bg: #2B1519; --shot-ratio: 540 / 1170; }
