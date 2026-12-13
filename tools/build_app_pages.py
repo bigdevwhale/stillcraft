@@ -11758,7 +11758,7 @@ APPS = [
         "visual": "le-battle.png", "visual_ru": "le-battle.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/LastEmberShop",
         "download": "https://github.com/bigdevwhale/LastEmberShop/releases/latest/download/LastEmberShop.apk",
-        "version": "v2.1.0",
+        "version": "v2.4.0",
         "tagline": ("A story match-three: carry the last live coals to towns where the hearths went out.",
                     "Сказочная игра «три в ряд»: довезти огонь в города, где погасли печи."),
         "badge": ("8 towns", "8 городов"),
@@ -11805,7 +11805,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v2.1.0 · new look and a dark theme", "v2.1.0 · новые рисунки и тёмная тема")),
+            (("Version", "Версия"), ("v2.4.0 · smoother difficulty and the sound of the stove", "v2.4.0 · ровнее сложность и треск огня")),
             (("File", "Файл"), ("LastEmberShop.apk", "LastEmberShop.apk")),
             (("Requires", "Нужно"), ("Android 7 (API 24) or newer.", "Android 7 (API 24) или новее.")),
             (("Permissions", "Разрешения"), ("Vibration only. No internet, no ads, no purchases, no account, no analytics.",
