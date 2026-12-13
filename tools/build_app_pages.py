@@ -10147,7 +10147,7 @@ APPS = [
         "visual": "rm-home.png", "visual_ru": "rm-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/roamling",
         "download": "https://github.com/bigdevwhale/roamling/releases/latest/download/Roamling.apk",
-        "version": "v1.6.0",
+        "version": "v1.6.1",
         "tagline": ("Walk your town, lift the fog and raise little companions.",
                     "Гуляйте по городу, рассеивайте туман и растите маленьких попутчиков."),
         "badge": ("Walks", "Прогулки"),
@@ -10200,7 +10200,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.6.0 · seasons, fog density, sorting companions", "v1.6.0 · сезоны, плотность тумана, сортировка попутчиков")),
+            (("Version", "Версия"), ("v1.6.1 · seasons, fog density, sorting companions", "v1.6.1 · сезоны, плотность тумана, сортировка попутчиков")),
             (("File", "Файл"), ("Roamling.apk", "Roamling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer, GPS.", "Android 9 (API 28) или новее, GPS.")),
             (("Permissions", "Разрешения"), ("Location (to lift the fog and for the weather), activity (steps on walks), notifications. Health Connect only if you turn it on. No account, no ads, no analytics.", "Геолокация (чтобы таял туман и была погода), физическая активность (шаги на прогулках), уведомления. Health Connect – только если включите сами. Без аккаунта, рекламы и аналитики.")),
