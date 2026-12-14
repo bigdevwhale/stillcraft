@@ -2056,3 +2056,17 @@ pre.code .c { opacity: 0.55; }
 .cv-gu img { box-shadow: 0 18px 44px rgb(12 4 6 / 0.5); }
 .app--guise .ap-visual img { box-shadow: 0 24px 60px rgb(12 4 6 / 0.55); border: 1px solid var(--gu-line); }
 .g-guise { --shot-bg: #2B1519; --shot-ratio: 540 / 1170; }
+
+/* Covenant */
+:root { --cv-bg: #2A1412; --cv-deep: #120807; --cv-ink: #F4E3C6; --cv-muted: #D6BDA2; --cv-acc: #E0A84E; --cv-line: #5C2A22; }
+.app--covenant { --fl: var(--cv-line); --fm: var(--cv-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(190 52 36 / 0.2) 0%, transparent 70%), linear-gradient(180deg, var(--cv-bg) 0%, var(--cv-deep) 100%); color: var(--cv-ink); }
+.app--covenant .app-tag { color: var(--cv-acc); }
+.app--covenant .app-lede em, .app--covenant h1 em { font-style: italic; color: #E9C27A; }
+.app--covenant .btn-primary { background: #B8432F; color: #FBEBD2; }
+.app--covenant .btn-ghost { color: var(--cv-ink); border-color: var(--cv-ink); }
+.app--covenant .app-desc, .app--covenant .feats span, .app--covenant small { color: var(--cv-muted); }
+.pill.cv { --dot: #B8432F; }
+.cv-cv { background: radial-gradient(55% 40% at 50% 25%, rgb(190 52 36 / 0.22) 0%, transparent 70%), linear-gradient(180deg, #2A1412, #120807); }
+.cv-cv img { box-shadow: 0 18px 44px rgb(14 4 3 / 0.5); }
+.app--covenant .ap-visual img { box-shadow: 0 24px 60px rgb(14 4 3 / 0.55); border: 1px solid var(--cv-line); }
+.g-covenant { --shot-bg: #2A1412; --shot-ratio: 540 / 1061; }
