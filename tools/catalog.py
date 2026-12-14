@@ -169,6 +169,8 @@ PLAIN = {
                 "Сапёр с сюжетом: ищите самоцветы, побеждайте хранителей шахты и спасайте пропавших шахтёров. Гадать не придётся."),
     "covenant": ("A dark card game in Russian: choose one of six cults and beat five guardians on the way to a god asleep at the heart of the eclipse.",
                  "Мрачная карточная игра: выберите один из шести культов и одолейте пятерых хранителей на пути к богу, который спит в сердце затмения."),
+    "trophy": ("A folk-horror card roguelike: read the beast's tracks, pack your satchel for it and cut it apart, part by part.",
+               "Карточный рогалик в духе народного хоррора: прочитайте следы зверя, соберите сумку против него и разберите его по частям."),
     "guise": ("A card roguelike at a masquerade: every card has a Mask and a Face, and three nights of the ball stand between you and your own face.",
               "Карточный рогалик на маскараде: у каждой карты две стороны, а чтобы вернуть своё лицо, нужно пройти три ночи бала."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
@@ -264,7 +266,7 @@ PLAIN = {
 CATS = [
     ("calm", ("Calm and worry", "Спокойствие и тревога"),
      ("Breathing, meditation, and a way through thoughts that won't let go.", "Дыхание, медитации и способ справиться с мыслями, которые не отпускают."),
-     ["swisszen", "serene", "counterweight", "keeper", "kite", "spintop", "hushwood", "heartwood", "pilgrim", "horae", "longwave", "nightnest", "puffling", "tincture", "lostfound", "nightfair", "lastember", "gemmine", "guise", "covenant"]),
+     ["swisszen", "serene", "counterweight", "keeper", "kite", "spintop", "hushwood", "heartwood", "pilgrim", "horae", "longwave", "nightnest", "puffling", "tincture", "lostfound", "nightfair", "lastember", "gemmine", "guise", "covenant", "trophy"]),
     ("focus", ("Focus and the phone", "Фокус и телефон"),
      ("Fewer feeds, fewer distractions, fewer impulse buys, and help giving something up.", "Меньше лент, отвлечений и импульсивных покупок и помощь, чтобы от чего-то отказаться."),
      ["focusshield", "obol", "unhook", "vigil", "cellar", "papertrail", "sidea", "rewind", "mimic", "reelkin", "songling", "rustle", "pennyling", "questling", "lingvale"]),
@@ -284,10 +286,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 123 free apps", "Stillcraft · 123 бесплатных приложения"),
+    "c.hero.eyebrow": ("Stillcraft · 124 free apps", "Stillcraft · 124 бесплатных приложения"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 122 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 122 приложения для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 123 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 123 приложения для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -298,7 +300,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("123 apps, <em>grouped by what they help with.</em>", "123 приложения, <em>по задачам.</em>"),
+    "c.ap.title": ("124 apps, <em>grouped by what they help with.</em>", "124 приложения, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -367,6 +369,7 @@ WORDS = {
     "lastember": "lastember last ember shop лавка последнего огня ember огонь угли coals fire hearth очаг печь lantern фонарь фонарщица tortoise черепаха match 3 match three три в ряд roguelite roguelike рогалик story сюжет сказка fairy tale relics реликвии boss босс guards стражи road дорога turn based пошаговая rpg game игра offline без интернета",
     "gemmine": "gemmine gem mine gemstone mine самоцветная шахта самоцветы gems шахта mine minesweeper сапёр сапер mines мины logic логика no guessing без угадывания puzzle головоломка головоломки game игра story сюжет comics комикс guardians хранители boss босс lada лада miners шахтёры",
     "covenant": "covenant завет cult культ культы cults gods боги god бог eclipse затмение necromancer некромант demonologist демонолог druid друид puppeteer кукловод plague doctor чумной доктор fallen angel падший ангел cards карты card game карточная игра roguelike рогалик dark мрачная sacrifice жертва abyss бездна story сюжет game игра russian на русском offline без интернета",
+    "trophy": "trophy трофей trophies трофеи hunter охотник охота hunt monster hunter нечисть folk horror народный хоррор славянский slavic folklore фольклор beasts звери bestiary бестиарий witcher ведьмак clues улики trail след cards карты card game карточная игра deckbuilder roguelike рогалик dark мрачная story сюжет game игра offline без интернета",
     "guise": "guise личина maskarad маскарад masquerade carnival карнавал venice венеция cards карты card game карточная игра deckbuilder декбилдер колода deck roguelike roguelite рогалик slay the spire masks маски houses дома boss босс story сюжет тайна game игра offline без интернета",
     "bloomling": "bloomling палисадник mood tracker трекер настроения mood diary дневник настроения journal дневник diary emotions эмоции чувства feelings mental health ментальное здоровье self-care забота о себе flowers цветы garden сад pets питомцы virtual pet cozy уютное daylio finch",
     "echoling": "echoling словечки language languages язык языки изучение языков learn languages duolingo дуолинго english английский spanish испанский french французский german немецкий italian итальянский portuguese португальский turkish турецкий japanese японский korean корейский chinese китайский russian русский grammar грамматика words слова vocabulary лексика flashcards карточки anki анки fsrs spaced repetition интервальное повторение listening аудирование speaking произношение reading чтение kanji иероглифы hangul хангыль a1 c1 pets питомцы",

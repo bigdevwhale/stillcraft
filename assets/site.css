@@ -2070,3 +2070,17 @@ pre.code .c { opacity: 0.55; }
 .cv-cv img { box-shadow: 0 18px 44px rgb(14 4 3 / 0.5); }
 .app--covenant .ap-visual img { box-shadow: 0 24px 60px rgb(14 4 3 / 0.55); border: 1px solid var(--cv-line); }
 .g-covenant { --shot-bg: #2A1412; --shot-ratio: 540 / 1061; }
+
+/* Trophy */
+:root { --tf-bg: #1C2422; --tf-deep: #0C100F; --tf-ink: #EFE4CC; --tf-muted: #C9BB9C; --tf-acc: #D9A441; --tf-line: #3E4A44; }
+.app--trophy { --fl: var(--tf-line); --fm: var(--tf-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(160 46 32 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--tf-bg) 0%, var(--tf-deep) 100%); color: var(--tf-ink); }
+.app--trophy .app-tag { color: var(--tf-acc); }
+.app--trophy .app-lede em, .app--trophy h1 em { font-style: italic; color: #E6C27A; }
+.app--trophy .btn-primary { background: #9E2F24; color: #FBEBD2; }
+.app--trophy .btn-ghost { color: var(--tf-ink); border-color: var(--tf-ink); }
+.app--trophy .app-desc, .app--trophy .feats span, .app--trophy small { color: var(--tf-muted); }
+.pill.tf { --dot: #9E2F24; }
+.cv-tf { background: radial-gradient(55% 40% at 50% 25%, rgb(160 46 32 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #1C2422, #0C100F); }
+.cv-tf img { box-shadow: 0 18px 44px rgb(4 8 7 / 0.5); }
+.app--trophy .ap-visual img { box-shadow: 0 24px 60px rgb(4 8 7 / 0.55); border: 1px solid var(--tf-line); }
+.g-trophy { --shot-bg: #1C2422; --shot-ratio: 540 / 1061; }
