@@ -2084,3 +2084,17 @@ pre.code .c { opacity: 0.55; }
 .cv-tf img { box-shadow: 0 18px 44px rgb(4 8 7 / 0.5); }
 .app--trophy .ap-visual img { box-shadow: 0 24px 60px rgb(4 8 7 / 0.55); border: 1px solid var(--tf-line); }
 .g-trophy { --shot-bg: #1C2422; --shot-ratio: 540 / 1061; }
+
+/* Godfall */
+:root { --gf-bg: #1A1A1F; --gf-deep: #0C0D10; --gf-ink: #EFE6D2; --gf-muted: #C8BBA0; --gf-acc: #E4C18A; --gf-line: #3A3833; }
+.app--godfall { --fl: var(--gf-line); --fm: var(--gf-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(170 52 40 / 0.2) 0%, transparent 70%), linear-gradient(180deg, var(--gf-bg) 0%, var(--gf-deep) 100%); color: var(--gf-ink); }
+.app--godfall .app-tag { color: var(--gf-acc); }
+.app--godfall .app-lede em, .app--godfall h1 em { font-style: italic; color: #E4C18A; }
+.app--godfall .btn-primary { background: #E4C18A; color: #1A1408; }
+.app--godfall .btn-ghost { color: var(--gf-ink); border-color: var(--gf-ink); }
+.app--godfall .app-desc, .app--godfall .feats span, .app--godfall small { color: var(--gf-muted); }
+.pill.gf { --dot: #B5402F; }
+.cv-gf { background: radial-gradient(55% 40% at 50% 25%, rgb(170 52 40 / 0.22) 0%, transparent 70%), linear-gradient(180deg, #1A1A1F, #0C0D10); }
+.cv-gf img { box-shadow: 0 18px 44px rgb(4 4 6 / 0.5); }
+.app--godfall .ap-visual img { box-shadow: 0 24px 60px rgb(4 4 6 / 0.55); border: 1px solid var(--gf-line); }
+.g-godfall { --shot-bg: #1A1A1F; --shot-ratio: 540 / 1134; }
