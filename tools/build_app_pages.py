@@ -11262,7 +11262,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/pagewalker",
         "download": "https://github.com/bigdevwhale/pagewalker/releases/latest/download/Pagewalker.apk",
         "play": "https://play.google.com/store/apps/details?id=app.pagewalker",
-        "version": "v1.6.0",
+        "version": "v1.7.0",
         "tagline": ("A step counter that walks you along roads from books.",
                     "Шагомер, с которым вы идёте по дорогам из книг."),
         "badge": ("Walking", "Ходьба"),
@@ -11306,7 +11306,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.6.0 · queue of routes, full backup", "v1.6.0 · очередь маршрутов, полная резервная копия")),
+            (("Version", "Версия"), ("v1.7.0 · sync steps now, pages of a finished route kept", "v1.7.0 · кнопка «Обновить шаги», страницы пройденного маршрута не теряются")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Pagewalker.apk", "Pagewalker.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
