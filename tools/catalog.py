@@ -169,6 +169,8 @@ PLAIN = {
                 "Сапёр с сюжетом: ищите самоцветы, побеждайте хранителей шахты и спасайте пропавших шахтёров. Гадать не придётся."),
     "covenant": ("A dark card game in Russian: choose one of six cults and beat five guardians on the way to a god asleep at the heart of the eclipse.",
                  "Мрачная карточная игра: выберите один из шести культов и одолейте пятерых хранителей на пути к богу, который спит в сердце затмения."),
+    "folio": ("A diary on a shelf of living books: write a page, give it to a book and watch the book grow.",
+              "Дневник на полке живых книг: пишете страницу, отдаёте её книге, и книга растёт."),
     "godfall": ("A tactical card game in the lands of dead gods: eleven heroes, three lands of six and the Golden Judge at dawn.",
                 "Тактическая карточная игра в землях мёртвых богов: одиннадцать героев, три земли из шести и Золотой судья на рассвете."),
     "trophy": ("A folk-horror card roguelike: read the beast's tracks, pack your satchel for it and cut it apart, part by part.",
@@ -283,15 +285,15 @@ CATS = [
      ["lantern", "campfire", "marbles", "tessera", "nighttrain", "party", "archipelago", "fridge", "matryoshka", "charms", "giant", "specimen", "ties", "notch", "silverbox"]),
     ("self", ("You and your life", "Вы и ваша жизнь"),
      ("Your time, your wins, who you want to be, letters to the future, moments worth keeping.", "Ваше время, ваши победы, каким вы хотите быть, письма в будущее и моменты, которые стоит сохранить."),
-     ["anyway", "calavera", "dearme", "glow", "prism", "shapito", "lodger", "capsule", "lot", "honours", "underbed", "unwritten", "silverlining", "insidejob", "hoard", "theusual", "carriage", "gossamer", "nooklings", "cabinet", "hob", "hourglass", "bloomling"]),
+     ["anyway", "calavera", "dearme", "glow", "prism", "shapito", "lodger", "capsule", "lot", "honours", "underbed", "unwritten", "silverlining", "insidejob", "hoard", "theusual", "carriage", "gossamer", "nooklings", "cabinet", "hob", "hourglass", "bloomling", "folio"]),
 ]
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 125 free apps", "Stillcraft · 125 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 126 free apps", "Stillcraft · 126 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 124 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 124 приложения для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 125 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 125 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -302,7 +304,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("125 apps, <em>grouped by what they help with.</em>", "125 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("126 apps, <em>grouped by what they help with.</em>", "126 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -370,6 +372,7 @@ WORDS = {
     "nightfair": "nightfair night fair ночная ярмарка fair ярмарка carnival funfair circus цирк шатёр шатры tent tents puzzle puzzles головоломка головоломки game игра match 3 match three три в ряд bubble shooter шарики тир shooting gallery 2048 merge слияние packing упаковка block puzzle блоки mirrors зеркала laser beam луч pipes wires провода трубы flow connect dots нитки линии flags флаги garlands гирлянды levels уровни pets питомцы full moon полнолуние offline без интернета casual казуальная",
     "lastember": "lastember last ember shop лавка последнего огня ember огонь угли coals fire hearth очаг печь lantern фонарь фонарщица tortoise черепаха match 3 match three три в ряд roguelite roguelike рогалик story сюжет сказка fairy tale relics реликвии boss босс guards стражи road дорога turn based пошаговая rpg game игра offline без интернета",
     "gemmine": "gemmine gem mine gemstone mine самоцветная шахта самоцветы gems шахта mine minesweeper сапёр сапер mines мины logic логика no guessing без угадывания puzzle головоломка головоломки game игра story сюжет comics комикс guardians хранители boss босс lada лада miners шахтёры",
+    "folio": "folio фолиант diary дневник journal журнал записи notes заметки commonplace book тетрадь book книга books книги living books живые книги pages страницы memories воспоминания mood настроение moods настроения photo фото music песня songs песни voice голос threads нити index указатель wax seal сургуч letter to the future письмо в будущее lock замок offline без интернета",
     "covenant": "covenant завет cult культ культы cults gods боги god бог eclipse затмение necromancer некромант demonologist демонолог druid друид puppeteer кукловод plague doctor чумной доктор fallen angel падший ангел cards карты card game карточная игра roguelike рогалик dark мрачная sacrifice жертва abyss бездна story сюжет game игра russian на русском offline без интернета",
     "godfall": "godfall падение богов gods боги dead gods мёртвые боги tactics тактика tactical тактическая grid клетки turn-based пошаговая heroes герои deck колода deckbuilder card game карточная игра cards карты relics реликвии roguelike рогалик dark fantasy тёмное фэнтези judge судья story сюжет chronicle летопись daily испытание дня game игра offline без интернета",
     "trophy": "trophy трофей trophies трофеи hunter охотник охота hunt monster hunter нечисть folk horror народный хоррор славянский slavic folklore фольклор beasts звери bestiary бестиарий witcher ведьмак clues улики trail след cards карты card game карточная игра deckbuilder roguelike рогалик dark мрачная story сюжет game игра offline без интернета",

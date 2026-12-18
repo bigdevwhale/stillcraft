@@ -2098,3 +2098,17 @@ pre.code .c { opacity: 0.55; }
 .cv-gf img { box-shadow: 0 18px 44px rgb(4 4 6 / 0.5); }
 .app--godfall .ap-visual img { box-shadow: 0 24px 60px rgb(4 4 6 / 0.55); border: 1px solid var(--gf-line); }
 .g-godfall { --shot-bg: #1A1A1F; --shot-ratio: 540 / 1134; }
+
+/* Folio */
+:root { --fo-bg: #3A1A16; --fo-deep: #1C0C0A; --fo-ink: #F4E6CC; --fo-muted: #D4BD9E; --fo-acc: #E2B866; --fo-line: #5E2C25; }
+.app--folio { --fl: var(--fo-line); --fm: var(--fo-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(226 184 102 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--fo-bg) 0%, var(--fo-deep) 100%); color: var(--fo-ink); }
+.app--folio .app-tag { color: var(--fo-acc); }
+.app--folio .app-lede em, .app--folio h1 em { font-style: italic; color: #EBCB8C; }
+.app--folio .btn-primary { background: #9E3A2C; color: #FBEBD2; }
+.app--folio .btn-ghost { color: var(--fo-ink); border-color: var(--fo-ink); }
+.app--folio .app-desc, .app--folio .feats span, .app--folio small { color: var(--fo-muted); }
+.pill.fo { --dot: #9E3A2C; }
+.cv-fo { background: radial-gradient(55% 40% at 50% 25%, rgb(226 184 102 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #3A1A16, #1C0C0A); }
+.cv-fo img { box-shadow: 0 18px 44px rgb(14 5 3 / 0.5); }
+.app--folio .ap-visual img { box-shadow: 0 24px 60px rgb(14 5 3 / 0.55); border: 1px solid var(--fo-line); }
+.g-folio { --shot-bg: #3A1A16; --shot-ratio: 540 / 1170; }
