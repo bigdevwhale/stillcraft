@@ -9139,7 +9139,7 @@ APPS = [
         "visual": "nk-room.png", "visual_ru": "nk-room.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/nooklings",
         "download": "https://github.com/bigdevwhale/nooklings/releases/latest/download/Nooklings.apk",
-        "version": "v1.2.0",
+        "version": "v1.4.0",
         "tagline": ("Catch the cosy moments of your day into glowing jars; six little lodgers of a painted room eat them.",
                     "Собирай уютные минуты дня в банки — ими кормятся шестеро жильцов нарисованной комнаты."),
         "badge": ("Cosiness you notice · New", "Уют, который замечаешь · Новинка"),
@@ -9202,7 +9202,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.2.0 · painted look, moments in words", "v1.2.0 · новый рисованный вид, уют словами")),
+            (("Version", "Версия"), ("v1.4.0 · relabel jars, stories told aloud", "v1.4.0 · новая надпись на банке, рассказы голосом")),
             (("File", "Файл"), ("Nooklings.apk", "Nooklings.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. No Google services needed.", "Android 9.0 (API 28) или новее. Сервисы Google не нужны.")),
             (("Permissions", "Разрешения"), ("Microphone, for ten seconds of sound and the quiet meter; physical activity, for the step counter; internet, only for the weather in the window. Sounds and photos never leave the phone. No account, no ads, no analytics.",
