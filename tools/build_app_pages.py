@@ -12010,7 +12010,7 @@ APPS = [
         "visual": "cv-battle.png", "visual_ru": "cv-battle.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/covenant",
         "download": "https://github.com/bigdevwhale/covenant/releases/latest/download/Covenant.apk",
-        "version": "v0.25.0",
+        "version": "v0.27.0",
         "tagline": ("A dark card game in Russian: six cults, five fights and a god asleep at the heart of the eclipse.",
                     "Мрачная карточная игра: шесть культов, пять боёв и бог, который спит в сердце затмения."),
         "badge": ("6 cults", "6 культов"),
@@ -12054,7 +12054,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v0.25.0", "v0.25.0")),
+            (("Version", "Версия"), ("v0.27.0", "v0.27.0")),
             (("File", "Файл"), ("Covenant.apk", "Covenant.apk")),
             (("Language", "Язык"), ("Russian only.", "Только русский.")),
             (("Requires", "Нужно"), ("Android 7 (API 24) or newer.", "Android 7 (API 24) или новее.")),
