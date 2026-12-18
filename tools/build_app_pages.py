@@ -8060,7 +8060,7 @@ APPS = [
         "visual": "rs-home.png", "visual_ru": "rs-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/rustle",
         "download": "https://github.com/bigdevwhale/rustle/releases/latest/download/Rustle.apk",
-        "version": "v1.6.1",
+        "version": "v1.6.2",
         "tagline": ("A little creature that lives inside the phone. Put the phone face down, and it goes out exploring and comes back with finds.",
                     "Зверёк, который живёт внутри телефона. Переверните телефон экраном вниз, и он уйдёт гулять и вернётся с находками."),
         "badge": ("A pet inside the phone", "Зверёк в телефоне"),
@@ -8122,7 +8122,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.6.1 · where finds went", "v1.6.1 · куда ушли находки")),
+            (("Version", "Версия"), ("v1.6.2 · «any moment» in the last minute", "v1.6.2 · «вот-вот» в последнюю минуту")),
             (("File", "Файл"), ("Rustle.apk, 3.4 MB", "Rustle.apk, 3,4 МБ")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Notifications for outings, optional. Internet and approximate location only for the weather in the window, if you turn it on. No account, no ads, no analytics.",
