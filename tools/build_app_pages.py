@@ -10499,7 +10499,7 @@ APPS = [
         "visual": "ly-tower.png", "visual_ru": "ly-tower.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/leyline",
         "download": "https://github.com/bigdevwhale/leyline/releases/latest/download/Leyline.apk",
-        "version": "v1.8.1",
+        "version": "v1.9.0",
         "tagline": ("A potion-brewing game for people who ride around the city a lot.",
                     "Волшебная игра для тех, кто много ездит по городу."),
         "badge": ("City rides", "Поездки"),
@@ -10549,7 +10549,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.8.1 · potion count on the bottle", "v1.8.1 · число зелий на бутылочке")),
+            (("Version", "Версия"), ("v1.9.0 · save and load a copy of the game", "v1.9.0 · резервная копия прогресса")),
             (("File", "Файл"), ("Leyline.apk", "Leyline.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Location while the app is open or a ride is on, notifications, Bluetooth (only to recognise your car, if you choose it). No ads, no account, no analytics.",
