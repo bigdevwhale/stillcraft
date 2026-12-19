@@ -12097,7 +12097,7 @@ APPS = [
         "visual": "tf-fight.png", "visual_ru": "tf-fight.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/trophy",
         "download": "https://github.com/bigdevwhale/trophy/releases/latest/download/Trophy.apk",
-        "version": "v0.1.7",
+        "version": "v0.1.8",
         "tagline": ("A folk-horror card roguelike: track the beast, pack your satchel for it and cut it apart.",
                     "Карточный рогалик в духе народного хоррора: выследите зверя, соберите сумку и разберите его по частям."),
         "badge": ("8 great beasts", "8 великих зверей"),
@@ -12141,7 +12141,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v0.1.7", "v0.1.7")),
+            (("Version", "Версия"), ("v0.1.8", "v0.1.8")),
             (("File", "Файл"), ("Trophy.apk", "Trophy.apk")),
             (("Language", "Язык"), ("English and Russian.", "Русский и английский.")),
             (("Requires", "Нужно"), ("Android 7 (API 24) or newer.", "Android 7 (API 24) или новее.")),
