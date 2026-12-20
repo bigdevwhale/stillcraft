@@ -2112,3 +2112,17 @@ pre.code .c { opacity: 0.55; }
 .cv-fo img { box-shadow: 0 18px 44px rgb(14 5 3 / 0.5); }
 .app--folio .ap-visual img { box-shadow: 0 24px 60px rgb(14 5 3 / 0.55); border: 1px solid var(--fo-line); }
 .g-folio { --shot-bg: #3A1A16; --shot-ratio: 540 / 1170; }
+
+/* Mirror, Mirror */
+:root { --mi-bg: #5A2826; --mi-deep: #2A1110; --mi-ink: #F6E8DA; --mi-muted: #DDC2B6; --mi-acc: #E0B870; --mi-line: #7A3A36; }
+.app--mirror { --fl: var(--mi-line); --fm: var(--mi-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(224 184 112 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--mi-bg) 0%, var(--mi-deep) 100%); color: var(--mi-ink); }
+.app--mirror .app-tag { color: var(--mi-acc); }
+.app--mirror .app-lede em, .app--mirror h1 em { font-style: italic; color: #EFCB90; }
+.app--mirror .btn-primary { background: #A8322C; color: #FBEBD8; }
+.app--mirror .btn-ghost { color: var(--mi-ink); border-color: var(--mi-ink); }
+.app--mirror .app-desc, .app--mirror .feats span, .app--mirror small { color: var(--mi-muted); }
+.pill.mi { --dot: #A8322C; }
+.cv-mi { background: radial-gradient(55% 40% at 50% 25%, rgb(224 184 112 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #5A2826, #2A1110); }
+.cv-mi img { box-shadow: 0 18px 44px rgb(20 6 5 / 0.5); }
+.app--mirror .ap-visual img { box-shadow: 0 24px 60px rgb(20 6 5 / 0.55); border: 1px solid var(--mi-line); }
+.g-mirror { --shot-bg: #5A2826; --shot-ratio: 540 / 1171; }

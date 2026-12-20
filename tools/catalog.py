@@ -173,6 +173,8 @@ PLAIN = {
               "Дневник на полке живых книг: пишете страницу, отдаёте её книге, и книга растёт."),
     "godfall": ("A tactical card game in the lands of dead gods: eleven heroes, three lands of six and the Golden Judge at dawn.",
                 "Тактическая карточная игра в землях мёртвых богов: одиннадцать героев, три земли из шести и Золотой судья на рассвете."),
+    "mirror": ("A wardrobe of your own clothes and a talking mirror that remembers what you wore.",
+               "Шкаф из твоих вещей и говорящее зеркальце, которое помнит, что ты носишь."),
     "trophy": ("A folk-horror card roguelike: read the beast's tracks, pack your satchel for it and cut it apart, part by part.",
                "Карточный рогалик в духе народного хоррора: прочитайте следы зверя, соберите сумку против него и разберите его по частям."),
     "guise": ("A card roguelike at a masquerade: every card has a Mask and a Face, and three nights of the ball stand between you and your own face.",
@@ -285,15 +287,15 @@ CATS = [
      ["lantern", "campfire", "marbles", "tessera", "nighttrain", "party", "archipelago", "fridge", "matryoshka", "charms", "giant", "specimen", "ties", "notch", "silverbox"]),
     ("self", ("You and your life", "Вы и ваша жизнь"),
      ("Your time, your wins, who you want to be, letters to the future, moments worth keeping.", "Ваше время, ваши победы, каким вы хотите быть, письма в будущее и моменты, которые стоит сохранить."),
-     ["anyway", "calavera", "dearme", "glow", "prism", "shapito", "lodger", "capsule", "lot", "honours", "underbed", "unwritten", "silverlining", "insidejob", "hoard", "theusual", "carriage", "gossamer", "nooklings", "cabinet", "hob", "hourglass", "bloomling", "folio"]),
+     ["anyway", "calavera", "dearme", "glow", "prism", "shapito", "lodger", "capsule", "lot", "honours", "underbed", "unwritten", "silverlining", "insidejob", "hoard", "theusual", "carriage", "gossamer", "nooklings", "cabinet", "hob", "hourglass", "bloomling", "folio", "mirror"]),
 ]
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 126 free apps", "Stillcraft · 126 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 127 free apps", "Stillcraft · 127 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 125 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 125 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 126 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 126 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -304,7 +306,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("126 apps, <em>grouped by what they help with.</em>", "126 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("127 apps, <em>grouped by what they help with.</em>", "127 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -375,6 +377,7 @@ WORDS = {
     "folio": "folio фолиант diary дневник journal журнал записи notes заметки commonplace book тетрадь book книга books книги living books живые книги pages страницы memories воспоминания mood настроение moods настроения photo фото music песня songs песни voice голос threads нити index указатель wax seal сургуч letter to the future письмо в будущее lock замок offline без интернета",
     "covenant": "covenant завет cult культ культы cults gods боги god бог eclipse затмение necromancer некромант demonologist демонолог druid друид puppeteer кукловод plague doctor чумной доктор fallen angel падший ангел cards карты card game карточная игра roguelike рогалик dark мрачная sacrifice жертва abyss бездна story сюжет game игра russian на русском offline без интернета",
     "godfall": "godfall падение богов gods боги dead gods мёртвые боги tactics тактика tactical тактическая grid клетки turn-based пошаговая heroes герои deck колода deckbuilder card game карточная игра cards карты relics реликвии roguelike рогалик dark fantasy тёмное фэнтези judge судья story сюжет chronicle летопись daily испытание дня game игра offline без интернета",
+    "mirror": "mirror зеркало зеркальце свет мой зеркальце wardrobe гардероб шкаф closet clothes одежда вещи outfit образ наряд наряды что надеть outfit diary дневник нарядов weather погода packing чемодан сборы trip поездка moth моль capsule wardrobe капсульный гардероб declutter разбор offline",
     "trophy": "trophy трофей trophies трофеи hunter охотник охота hunt monster hunter нечисть folk horror народный хоррор славянский slavic folklore фольклор beasts звери bestiary бестиарий witcher ведьмак clues улики trail след cards карты card game карточная игра deckbuilder roguelike рогалик dark мрачная story сюжет game игра offline без интернета",
     "guise": "guise личина maskarad маскарад masquerade carnival карнавал venice венеция cards карты card game карточная игра deckbuilder декбилдер колода deck roguelike roguelite рогалик slay the spire masks маски houses дома boss босс story сюжет тайна game игра offline без интернета",
     "bloomling": "bloomling палисадник mood tracker трекер настроения mood diary дневник настроения journal дневник diary emotions эмоции чувства feelings mental health ментальное здоровье self-care забота о себе flowers цветы garden сад pets питомцы virtual pet cozy уютное daylio finch",
