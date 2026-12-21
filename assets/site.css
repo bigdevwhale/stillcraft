@@ -2126,3 +2126,17 @@ pre.code .c { opacity: 0.55; }
 .cv-mi img { box-shadow: 0 18px 44px rgb(20 6 5 / 0.5); }
 .app--mirror .ap-visual img { box-shadow: 0 24px 60px rgb(20 6 5 / 0.55); border: 1px solid var(--mi-line); }
 .g-mirror { --shot-bg: #5A2826; --shot-ratio: 540 / 1171; }
+
+/* Kaze */
+:root { --kz-bg: #14304A; --kz-deep: #091928; --kz-ink: #F3E6CF; --kz-muted: #C9C2B2; --kz-acc: #F5C98A; --kz-line: #2D4A5E; }
+.app--kaze { --fl: var(--kz-line); --fm: var(--kz-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(245 201 138 / 0.16) 0%, transparent 70%), linear-gradient(180deg, var(--kz-bg) 0%, var(--kz-deep) 100%); color: var(--kz-ink); }
+.app--kaze .app-tag { color: var(--kz-acc); }
+.app--kaze .app-lede em, .app--kaze h1 em { font-style: italic; color: #F5C98A; }
+.app--kaze .btn-primary { background: #FFCF94; color: #0B1B2A; }
+.app--kaze .btn-ghost { color: var(--kz-ink); border-color: var(--kz-ink); }
+.app--kaze .app-desc, .app--kaze .feats span, .app--kaze small { color: var(--kz-muted); }
+.pill.kz { --dot: #C8402F; }
+.cv-kz { background: radial-gradient(55% 40% at 50% 25%, rgb(245 201 138 / 0.18) 0%, transparent 70%), linear-gradient(180deg, #14304A, #091928); }
+.cv-kz img { box-shadow: 0 18px 44px rgb(3 10 18 / 0.5); }
+.app--kaze .ap-visual img { box-shadow: 0 24px 60px rgb(3 10 18 / 0.55); border: 1px solid var(--kz-line); }
+.g-kaze { --shot-bg: #14304A; --shot-ratio: 540 / 1171; }
