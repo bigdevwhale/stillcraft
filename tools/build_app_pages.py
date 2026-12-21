@@ -10110,7 +10110,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.7.0 · home-screen widget", "v1.7.0 · виджет на главном экране")),
+            (("Version", "Версия"), ("v1.8.0 · a reminder for each habit", "v1.8.0 · своё напоминание у каждой привычки")),
             (("File", "Файл"), ("Wildling.apk", "Wildling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Only notifications, for the evening question. The app doesn't go online at all. No account, no ads, no analytics.", "Только уведомления – для вечернего вопроса. В интернет приложение не выходит совсем. Без аккаунта, рекламы и аналитики.")),
