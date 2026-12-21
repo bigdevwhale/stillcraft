@@ -11015,7 +11015,7 @@ APPS = [
         "visual": "sk-glade.png", "visual_ru": "sk-glade.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/stashling",
         "download": "https://github.com/bigdevwhale/stashling/releases/latest/download/Stashlings.apk",
-        "version": "v1.0.0",
+        "version": "v1.2.1",
         "tagline": ("Links, notes and pictures, sorted by little fairy-tale creatures.",
                     "Ссылки, заметки и картинки, которые разбирают по местам маленькие сказочные существа."),
         "badge": ("Bookmarks", "Закладки"),
@@ -11059,7 +11059,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0 · first release", "v1.0.0 · первая версия")),
+            (("Version", "Версия"), ("v1.2.1 · full-screen pictures, counters, Lingvale", "v1.2.1 · картинки на весь экран, счётчики, Lingvale")),
             (("File", "Файл"), ("Stashlings.apk", "Stashlings.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Internet only: to read the pages you save and check old links. No ads, no account, no analytics.",
