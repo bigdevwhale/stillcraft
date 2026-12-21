@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Covenant · Stillcraft</title>
-<meta name="description" content="A dark card game in Russian: six cults, five fights and a god asleep at the heart of the eclipse.">
+<meta name="description" content="A dark card game in Russian: nine cults, five fights and a god asleep at the heart of the eclipse.">
 <link rel="icon" href="../../assets/stillcraft.svg?v=378336f5" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,11 +51,11 @@
       <div class="app-id">
         <img src="../../assets/covenant-logo.png?v=752df5fc" alt="" width="56" height="56">
         <div>
-          <span class="app-tag" data-i18n="pg.k49">6 cults</span>
+          <span class="app-tag" data-i18n="pg.k49">9 cults</span>
         </div>
       </div>
       <h1 data-i18n="pg.title">Your sister has gone. <em>Her footprints lead to the monastery gate.</em></h1>
-      <p class="app-desc" data-i18n="pg.k50">Covenant is a dark card game, and it is in Russian only. The gods are dead and the sun no longer rises. Your sister tamed a creature from their bones, and yesterday they both vanished. Her footprints in the snow lead to the gate of an old monastery, with a wolf's tracks beside them. Swear a covenant with one of six cults and fight your way past five guardians to the heart of the eclipse, where a god lies asleep. There you decide whether to wake it.</p>
+      <p class="app-desc" data-i18n="pg.k50">Covenant is a dark card game, and it is in Russian only. The gods are dead and the sun no longer rises. Your sister tamed a creature from their bones, and yesterday they both vanished. Her footprints in the snow lead to the gate of an old monastery, with a wolf's tracks beside them. Swear a covenant with one of nine cults and fight your way past five guardians to the heart of the eclipse, where a god lies asleep. There you decide whether to wake it.</p>
       <div class="app-actions">
         <a class="btn btn-primary" href="https://github.com/bigdevwhale/covenant/releases/latest/download/Covenant.apk" data-i18n="pg.cta">Download APK</a>
         <a class="btn btn-ghost" href="https://github.com/bigdevwhale/covenant" target="_blank" rel="noopener" data-i18n="pg.github">View on GitHub</a>
@@ -81,8 +81,8 @@
           <p data-i18n="pg.k2">Every turn the guardian shows which places it will strike. Summon creatures to take the blows, strengthen them and attack together. You always strike first.</p>
         </article>
         <article class="moment">
-          <h3 class="when" data-i18n="pg.k3">Six cults</h3>
-          <p data-i18n="pg.k4">Necromancer, Demonologist, Druid, Puppeteer, Plague Doctor and Fallen Angel. Each has six creatures, two spells, a secret spell and a gift of its own.</p>
+          <h3 class="when" data-i18n="pg.k3">Nine cults</h3>
+          <p data-i18n="pg.k4">Necromancer, Demonologist, Druid, Puppeteer, Plague Doctor, Fallen Angel, Astrologer, Smith and Vampire. Each has twelve creatures, five spells, a secret spell and a gift of its own.</p>
         </article>
         <article class="moment">
           <h3 class="when" data-i18n="pg.k5">Sacrifice and runes</h3>
@@ -98,7 +98,7 @@
         </article>
         <article class="moment">
           <h3 class="when" data-i18n="pg.k11">After the ending</h3>
-          <p data-i18n="pg.k12">Eight endings, a secret sixth fight, the endless Abyss with rules of its own and the God of Six Seals for those who pass the trial of every cult.</p>
+          <p data-i18n="pg.k12">Eleven endings, a secret sixth fight, the endless Abyss with rules of its own and the God of Six Seals for those who pass the trials of any six cults.</p>
         </article>
       </div>
     </div>
@@ -116,8 +116,8 @@
           <figcaption><b data-i18n="pg.k13">The book</b><span data-i18n="pg.k14">Open it and the prologue begins.</span></figcaption>
         </figure>
         <figure>
-          <div class="shot-box"><img src="../../assets/cv-cult.png?v=a494f47d" data-src-ru="../../assets/cv-cult.png?v=a494f47d" alt="Covenant: Six cults" loading="lazy"></div>
-          <figcaption><b data-i18n="pg.k15">Six cults</b><span data-i18n="pg.k16">Each with a gift of its own.</span></figcaption>
+          <div class="shot-box"><img src="../../assets/cv-cult.png?v=a494f47d" data-src-ru="../../assets/cv-cult.png?v=a494f47d" alt="Covenant: Nine cults" loading="lazy"></div>
+          <figcaption><b data-i18n="pg.k15">Nine cults</b><span data-i18n="pg.k16">Each with a gift of its own.</span></figcaption>
         </figure>
         <figure>
           <div class="shot-box"><img src="../../assets/cv-battle.png?v=51777757" data-src-ru="../../assets/cv-battle.png?v=51777757" alt="Covenant: A fight" loading="lazy"></div>
@@ -149,7 +149,7 @@
         <div class="get-card">
           <h3 data-i18n="pg.install">Install</h3>
           <dl class="get-facts">
-            <dt data-i18n="pg.k25">Version</dt><dd><span data-i18n="pg.k26">v0.27.0</span></dd>
+            <dt data-i18n="pg.k25">Version</dt><dd><span data-i18n="pg.k26">v0.29.0</span></dd>
             <dt data-i18n="pg.k27">File</dt><dd><span data-i18n="pg.k28">Covenant.apk</span></dd>
             <dt data-i18n="pg.k29">Language</dt><dd><span data-i18n="pg.k30">Russian only.</span></dd>
             <dt data-i18n="pg.k31">Requires</dt><dd><span data-i18n="pg.k32">Android 7 (API 24) or newer.</span></dd>
@@ -3063,8 +3063,8 @@ godot --headless --path . --export-debug Android build/Covenant.apk</pre>
 <script>window.PAGE_RU = {
 "pg.k1": "Три места, два удара",
 "pg.k2": "Каждый ход хранитель показывает, по каким местам ударит. Призовите туда существ, усильте их и атакуйте вместе. Первыми всегда бьёте вы.",
-"pg.k3": "Шесть культов",
-"pg.k4": "Некромант, Демонолог, Друид, Кукловод, Чумной доктор и Падший ангел. У каждого шесть существ, два заклинания, тайное заклинание и свой дар.",
+"pg.k3": "Девять культов",
+"pg.k4": "Некромант, Демонолог, Друид, Кукловод, Чумной доктор, Падший ангел, Звездочёт, Литейщик и Вампир. У каждого двенадцать существ, пять заклинаний, тайное заклинание и свой дар.",
 "pg.k5": "Жертва и руны",
 "pg.k6": "Существо можно принести в жертву: вы получите ману, враг получит урон, а на круге зажжётся руна. Восемь рун будят бога, но с каждой руной сильнее бьёте и вы, и враг.",
 "pg.k7": "Отложенная карта",
@@ -3072,10 +3072,10 @@ godot --headless --path . --export-debug Android build/Covenant.apk</pre>
 "pg.k9": "Три дороги",
 "pg.k10": "На каждой развилке вы выбираете противника и награду. По пути встретятся лавка заклинателя, мастерская, встречи, за которые придётся заплатить, и 30 артефактов, которые работают парами.",
 "pg.k11": "После финала",
-"pg.k12": "Восемь финалов, тайный шестой бой, бесконечная Бездна со своими правилами и Бог шести печатей для тех, кто пройдёт испытания всех культов.",
+"pg.k12": "Одиннадцать финалов, тайный шестой бой, бесконечная Бездна со своими правилами и Бог шести печатей для тех, кто пройдёт испытания любых шести культов.",
 "pg.k13": "Книга",
 "pg.k14": "Откройте её, и начнётся пролог.",
-"pg.k15": "Шесть культов",
+"pg.k15": "Девять культов",
 "pg.k16": "У каждого свой дар.",
 "pg.k17": "Бой",
 "pg.k18": "Хранитель показывает, куда ударит.",
@@ -3086,7 +3086,7 @@ godot --headless --path . --export-debug Android build/Covenant.apk</pre>
 "pg.k23": "Финал",
 "pg.k24": "Восемь финалов, и последнее слово за вами.",
 "pg.k25": "Версия",
-"pg.k26": "v0.27.0",
+"pg.k26": "v0.29.0",
 "pg.k27": "Файл",
 "pg.k28": "Covenant.apk",
 "pg.k29": "Язык",
@@ -3505,8 +3505,8 @@ godot --headless --path . --export-debug Android build/Covenant.apk</pre>
 "pg.issue": "Написать в issues",
 "pg.helpDesc": "Нашёл ошибку, не хватает функции или нужен твой язык? Напиши на GitHub.",
 "nav.apps": "Приложения",
-"pg.k49": "6 культов",
-"pg.k50": "«Завет» – мрачная карточная игра. Боги умерли, и солнце больше не встаёт. Ваша сестра приручила тварь, вылезшую из их костей, а вчера обе исчезли. Следы сестры на снегу ведут к воротам старой обители, рядом тянется цепочка волчьих лап. Заключите завет с одним из шести культов и пробейтесь мимо пятерых хранителей к сердцу затмения. Там спит бог, и только вам решать, будить ли его.",
+"pg.k49": "9 культов",
+"pg.k50": "«Завет» – мрачная карточная игра. Боги умерли, и солнце больше не встаёт. Ваша сестра приручила тварь, вылезшую из их костей, а вчера обе исчезли. Следы сестры на снегу ведут к воротам старой обители, рядом тянется цепочка волчьих лап. Заключите завет с одним из девяти культов и пробейтесь мимо пятерых хранителей к сердцу затмения. Там спит бог, и только вам решать, будить ли его.",
 "pg.k51": "Android 7.0+ · Бесплатно · Только на русском",
 "pg.insideTitle": "Всё, что умеет «Завет».",
 "pg.capTitle": "Экраны «Завета».",
