@@ -10060,7 +10060,7 @@ APPS = [
         "visual": "wl-home.png", "visual_ru": "wl-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/wildlings",
         "download": "https://github.com/bigdevwhale/wildlings/releases/latest/download/Wildling.apk",
-        "version": "v1.7.0",
+        "version": "v1.8.0",
         "tagline": ("Tame your habits: bad ones are wild beasts, good ones shy creatures.",
                     "Приручите свои привычки: вредные – дикие звери, полезные – пугливые зверьки."),
         "badge": ("Habits", "Привычки"),
