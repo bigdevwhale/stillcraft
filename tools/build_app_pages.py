@@ -9711,7 +9711,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/inkling",
         "download": "https://github.com/bigdevwhale/inkling/releases/latest/download/Inkling.apk",
         "play": "https://play.google.com/store/apps/details?id=app.inkling",
-        "version": "v1.0.0",
+        "version": "v1.5.0",
         "tagline": ("Study in an academy of magic, with creatures that grow as you learn.",
                     "Учёба в академии магии вместе с волшебными существами."),
         "badge": ("Study", "Учёба"),
@@ -9761,7 +9761,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.4.0 · how far along each creature is", "v1.4.0 · сколько осталось до каждого существа")),
+            (("Version", "Версия"), ("v1.5.0 · photos from the gallery, in study materials too", "v1.5.0 · фото из галереи – и в заданиях, и в материалах")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Inkling.apk", "Inkling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
