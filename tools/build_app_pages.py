@@ -3968,7 +3968,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/lipovka",
         "download": "https://github.com/bigdevwhale/lipovka/releases/latest/download/Lipovka.apk",
         "play": "https://play.google.com/store/apps/details?id=app.lipovka",
-        "version": "v1.0.0",
+        "version": "v1.1.0",
         "tagline": ("A pedometer where your steps carry the village post. You are the new postman of a small village by a river, and its letters, stories and seasons go on for years.",
                     "Шагомер, в котором ваши шаги разносят деревенскую почту. Вы новый почтальон маленькой деревни на реке, и её письма, истории и времена года длятся годами."),
         "badge": ("Cozy walks · New", "Уютные прогулки · Новинка"),
@@ -4034,7 +4034,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.1.0", "v1.1.0")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Lipovka.apk", "Lipovka.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer with a step counter, which most phones have. No Google services needed.", "Android 9.0 (API 28) или новее со счётчиком шагов, он есть в большинстве телефонов. Сервисы Google не нужны.")),
