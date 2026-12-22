@@ -12441,7 +12441,7 @@ APPS = [
         "visual": "kz-home.png", "visual_ru": "kz-home.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/kaze",
         "download": "https://github.com/bigdevwhale/kaze/releases/latest/download/Kaze.apk",
-        "version": "v0.5.0",
+        "version": "v0.5.3",
         "tagline": ("Breathing practice with Japanese woodblock art and Yuki the fox cub.",
                     "Дыхательные практики с японскими гравюрами и лисёнком Юки."),
         "badge": ("Breathing", "Дыхание"),
@@ -12485,7 +12485,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v0.5.0", "v0.5.0")),
+            (("Version", "Версия"), ("v0.5.3 · phase vibration for closed eyes", "v0.5.3 · вибрация для занятий с закрытыми глазами")),
             (("File", "Файл"), ("Kaze.apk", "Kaze.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Vibration only. No internet, no ads, no purchases, no account.",
