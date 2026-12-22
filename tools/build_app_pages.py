@@ -11427,7 +11427,7 @@ APPS = [
         "visual": "ec-lesson.png", "visual_ru": "ec-lesson.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/echoling",
         "download": "https://github.com/bigdevwhale/echoling/releases/latest/download/Echoling.apk",
-        "version": "v1.4.0",
+        "version": "v1.6.0",
         "tagline": ("Learn a language from zero to C1: free, no ads, with pets that grow along.",
                     "Иностранный язык с нуля до C1: бесплатно, без рекламы и вместе с питомцами."),
         "badge": ("11 languages", "11 языков"),
@@ -11471,7 +11471,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.4.0 · a widget, readings, phrases to My words", "v1.4.0 · виджет, чтения, фразы в «Мои слова»")),
+            (("Version", "Версия"), ("v1.6.0 · words in sentences, walks to other towns", "v1.6.0 · слова в предложениях, прогулки по другим городам")),
             (("File", "Файл"), ("Echoling.apk", "Echoling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("The microphone for speaking tasks (the phone's own recogniser), notifications for the reminder, and the internet only for the weather if you pick a town. No ads, no account, no analytics.",
