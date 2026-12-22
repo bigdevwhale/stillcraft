@@ -7131,7 +7131,7 @@ APPS = [
         "visual": "cu-card.png", "visual_ru": "cu-card.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/curator",
         "download": "https://github.com/bigdevwhale/curator/releases/latest/download/Curator.apk",
-        "version": "v1.3.3",
+        "version": "v1.3.4",
         "tagline": ("Sort your phone's gallery like a museum storeroom: a crate a month, one gesture per photo, and the space you free builds the museum.",
                     "Разбор галереи как работа хранителя музея: по ящику на месяц, по жесту на фото, а освобождённое место достраивает музей."),
         "badge": ("A tidy gallery · New", "Порядок в галерее · Новинка"),
@@ -7193,7 +7193,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.3.3 · videos fill the screen", "v1.3.3 · видео на весь экран")),
+            (("Version", "Версия"), ("v1.3.4 · sign the act without scrolling", "v1.3.4 · акт подписывается без прокрутки")),
             (("File", "Файл"), ("Curator.apk, 5.2 MB", "Curator.apk, 5,2 МБ")),
             (("Requires", "Нужно"), ("Android 11 (API 30) or newer: that is where one system question can delete or move a whole batch.", "Android 11 (API 30) или новее: только там одним системным вопросом можно удалить или переложить сразу много фото.")),
             (("Permissions", "Разрешения"), ("Photos and videos, to look at them on the phone; notifications, for an optional morning note. No internet permission at all, no account, no ads, no analytics.",
