@@ -11509,7 +11509,7 @@ APPS = [
         "visual": "bl-garden.png", "visual_ru": "bl-garden.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/bloomling",
         "download": "https://github.com/bigdevwhale/bloomling/releases/latest/download/Bloomling.apk",
-        "version": "v1.3.0",
+        "version": "v1.4.0",
         "tagline": ("A mood diary where every day grows a flower and little garden folk come to visit.",
                     "Дневник настроения, где каждый день вырастает цветком, а в гости приходит садовый народец."),
         "badge": ("300 garden folk", "300 гостей"),
@@ -11553,7 +11553,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.3.0 · wheel of feelings, dark theme, a day off", "v1.3.0 · колесо чувств, тёмная тема, выходной")),
+            (("Version", "Версия"), ("v1.4.0 · answers to the companion, the bouquet as a picture", "v1.4.0 · ответы спутнику, букет недели картинкой")),
             (("File", "Файл"), ("Bloomling.apk", "Bloomling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Notifications for the evening reminder. No internet, no ads, no account, no analytics.",
