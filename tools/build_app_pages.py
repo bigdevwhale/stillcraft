@@ -12270,7 +12270,7 @@ APPS = [
         "visual": "fo-page.png", "visual_ru": "fo-page.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/folio",
         "download": "https://github.com/bigdevwhale/folio/releases/latest/download/Folio.apk",
-        "version": "v1.0.1",
+        "version": "v1.0.5",
         "tagline": ("Pages with photos, songs and threads, kept by books that each have a character.",
                     "Страницы с фото, песнями и нитями. Хранят их книги, и у каждой свой характер."),
         "badge": ("6 living books", "6 живых книг"),
@@ -12314,7 +12314,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.1 · sticker sets no longer cut off", "v1.0.1 · наборы наклеек больше не обрезаются")),
+            (("Version", "Версия"), ("v1.0.5 · several index words, separated by commas", "v1.0.5 · слова для указателя снова пишутся через запятую")),
             (("File", "Файл"), ("Folio.apk", "Folio.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Microphone for voice notes, notifications for the evening reminder, fingerprint for the clasp. No internet, no ads, no purchases, no account, no analytics.",
