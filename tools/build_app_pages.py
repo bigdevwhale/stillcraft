@@ -9446,7 +9446,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/pumpling",
         "download": "https://github.com/bigdevwhale/pumpling/releases/latest/download/Pumpling.apk",
         "play": "https://play.google.com/store/apps/details?id=app.pumpling",
-        "version": "v1.18.0",
+        "version": "v1.19.0",
         "tagline": ("A workout log with pets that train alongside you.",
                     "Дневник тренировок с питомцами, которые тренируются вместе с вами."),
         "badge": ("Fitness", "Тренировки"),
@@ -9496,7 +9496,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.18.0 · honest routine time, floors for stairs", "v1.18.0 · честное время программ, этажи на лестнице")),
+            (("Version", "Версия"), ("v1.19.0 · things at home and outside, a female figure", "v1.19.0 · вещи дома и на улице, женская фигура")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Pumpling.apk", "Pumpling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
