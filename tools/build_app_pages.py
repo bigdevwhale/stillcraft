@@ -2398,7 +2398,7 @@ APPS = [
         "visual": "ma-jar.png", "visual_ru": "ma-jar.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/marbles",
         "download": "https://github.com/bigdevwhale/marbles/releases/latest/download/Marbles.apk",
-        "version": "v1.0.0",
+        "version": "v1.1.1",
         "tagline": ("About 940 Saturdays until they're eighteen. Spend them together.", "Около 940 суббот до восемнадцати. Проведите их вместе."),
         "badge": ("Time with your children · New", "Время с детьми · Новинка"),
         "status": ("ok", "New", "Новинка"),
@@ -2457,7 +2457,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.1.1", "v1.1.1")),
             (("File", "Файл"), ("Marbles.apk", "Marbles.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer. No Google services needed.", "Android 9 (API 28) или новее. Сервисы Google не нужны.")),
             (("Permissions", "Разрешения"), ("Usage access for the mirror and to leave phone minutes out of time together; only minutes per app are kept, on the phone. Notifications for the reminders. Pictures come from your phone's own camera app. No internet at all.",
