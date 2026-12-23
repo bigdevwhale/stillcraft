@@ -9622,7 +9622,7 @@ APPS = [
         "repo": "https://github.com/bigdevwhale/pennyling",
         "download": "https://github.com/bigdevwhale/pennyling/releases/latest/download/Pennyling.apk",
         "play": "https://play.google.com/store/apps/details?id=app.pennyling",
-        "version": "v1.10.0",
+        "version": "v1.10.1",
         "tagline": ("A money tracker in a cozy burrow, where pets help you make it to payday.",
                     "Учёт денег в уютной норке, где питомцы помогают дотянуть до зарплаты."),
         "badge": ("Money", "Деньги"),
@@ -9672,7 +9672,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.10.0 · pay on any schedule, trip currency", "v1.10.0 · деньги по любому расписанию, валюта в поездке")),
+            (("Version", "Версия"), ("v1.10.1 · pay on any schedule, bigger furniture", "v1.10.1 · деньги по любому расписанию, мебель крупнее")),
             (("Store", "Магазин"), ("Google Play", "Google Play")),
             (("File", "Файл"), ("Pennyling.apk", "Pennyling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
