@@ -12356,7 +12356,7 @@ APPS = [
         "visual": "mi-home.png", "visual_ru": "mi-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/mirror",
         "download": "https://github.com/bigdevwhale/mirror/releases/latest/download/Mirror.apk",
-        "version": "v1.1.0",
+        "version": "v1.1.1",
         "tagline": ("Your clothes in a painted wardrobe, and a mirror that remembers what you wore.",
                     "Твои вещи в нарисованном шкафу и зеркальце, которое помнит, что ты носишь."),
         "badge": ("A talking mirror", "Говорящее зеркальце"),
@@ -12400,7 +12400,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.1.0", "v1.1.0")),
+            (("Version", "Версия"), ("v1.1.1", "v1.1.1")),
             (("File", "Файл"), ("Mirror.apk", "Mirror.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Approximate location for the weather, if you allow it. Photos are taken with the phone's camera app. No ads, no purchases, no account, no analytics.",
