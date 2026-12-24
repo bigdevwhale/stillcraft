@@ -2154,3 +2154,17 @@ pre.code .c { opacity: 0.55; }
 .cv-ex img { box-shadow: 0 18px 44px rgb(6 12 9 / 0.5); }
 .app--expanse .ap-visual img { box-shadow: 0 24px 60px rgb(6 12 9 / 0.55); border: 1px solid var(--ex-line); }
 .g-expanse { --shot-bg: #26382F; --shot-ratio: 590 / 1278; }
+
+/* Quiet Mouse */
+:root { --qm-bg: #3A281B; --qm-deep: #1B120C; --qm-ink: #F6EEDC; --qm-muted: #D3C2A8; --qm-acc: #F0BE6C; --qm-line: #5B432F; }
+.app--quietmouse { --fl: var(--qm-line); --fm: var(--qm-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(240 190 108 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--qm-bg) 0%, var(--qm-deep) 100%); color: var(--qm-ink); }
+.app--quietmouse .app-tag { color: var(--qm-acc); }
+.app--quietmouse .app-lede em, .app--quietmouse h1 em { font-style: italic; color: #F0BE6C; }
+.app--quietmouse .btn-primary { background: #F0BE6C; color: #2A1C11; }
+.app--quietmouse .btn-ghost { color: var(--qm-ink); border-color: var(--qm-ink); }
+.app--quietmouse .app-desc, .app--quietmouse .feats span, .app--quietmouse small { color: var(--qm-muted); }
+.pill.qm { --dot: #A4553F; }
+.cv-qm { background: radial-gradient(55% 40% at 50% 25%, rgb(240 190 108 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #3A281B, #1B120C); }
+.cv-qm img { box-shadow: 0 18px 44px rgb(14 8 4 / 0.5); }
+.app--quietmouse .ap-visual img { box-shadow: 0 24px 60px rgb(14 8 4 / 0.55); border: 1px solid var(--qm-line); }
+.g-quietmouse { --shot-bg: #3A281B; --shot-ratio: 590 / 1278; }
