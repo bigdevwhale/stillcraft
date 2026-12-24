@@ -12613,7 +12613,7 @@ APPS = [
         "visual": "qm-living.jpg", "visual_ru": "qm-living.jpg", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/quietmouse",
         "download": "https://github.com/bigdevwhale/quietmouse/releases/latest/download/QuietMouse.apk",
-        "version": "v1.0.0",
+        "version": "v1.0.1",
         "tagline": ("A mouse family lives in your phone by your clock. You can simply be near.",
                     "В телефоне живёт семья мышей, и время у них то же, что у тебя. Можно просто побыть рядом."),
         "badge": ("Cosy company", "Тихая компания"),
@@ -12657,7 +12657,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.0.1", "v1.0.1")),
             (("File", "Файл"), ("QuietMouse.apk", "QuietMouse.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer. The pictures are large, so weak phones may be slow.", "Android 9 (API 28) или новее. Картинки большие, на слабых телефонах может тормозить.")),
             (("Permissions", "Разрешения"), ("Internet and approximate location, only for the weather. Location is optional. No ads, no account.",
