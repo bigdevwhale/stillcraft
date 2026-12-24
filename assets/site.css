@@ -2140,3 +2140,17 @@ pre.code .c { opacity: 0.55; }
 .cv-kz img { box-shadow: 0 18px 44px rgb(3 10 18 / 0.5); }
 .app--kaze .ap-visual img { box-shadow: 0 24px 60px rgb(3 10 18 / 0.55); border: 1px solid var(--kz-line); }
 .g-kaze { --shot-bg: #14304A; --shot-ratio: 540 / 1171; }
+
+/* Expanse */
+:root { --ex-bg: #26382F; --ex-deep: #141F1A; --ex-ink: #F6EEDC; --ex-muted: #C3CABB; --ex-acc: #F2C879; --ex-line: #43584B; }
+.app--expanse { --fl: var(--ex-line); --fm: var(--ex-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(242 200 121 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--ex-bg) 0%, var(--ex-deep) 100%); color: var(--ex-ink); }
+.app--expanse .app-tag { color: var(--ex-acc); }
+.app--expanse .app-lede em, .app--expanse h1 em { font-style: italic; color: #F2C879; }
+.app--expanse .btn-primary { background: #F2C879; color: #1A2620; }
+.app--expanse .btn-ghost { color: var(--ex-ink); border-color: var(--ex-ink); }
+.app--expanse .app-desc, .app--expanse .feats span, .app--expanse small { color: var(--ex-muted); }
+.pill.ex { --dot: #D98A1E; }
+.cv-ex { background: radial-gradient(55% 40% at 50% 25%, rgb(242 200 121 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #26382F, #141F1A); }
+.cv-ex img { box-shadow: 0 18px 44px rgb(6 12 9 / 0.5); }
+.app--expanse .ap-visual img { box-shadow: 0 24px 60px rgb(6 12 9 / 0.55); border: 1px solid var(--ex-line); }
+.g-expanse { --shot-bg: #26382F; --shot-ratio: 590 / 1278; }

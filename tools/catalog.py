@@ -175,6 +175,8 @@ PLAIN = {
                 "Тактическая карточная игра в землях мёртвых богов: одиннадцать героев, три земли из шести и Золотой судья на рассвете."),
     "kaze": ("Breathing practice with Japanese woodblock art and Yuki the fox cub.",
              "Дыхательные практики с японскими гравюрами и лисёнком Юки."),
+    "expanse": ("An endless board for plans and ideas over a quiet painted place.",
+                "Бесконечная доска для планов и идей на фоне нарисованных мест."),
     "mirror": ("A wardrobe of your own clothes and a talking mirror that remembers what you wore.",
                "Шкаф из твоих вещей и говорящее зеркальце, которое помнит, что ты носишь."),
     "trophy": ("A folk-horror card roguelike: read the beast's tracks, pack your satchel for it and cut it apart, part by part.",
@@ -280,7 +282,7 @@ CATS = [
      ["focusshield", "obol", "unhook", "vigil", "cellar", "papertrail", "sidea", "rewind", "mimic", "reelkin", "songling", "rustle", "pennyling", "questling", "lingvale"]),
     ("habits", ("Habits, goals and the body", "Привычки, цели и тело"),
      ("Routines, chores, goals, fasting, cold water and walks, in a way you'll keep up.", "Привычки, дела, цели, голодание, закаливание и прогулки — так, чтобы не бросить."),
-     ["dayquest", "waypoint", "podium", "hearthspell", "ember", "temper", "fogwalk", "lipovka", "stringer", "errand", "windup", "biohacker", "rootlings", "dyer", "aloft", "farwalker", "greenstreet", "softlanding", "curator", "overwinter", "ranger", "apothecary", "fieldscan", "postround", "opposite", "threshold", "pumpling", "wildling", "roamling", "caregotchi", "caravan", "leyline", "secondsight", "delve", "deskling", "marginalia", "pagewalker"]),
+     ["dayquest", "waypoint", "podium", "hearthspell", "ember", "temper", "fogwalk", "lipovka", "stringer", "errand", "windup", "biohacker", "rootlings", "dyer", "aloft", "farwalker", "greenstreet", "softlanding", "curator", "overwinter", "ranger", "apothecary", "fieldscan", "postround", "opposite", "threshold", "pumpling", "wildling", "roamling", "caregotchi", "caravan", "leyline", "secondsight", "delve", "deskling", "marginalia", "pagewalker", "expanse"]),
     ("learn", ("Learning and reading", "Учёба и чтение"),
      ("Remember what you learn, read more, and keep trying new things.", "Запоминать выученное, читать больше и пробовать новое."),
      ["scriptor", "stele", "familiar", "sill", "tsukumo", "undermat", "yourmove", "keyling", "kitchenwitch", "inkling", "knackling", "stashling", "echoling"]),
@@ -294,10 +296,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 128 free apps", "Stillcraft · 128 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 129 free apps", "Stillcraft · 129 бесплатных приложений"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 127 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 127 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 128 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 128 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -308,7 +310,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("128 apps, <em>grouped by what they help with.</em>", "128 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("129 apps, <em>grouped by what they help with.</em>", "129 приложений, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -380,6 +382,7 @@ WORDS = {
     "covenant": "covenant завет cult культ культы cults gods боги god бог eclipse затмение necromancer некромант demonologist демонолог druid друид puppeteer кукловод plague doctor чумной доктор fallen angel падший ангел cards карты card game карточная игра roguelike рогалик dark мрачная sacrifice жертва abyss бездна story сюжет game игра russian на русском offline без интернета",
     "godfall": "godfall падение богов gods боги dead gods мёртвые боги tactics тактика tactical тактическая grid клетки turn-based пошаговая heroes герои deck колода deckbuilder card game карточная игра cards карты relics реликвии roguelike рогалик dark fantasy тёмное фэнтези judge судья story сюжет chronicle летопись daily испытание дня game игра offline без интернета",
     "kaze": "kaze ветер breathing breathwork breath дыхание дыхательные практики дыхательные упражнения box breathing квадратное дыхание 4-7-8 сон уснуть sleep calm успокоиться спокойствие тревога anxiety stress стресс focus собраться сосредоточиться energy взбодриться wim hof вим хоф co2 o2 задержка дыхания breath hold таблицы coherent когерентное дыхание pranayama пранаяма нади шодхана alternate nostril физиологический вздох physiological sigh метроном timer таймер fox лис лисёнок юки yuki garden сад japanese японский гравюра укиё-э ukiyo-e meditation медитация offline",
+    "expanse": "expanse простор whiteboard доска бесконечная доска infinite canvas mind map майндмап интеллект-карта mindmap карта мыслей идеи ideas план планы planner планировщик проект project kanban канбан колонки список дел todo карточки cards стикеры sticky notes заметки notes рисовать draw drawing pen перо стрелки схема диаграмма diagram pdf фото голосовые заметки voice miro excalidraw брейншторм мозговой штурм brainstorm offline",
     "mirror": "mirror зеркало зеркальце свет мой зеркальце wardrobe гардероб шкаф closet clothes одежда вещи outfit образ наряд наряды что надеть outfit diary дневник нарядов weather погода packing чемодан сборы trip поездка moth моль capsule wardrobe капсульный гардероб declutter разбор offline",
     "trophy": "trophy трофей trophies трофеи hunter охотник охота hunt monster hunter нечисть folk horror народный хоррор славянский slavic folklore фольклор beasts звери bestiary бестиарий witcher ведьмак clues улики trail след cards карты card game карточная игра deckbuilder roguelike рогалик dark мрачная story сюжет game игра offline без интернета",
     "guise": "guise личина maskarad маскарад masquerade carnival карнавал venice венеция cards карты card game карточная игра deckbuilder декбилдер колода deck roguelike roguelite рогалик slay the spire masks маски houses дома boss босс story сюжет тайна game игра offline без интернета",
