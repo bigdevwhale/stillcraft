@@ -9341,7 +9341,7 @@ APPS = [
         "visual": "tu-board.png", "visual_ru": "tu-board.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/theusual",
         "download": "https://github.com/bigdevwhale/theusual/releases/latest/download/TheUsual.apk",
-        "version": "v1.0.0",
+        "version": "v1.1.0",
         "tagline": ("A diary of the cafés you keep coming back to: each gets a page and a sugar packet, and every cup leaves a coffee stain on the page.",
                     "Дневник кофеен, куда ты возвращаешься: у каждой своя страница и сахарный пакетик, а каждая чашка оставляет на странице кофейный след."),
         "badge": ("Cafés · New", "Кофейни · Новинка"),
@@ -9408,7 +9408,7 @@ APPS = [
             ],
         },
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.1.0 · your favourite and what to try next time", "v1.1.0 · любимое и что попробовать в следующий раз")),
             (("File", "Файл"), ("TheUsual.apk", "TheUsual.apk")),
             (("Requires", "Нужно"), ("Android 9.0 (API 28) or newer. No Google services needed.", "Android 9.0 (API 28) или новее. Сервисы Google не нужны.")),
             (("Permissions", "Разрешения"), ("Internet only for OpenStreetMap map tiles and one Nominatim address lookup when the map picker opens. Location only when you tap “I'm here”. No camera permission: the phone's own camera app takes the photos.",
