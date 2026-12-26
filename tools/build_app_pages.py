@@ -11511,7 +11511,7 @@ APPS = [
         "visual": "bl-garden.png", "visual_ru": "bl-garden.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/bloomling",
         "download": "https://github.com/bigdevwhale/bloomling/releases/latest/download/Bloomling.apk",
-        "version": "v1.4.0",
+        "version": "v1.5.0",
         "tagline": ("A mood diary where every day grows a flower and little garden folk come to visit.",
                     "Дневник настроения, где каждый день вырастает цветком, а в гости приходит садовый народец."),
         "badge": ("300 garden folk", "300 гостей"),
@@ -11527,8 +11527,8 @@ APPS = [
                  "Android 9.0+ · Бесплатно · English и Русский"),
         "features": [
             (("A flower for every day", "Цветок на каждый день"),
-             ("Five moods and twelve shades make sixty flowers. The beds hold the last nine days, the rest is in the calendar.",
-              "Пять настроений и двенадцать оттенков – шестьдесят цветов. В грядках стоят последние девять дней, остальные – в календаре.")),
+             ("Eight moods and twelve shades make ninety-six flowers. The beds hold the last nine days, the rest is in the calendar.",
+              "Восемь настроений и двенадцать оттенков – девяносто шесть цветов. В грядках стоят последние девять дней, остальные – в календаре.")),
             (("Guests", "Гости"),
              ("300 garden folk in 15 families. They come for the kind of week you had: one for sad days, another for lazy ones, a third for days with people.",
               "300 жителей сада из 15 семейств. Они приходят на то, какой была неделя: один на грустную, другой на ленивую, третий на неделю с друзьями.")),
@@ -11555,7 +11555,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.4.0 · answers to the companion, the bouquet as a picture", "v1.4.0 · ответы спутнику, букет недели картинкой")),
+            (("Version", "Версия"), ("v1.5.0 · tenderness and inspiration, leafing through the valley", "v1.5.0 · нежность и вдохновение, листание жильцов долины")),
             (("File", "Файл"), ("Bloomling.apk", "Bloomling.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Notifications for the evening reminder. No internet, no ads, no account, no analytics.",
