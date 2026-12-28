@@ -11228,7 +11228,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.2.2 · an indulgence in reserve waits for a real miss", "v1.2.2 · индульгенция про запас больше не пропадает")),
+            (("Version", "Версия"), ("v1.2.2 · the road survives a phone that dies mid-save", "v1.2.2 · путь не пропадёт, даже если телефон выключится посреди записи")),
             (("File", "Файл"), ("Marginalia.apk", "Marginalia.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("No internet. Physical activity to count steps, notifications for counting in the background and for new pages, Health Connect only if you connect a watch. No ads, no account, no analytics.",
