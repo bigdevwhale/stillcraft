@@ -11929,7 +11929,7 @@ APPS = [
         "visual": "gu-battle.png", "visual_ru": "gu-battle.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/guise",
         "download": "https://github.com/bigdevwhale/guise/releases/latest/download/Guise.apk",
-        "version": "v1.0.0",
+        "version": "v1.0.12",
         "tagline": ("A card roguelike at a masquerade that never ends: every card has a Mask and a Face.",
                     "Карточный рогалик на бесконечном маскараде: у каждой карты есть Маска и Лицо."),
         "badge": ("192 cards", "192 карты"),
@@ -11973,7 +11973,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.0", "v1.0.0")),
+            (("Version", "Версия"), ("v1.0.12 · the Spare Glove hides two cards a turn", "v1.0.12 · с «Запасной перчаткой» в рукав прячутся две карты за ход")),
             (("File", "Файл"), ("Guise.apk", "Guise.apk")),
             (("Requires", "Нужно"), ("Android 7 (API 24) or newer.", "Android 7 (API 24) или новее.")),
             (("Permissions", "Разрешения"), ("None. No internet, no ads, no purchases, no account, no analytics.",
