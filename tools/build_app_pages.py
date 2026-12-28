@@ -12368,7 +12368,7 @@ APPS = [
         "visual": "mi-home.png", "visual_ru": "mi-home.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/mirror",
         "download": "https://github.com/bigdevwhale/mirror/releases/latest/download/Mirror.apk",
-        "version": "v1.1.1",
+        "version": "v1.2.0",
         "tagline": ("Your clothes in a painted wardrobe, and a mirror that remembers what you wore.",
                     "Твои вещи в нарисованном шкафу и зеркальце, которое помнит, что ты носишь."),
         "badge": ("A talking mirror", "Говорящее зеркальце"),
@@ -12384,8 +12384,8 @@ APPS = [
                  "Android 9.0+ · Бесплатно · Русский и английский"),
         "features": [
             (("A wardrobe from your photos", "Шкаф из твоих фото"),
-             ("Shoot a thing with the camera or pick several photos at once, and the background is cut away. Every thing has a place: a chest of drawers, the top shelf, a trunk or one of your own.",
-              "Сними вещь камерой или выбери сразу несколько фото, и фон уберётся сам. У каждой вещи есть своё место: комод, антресоль, кофр или любое, которое ты заведёшь.")),
+             ("Shoot a thing with the camera or pick several photos at once, and the background is cut away. Every thing has a place: a chest of drawers, the top shelf, a trunk or one of your own. Add a size and your own tags, and sort out by them.",
+              "Сними вещь камерой или выбери сразу несколько фото, и фон уберётся сам. У каждой вещи есть своё место: комод, антресоль, кофр или любое, которое ты заведёшь. Можно указать размер, добавить свои метки и отбирать по ним.")),
             (("The tag", "Бирка"),
              ("How often a thing was worn, when last and what each wear costs. Lend it, send it to the wash or let it go from there.",
               "Сколько раз вещь надета, когда в последний раз и сколько стоит каждый выход в ней. Отсюда же её можно одолжить, отдать в стирку или отпустить.")),
@@ -12412,7 +12412,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.1.1", "v1.1.1")),
+            (("Version", "Версия"), ("v1.2.0 · a shelf for small things, sizes and tags", "v1.2.0 · полка для мелочей, размеры и метки")),
             (("File", "Файл"), ("Mirror.apk", "Mirror.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Approximate location for the weather, if you allow it. Photos are taken with the phone's camera app. No ads, no purchases, no account, no analytics.",
