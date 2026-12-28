@@ -11680,7 +11680,7 @@ APPS = [
         "visual": "nf-fair.png", "visual_ru": "nf-fair.ru.png", "visual_wide": False,
         "repo": "https://github.com/bigdevwhale/nightfair",
         "download": "https://github.com/bigdevwhale/nightfair/releases/latest/download/NightFair.apk",
-        "version": "v1.0.2",
+        "version": "v1.1.0",
         "tagline": ("Seven puzzle tents of a travelling fair that opens only at night.",
                     "Семь шатров с головоломками на бродячей ярмарке, которая открывается только ночью."),
         "badge": ("7 tents", "7 шатров"),
@@ -11724,7 +11724,7 @@ APPS = [
         ],
         "extra": None,
         "facts": [
-            (("Version", "Версия"), ("v1.0.2 · feed a pet with every spark lit, language switch fixed", "v1.0.2 · питомца можно кормить при полных огоньках, смена языка")),
+            (("Version", "Версия"), ("v1.1.0 · new halls of mirrors, a rolling pin in the candy tent", "v1.1.0 · новые залы с зеркалами, скалка в карамельной лавке")),
             (("File", "Файл"), ("NightFair.apk", "NightFair.apk")),
             (("Requires", "Нужно"), ("Android 9 (API 28) or newer.", "Android 9 (API 28) или новее.")),
             (("Permissions", "Разрешения"), ("Vibration only. No internet, no ads, no purchases, no account, no analytics.",
