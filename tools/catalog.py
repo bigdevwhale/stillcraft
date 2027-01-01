@@ -187,7 +187,7 @@ PLAIN = {
               "Карточный рогалик на маскараде: у каждой карты две стороны, а чтобы вернуть своё лицо, нужно пройти три ночи бала."),
     "bloomling": ("A mood diary where every day grows a flower and garden folk come for the kind of week you had.",
                 "Дневник настроения, где каждый день вырастает цветком, а на то, какой была неделя, приходят гости."),
-    "echoling": ("Learn one of eleven languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
+    "echoling": ("Learn one of nineteen languages from zero to C1: lessons, grammar, spaced repetition and pets that grow along.",
                 "Иностранный язык с нуля до C1: уроки, грамматика, повторение по расписанию и питомцы, которые растут вместе с тобой."),
     "stashling": ("A home for the links, notes and pictures you share from any app, found later in your own words.",
                 "Сюда удобно складывать ссылки, заметки и картинки из любых приложений, а найти их потом можно своими словами."),
