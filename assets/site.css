@@ -2168,3 +2168,17 @@ pre.code .c { opacity: 0.55; }
 .cv-qm img { box-shadow: 0 18px 44px rgb(14 8 4 / 0.5); }
 .app--quietmouse .ap-visual img { box-shadow: 0 24px 60px rgb(14 8 4 / 0.55); border: 1px solid var(--qm-line); }
 .g-quietmouse { --shot-bg: #3A281B; --shot-ratio: 590 / 1278; }
+
+/* Hearsay */
+:root { --hy-bg: #1B2440; --hy-deep: #0B1020; --hy-ink: #F1E6CF; --hy-muted: #B9BDD0; --hy-acc: #F0BE6C; --hy-line: #39415F; }
+.app--hearsay { --fl: var(--hy-line); --fm: var(--hy-muted); background: radial-gradient(50% 34% at 72% 8%, rgb(240 190 108 / 0.18) 0%, transparent 70%), linear-gradient(180deg, var(--hy-bg) 0%, var(--hy-deep) 100%); color: var(--hy-ink); }
+.app--hearsay .app-tag { color: var(--hy-acc); }
+.app--hearsay .app-lede em, .app--hearsay h1 em { font-style: italic; color: #F0BE6C; }
+.app--hearsay .btn-primary { background: #F0BE6C; color: #1A1426; }
+.app--hearsay .btn-ghost { color: var(--hy-ink); border-color: var(--hy-ink); }
+.app--hearsay .app-desc, .app--hearsay .feats span, .app--hearsay small { color: var(--hy-muted); }
+.pill.hy { --dot: #7A2A4C; }
+.cv-hy { background: radial-gradient(55% 40% at 50% 25%, rgb(240 190 108 / 0.2) 0%, transparent 70%), linear-gradient(180deg, #1B2440, #0B1020); }
+.cv-hy img { box-shadow: 0 18px 44px rgb(4 6 14 / 0.5); }
+.app--hearsay .ap-visual img { box-shadow: 0 24px 60px rgb(4 6 14 / 0.55); border: 1px solid var(--hy-line); }
+.g-hearsay { --shot-bg: #1B2440; --shot-ratio: 590 / 1279; }

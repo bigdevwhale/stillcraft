@@ -177,6 +177,8 @@ PLAIN = {
              "Дыхательные практики с японскими гравюрами и лисёнком Юки."),
     "expanse": ("An endless board for plans and ideas over a quiet painted place.",
                 "Бесконечная доска для планов и идей на фоне нарисованных мест."),
+    "hearsay": ('An old house where your podcasts live as ghosts. It shows which genres have gone quiet and reminds you of saved episodes.',
+                'Старый дом, где подкасты живут добрыми призраками. Видно, какие жанры притихли, а отложенные выпуски напомнят о себе.'),
     "quietmouse": ("A mouse family lives in your phone by your clock. You can simply be near.",
                    "В телефоне живёт семья мышей, и время у них то же, что у тебя. Можно просто побыть рядом."),
     "mirror": ("A wardrobe of your own clothes and a talking mirror that remembers what you wore.",
@@ -287,7 +289,7 @@ CATS = [
      ["dayquest", "waypoint", "podium", "hearthspell", "ember", "temper", "fogwalk", "lipovka", "stringer", "errand", "windup", "biohacker", "rootlings", "dyer", "aloft", "farwalker", "greenstreet", "softlanding", "curator", "overwinter", "ranger", "apothecary", "fieldscan", "postround", "opposite", "threshold", "pumpling", "wildling", "roamling", "caregotchi", "caravan", "leyline", "secondsight", "delve", "deskling", "marginalia", "pagewalker", "expanse"]),
     ("learn", ("Learning and reading", "Учёба и чтение"),
      ("Remember what you learn, read more, and keep trying new things.", "Запоминать выученное, читать больше и пробовать новое."),
-     ["scriptor", "stele", "familiar", "sill", "tsukumo", "undermat", "yourmove", "keyling", "kitchenwitch", "inkling", "knackling", "stashling", "echoling"]),
+     ["scriptor", "stele", "familiar", "sill", "tsukumo", "undermat", "yourmove", "keyling", "kitchenwitch", "inkling", "knackling", "stashling", "echoling", "hearsay"]),
     ("family", ("Family and friends", "Семья и близкие"),
      ("Time with your children and each other, bedtime stories, family photos, keeping in touch.", "Время с детьми и друг с другом, сказки на ночь, семейные фото, связь с близкими."),
      ["lantern", "campfire", "marbles", "tessera", "nighttrain", "party", "archipelago", "fridge", "matryoshka", "charms", "giant", "specimen", "ties", "notch", "silverbox"]),
@@ -298,10 +300,10 @@ CATS = [
 
 TEXT = {
     # Home hero.
-    "c.hero.eyebrow": ("Stillcraft · 130 free apps", "Stillcraft · 130 бесплатных приложений"),
+    "c.hero.eyebrow": ("Stillcraft · 131 free apps", "Stillcraft · 131 бесплатное приложение"),
     "c.hero.title": ("Small apps for <em>everyday life</em>.", "Маленькие приложения <em>для обычной жизни</em>."),
-    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 129 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
-                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 129 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
+    "c.hero.lede": ("Calm down, focus, keep a habit, learn, spend more time with the people you love. 130 apps for Android and one for Windows: free, open source, no ads and no accounts, almost all in English and Russian.",
+                    "Успокоиться, сосредоточиться, не бросить привычку, учиться, больше времени проводить с близкими. 130 приложений для Android и одно для Windows: бесплатно, с открытым кодом, без рекламы и аккаунтов, почти все на русском и английском."),
     "c.hero.cta": ("Find an app", "Найти приложение"),
     "c.hero.all": ("All apps with screenshots", "Все приложения со скриншотами"),
     # Home catalogue.
@@ -312,7 +314,7 @@ TEXT = {
     "c.moreMoments": ("More moments", "Ещё ситуации"),
     # Apps page.
     "c.ap.eyebrow": ("All Stillcraft apps", "Все приложения Stillcraft"),
-    "c.ap.title": ("130 apps, <em>grouped by what they help with.</em>", "130 приложений, <em>по задачам.</em>"),
+    "c.ap.title": ("131 apps, <em>grouped by what they help with.</em>", "131 приложение, <em>по задачам.</em>"),
     "c.ap.lede": ("Pick a group or search. Every app is free, works without an account and keeps your data on the device.",
                   "Выберите группу или найдите поиском. Все приложения бесплатные, работают без аккаунта и хранят данные на устройстве."),
     "c.all": ("All", "Все"),
@@ -385,6 +387,7 @@ WORDS = {
     "godfall": "godfall падение богов gods боги dead gods мёртвые боги tactics тактика tactical тактическая grid клетки turn-based пошаговая heroes герои deck колода deckbuilder card game карточная игра cards карты relics реликвии roguelike рогалик dark fantasy тёмное фэнтези judge судья story сюжет chronicle летопись daily испытание дня game игра offline без интернета",
     "kaze": "kaze ветер breathing breathwork breath дыхание дыхательные практики дыхательные упражнения box breathing квадратное дыхание 4-7-8 сон уснуть sleep calm успокоиться спокойствие тревога anxiety stress стресс focus собраться сосредоточиться energy взбодриться wim hof вим хоф co2 o2 задержка дыхания breath hold таблицы coherent когерентное дыхание pranayama пранаяма нади шодхана alternate nostril физиологический вздох physiological sigh метроном timer таймер fox лис лисёнок юки yuki garden сад japanese японский гравюра укиё-э ukiyo-e meditation медитация offline",
     "expanse": "expanse простор whiteboard доска бесконечная доска infinite canvas mind map майндмап интеллект-карта mindmap карта мыслей идеи ideas план планы planner планировщик проект project kanban канбан колонки список дел todo карточки cards стикеры sticky notes заметки notes рисовать draw drawing pen перо стрелки схема диаграмма diagram pdf фото голосовые заметки voice miro excalidraw брейншторм мозговой штурм brainstorm offline",
+    "hearsay": "hearsay дом с голосами подкаст подкасты podcast podcasts podcast tracker трекер подкастов лекции lectures слушать listen listening дневник diary log жанры genres баланс balance призраки призрак ghosts ghost house особняк очередь queue watch later отложенное заметки notes spotify youtube яндекс музыка yandex music плеер player",
     "quietmouse": "quiet mouse quietmouse тише мыши мышь мыши мышата мышиная семья mice mouse family домик кукольный дом doll house dollhouse уют уютное cozy cosy ambient фон компания одиночество lonely company тишина спокойствие calm relax дыхание breathing 5-4-3-2-1 grounding заземление тревога anxiety сон sleep таймер timer фокус focus погода weather истории stories камин fireplace offline",
     "mirror": "mirror зеркало зеркальце свет мой зеркальце wardrobe гардероб шкаф closet clothes одежда вещи outfit образ наряд наряды что надеть outfit diary дневник нарядов weather погода packing чемодан сборы trip поездка moth моль capsule wardrobe капсульный гардероб declutter разбор offline",
     "trophy": "trophy трофей trophies трофеи hunter охотник охота hunt monster hunter нечисть folk horror народный хоррор славянский slavic folklore фольклор beasts звери bestiary бестиарий witcher ведьмак clues улики trail след cards карты card game карточная игра deckbuilder roguelike рогалик dark мрачная story сюжет game игра offline без интернета",
